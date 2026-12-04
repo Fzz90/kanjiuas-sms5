@@ -39,7 +39,7 @@
   --shadow: 0 16px 40px rgba(2, 3, 14, 0.58), 0 2px 10px rgba(2, 3, 14, 0.38);
   --font-display: 'Orbitron', 'Oxanium', 'Segoe UI', system-ui, sans-serif;
   --font-body: 'Oxanium', 'Segoe UI', system-ui, sans-serif;
-  --font-japanese: 'Zen Kaku Gothic New', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', 'Meiryo', sans-serif;
+  --font-japanese: 'Hina Mincho', 'Hiragino Mincho ProN', 'Yu Mincho', 'MS PMincho', serif;
   color: var(--text);
   background: var(--bg);
   font-family: var(--font-body);
@@ -68,7 +68,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 }
 
 .japanese, [lang="ja"], .preview-reading, #reading { font-family: var(--font-japanese); font-weight: 400; letter-spacing: 0; }
-.word-prompt, .kana-prompt, .kanji-card-character, .writing-correct-answer > strong { font-weight: 500; }
+.word-prompt, .kana-prompt, .kanji-card-character, .writing-correct-answer > strong { font-weight: 400; }
 
 .app-shell { position: relative; z-index: 1; max-width: 1180px; padding: 28px 24px 0; margin: auto; }
 .site-header {
@@ -238,7 +238,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 }
 .reading-preview .japanese {
   font-size: 62px;
-  font-weight: 500;
+  font-weight: 400;
   color: var(--accent);
   letter-spacing: 6px;
   margin-left: 6px;
@@ -255,7 +255,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   border-color: var(--accent-ring);
   color: var(--accent);
   font-size: 76px;
-  font-weight: 500;
+  font-weight: 400;
   background:
     linear-gradient(90deg, transparent calc(50% - .5px), var(--accent-border-subtle) 50%, transparent calc(50% + .5px)),
     linear-gradient(transparent calc(50% - .5px), var(--accent-border-subtle) 50%, transparent calc(50% + .5px)),
@@ -277,7 +277,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   box-shadow: 0 6px 14px rgba(2, 4, 14, 0.58);
 }
 .preview-furigana {
-  font-weight: 500;
+  font-weight: 400;
   text-shadow: 0 3px 18px rgba(4, 5, 16, 0.94);
 }
 .preview-furigana rt {

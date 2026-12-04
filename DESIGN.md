@@ -37,7 +37,7 @@ Every foreground text, accent, control border, and filled-button label pair is m
 
 - **Space Display (`Orbitron`, self-hosted via `@fontsource/orbitron` weights 500, 600, 700, `.woff2` + legacy `.woff`)**: Geometric aerospace display typeface for brand title, hero heading, card headings, TM badges, choice key indices (`1-4`), and result numbers.
 - **Space Body & UI (`Oxanium`, self-hosted via `@fontsource/oxanium` weights 400, 500, 600, 700, `.woff2` + legacy `.woff`)**: Squared geometric sci-fi sans engineered for crisp legibility across navigation pills, Indonesian quiz choices, instructions, buttons, and romaji input placeholders.
-- **Japanese Kanji & Furigana (`Zen Kaku Gothic New` + local CJK fallbacks)**: Architectural modern Japanese gothic keeping kanji strokes and `<rt>` furigana legible from `280px` foldable phones up to `1440px` monitors.
+- **Japanese Kanji & Furigana (`Hina Mincho` + local Mincho/CJK fallbacks)**: Expressive literary Mincho typeface keeping kanji brush strokes, kana, and `<rt>` furigana distinct and legible from `280px` foldable phones up to `1440px` monitors.
 
 ## Bespoke Cosmic Card Artwork (`public/space/*.webp` + legacy `.jpg`)
 
