@@ -517,7 +517,7 @@ export default function App() {
   const [results, setResults] = useState({ correct: 0, independent: 0, helped: 0, wrong: 0, skipped: 0, review: [] });
   const [progress, setProgress] = useState(readProgress);
   const [storageError, setStorageError] = useState(false);
-  const [sensitivity, setSensitivity] = useState('normal');
+  const [sensitivity, setSensitivity] = useState('free');
   const [sfxEnabled, setSfxEnabled] = useState(areSoundsEnabled);
   const [activeWriters, setActiveWriters] = useState(() => new Set());
 
