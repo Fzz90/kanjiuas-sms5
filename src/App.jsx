@@ -790,7 +790,7 @@ export default function App() {
                       key={value.id}
                       data-tm={value.id}
                       style={meetingStyle(value.id)}
-                      onClick={() => start(value.id)}
+                      onClick={() => (value.id === ALL_TM ? start(value.id) : chooseMeeting(value.id))}
                     >
                       <div className="meeting-title">
                         <h2>{value.id === ALL_TM && <Orbit size={20} />}{meetingLabel(value.id)}</h2>
@@ -833,7 +833,7 @@ export default function App() {
                 <ArrowLeft size={17} /> Ganti TM
               </button>
               <div className="section-heading">
-                <span className="mode-badge">{modeNames[mode]} · {tmLabel}</span>
+                <span className="mode-badge"><ModeIcon mode={mode} size={17} />{modeNames[mode]} · {tmLabel}</span>
                 <h1>Mau latihan kanji yang mana?</h1>
                 <p>
                   {allTm
