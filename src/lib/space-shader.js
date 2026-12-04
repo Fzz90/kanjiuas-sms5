@@ -1,4 +1,4 @@
-import { backgroundSize } from './background-budget.js';
+import { backgroundSize, isSoftwareWebGLRenderer } from './background-budget.js';
 
 export const SPACE_THEME_PALETTES = Object.freeze({
   home: Object.freeze({
@@ -47,22 +47,44 @@ void main() { gl_Position = vec4(a_position, 0.0, 1.0); }
 `;
 
 function lerpVec3(current, target, factor) {
-  current[0] += (target[0] - current[0]) * factor;
-  current[1] += (target[1] - current[1]) * factor;
-  current[2] += (target[2] - current[2]) * factor;
+  let moved = false;
+  for (let i = 0; i < 3; i++) {
+    const diff = target[i] - current[i];
+    if (Math.abs(diff) > 0.0005) {
+      current[i] += diff * factor;
+      moved = true;
+    } else if (diff !== 0) {
+      current[i] = target[i];
+    }
+  }
+  return moved;
 }
 
 export function createSpaceRenderer(canvas, fragmentSource, initialTheme = 'home') {
   let gl;
   try {
-    gl = canvas.getContext('webgl', {
-      alpha: false, antialias: false, depth: false, stencil: false,
+    const attrs = {
+      alpha: false,
+      antialias: false,
+      depth: false,
+      stencil: false,
+      failIfMajorPerformanceCaveat: true,
       powerPreference: 'low-power',
-    }) || canvas.getContext('experimental-webgl', {
-      alpha: false, antialias: false, depth: false, stencil: false,
-    });
+    };
+    gl = canvas.getContext('webgl', attrs) || canvas.getContext('experimental-webgl', attrs);
   } catch { return null; }
   if (!gl) return null;
+
+  // Reject software rasterizers (SwiftShader/llvmpipe/WARP) so older GPUs use the 60fps CSS engine.
+  try {
+    const debugInfo = typeof gl.getExtension === 'function' ? gl.getExtension('WEBGL_debug_renderer_info') : null;
+    if (debugInfo && typeof gl.getParameter === 'function') {
+      const rendererName = gl.getParameter(debugInfo.UNMASKED_RENDERER_WEBGL);
+      if (isSoftwareWebGLRenderer(rendererName)) return null;
+    }
+  } catch {
+    // Ignore blocked debug renderer extensions on privacy-hardened browsers.
+  }
 
   const shaders = [];
   let program;
@@ -115,13 +137,14 @@ export function createSpaceRenderer(canvas, fragmentSource, initialTheme = 'home
 
     const startPalette = SPACE_THEME_PALETTES[initialTheme] || SPACE_THEME_PALETTES.home;
     const current = {
-      voidColor: startPalette.voidColor.slice(),
-      nebulaA: startPalette.nebulaA.slice(),
-      nebulaB: startPalette.nebulaB.slice(),
-      nebulaC: startPalette.nebulaC.slice(),
-      starTint: startPalette.starTint.slice(),
+      voidColor: new Float32Array(startPalette.voidColor),
+      nebulaA: new Float32Array(startPalette.nebulaA),
+      nebulaB: new Float32Array(startPalette.nebulaB),
+      nebulaC: new Float32Array(startPalette.nebulaC),
+      starTint: new Float32Array(startPalette.starTint),
     };
     let target = startPalette;
+    let paletteDirty = false;
 
     const uploadPalette = () => {
       gl.uniform3fv(uniforms.voidColor, current.voidColor);
@@ -139,12 +162,15 @@ export function createSpaceRenderer(canvas, fragmentSource, initialTheme = 'home
       setTheme(themeName, instant = false) {
         target = SPACE_THEME_PALETTES[themeName] || SPACE_THEME_PALETTES.home;
         if (instant) {
-          current.voidColor = target.voidColor.slice();
-          current.nebulaA = target.nebulaA.slice();
-          current.nebulaB = target.nebulaB.slice();
-          current.nebulaC = target.nebulaC.slice();
-          current.starTint = target.starTint.slice();
+          current.voidColor.set(target.voidColor);
+          current.nebulaA.set(target.nebulaA);
+          current.nebulaB.set(target.nebulaB);
+          current.nebulaC.set(target.nebulaC);
+          current.starTint.set(target.starTint);
+          paletteDirty = false;
           uploadPalette();
+        } else {
+          paletteDirty = true;
         }
       },
       resize(width, height, pixelRatio = 1, quality = 1) {
@@ -158,12 +184,16 @@ export function createSpaceRenderer(canvas, fragmentSource, initialTheme = 'home
         return changed;
       },
       draw(seconds) {
-        lerpVec3(current.voidColor, target.voidColor, 0.08);
-        lerpVec3(current.nebulaA, target.nebulaA, 0.08);
-        lerpVec3(current.nebulaB, target.nebulaB, 0.08);
-        lerpVec3(current.nebulaC, target.nebulaC, 0.08);
-        lerpVec3(current.starTint, target.starTint, 0.08);
-        uploadPalette();
+        if (paletteDirty) {
+          let stillMoving = false;
+          if (lerpVec3(current.voidColor, target.voidColor, 0.1)) stillMoving = true;
+          if (lerpVec3(current.nebulaA, target.nebulaA, 0.1)) stillMoving = true;
+          if (lerpVec3(current.nebulaB, target.nebulaB, 0.1)) stillMoving = true;
+          if (lerpVec3(current.nebulaC, target.nebulaC, 0.1)) stillMoving = true;
+          if (lerpVec3(current.starTint, target.starTint, 0.1)) stillMoving = true;
+          uploadPalette();
+          paletteDirty = stillMoving;
+        }
         gl.uniform4f(uniforms.scene, canvas.width, canvas.height, seconds * SPACE_SCENE.speed, SPACE_SCENE.seed);
         gl.drawArrays(gl.TRIANGLES, 0, 3);
       },

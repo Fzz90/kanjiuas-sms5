@@ -103,16 +103,14 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   text-align: center;
 }
 
-/* Single purposeful translucent orbital nav bar (R-10 dose cap = 1) with opaque fallback for legacy browsers. */
+/* Single purposeful orbital nav bar — avoids backdrop-filter blur stalls over live background on legacy Chrome/Safari. */
 .mode-nav {
   display: flex;
   align-items: center;
   padding: 5px;
   gap: 4px;
   border: 1px solid var(--accent-border-subtle);
-  background: rgba(14, 16, 38, 0.90);
-  -webkit-backdrop-filter: blur(10px);
-  backdrop-filter: blur(10px);
+  background: rgba(11, 13, 31, 0.95);
   border-radius: 999px;
   box-shadow: var(--surface-sheen), var(--shadow);
   max-width: 100%;

@@ -164,7 +164,10 @@ export default function WritingBox({ number, strokes, onChange, onActivity, asse
               if (event.animationName === 'write-stroke' && event.target === event.currentTarget.lastElementChild && onAnswerAnimationEnd) onAnswerAnimationEnd();
             }}
           >
-            {asset.paths.map((d, i) => <path key={i} d={d} pathLength="1" style={{ '--stroke-delay': `${.5 + (localReplay ? 0 : delay) + i * .58}s` }} />)}
+            {asset.paths.map((d, i) => {
+              const strokeDelay = `${.5 + (localReplay ? 0 : delay) + i * .58}s`;
+              return <path key={i} d={d} pathLength="1" style={{ '--stroke-delay': strokeDelay, WebkitAnimationDelay: strokeDelay, animationDelay: strokeDelay }} />;
+            })}
           </g>
         )}
       </svg>

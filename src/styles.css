@@ -93,7 +93,7 @@ h1, h2 { text-wrap: balance; }
 .guide-center { fill: var(--guide); opacity: .78; }
 .answer-shadow path { stroke: var(--guide); stroke-width: 4.8; stroke-linecap: round; stroke-linejoin: round; }
 .user-ink path { stroke: var(--ink); stroke-width: 2.8; stroke-linecap: round; stroke-linejoin: round; }
-.answer-animation path { stroke: var(--accent-stroke); stroke-width: 2.8; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; -webkit-animation: write-stroke .5s linear var(--stroke-delay) both; animation: write-stroke .5s linear var(--stroke-delay) both; }
+.answer-animation path { stroke: var(--accent-stroke); stroke-width: 2.8; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; -webkit-animation-name: write-stroke; -webkit-animation-duration: .5s; -webkit-animation-timing-function: linear; -webkit-animation-fill-mode: both; animation-name: write-stroke; animation-duration: .5s; animation-timing-function: linear; animation-fill-mode: both; }
 .cell-actions { display: flex; justify-content: flex-end; gap: 5px; padding: 2px 5px 5px; }
 .icon-button { border: none; background: transparent; color: var(--muted); display: grid; place-items: center; width: 44px; height: 44px; border-radius: 9px; }
 .okurigana { font-size: 30px; padding: 0 2px; }

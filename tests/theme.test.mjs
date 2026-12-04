@@ -97,6 +97,7 @@ test('CSS and JS sources stay free of legacy Chrome/Safari breaking features', (
   for (const rel of cssFiles) {
     const css = readFileSync(resolve(process.cwd(), rel), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
     assert.equal(css.includes('color-mix('), false, `${rel} must not use color-mix()`);
+    assert.equal(css.includes('backdrop-filter'), false, `${rel} must not use backdrop-filter over animated canvas`);
     assert.equal(/(?:^|[;{\s])inset\s*:/.test(css.replace(/@supports\s+not\s*\(inset:\s*0\)/g, '')), false, `${rel} must not use inset shorthand`);
     assert.equal(/#[0-9a-fA-F]{8}\b/.test(css), false, `${rel} must not use 8-digit hex colors`);
     assert.equal(/\b(?:padding|margin)-(?:inline|block)\s*:/.test(css), false, `${rel} must not use logical padding/margin shorthands`);
@@ -104,7 +105,9 @@ test('CSS and JS sources stay free of legacy Chrome/Safari breaking features', (
 
   const jsFiles = [
     'src/App.jsx',
+    'src/components/SpaceBackground.jsx',
     'src/components/WritingBox.jsx',
+    'src/lib/background-budget.js',
     'src/lib/bank.js',
     'src/lib/grading.js',
     'src/lib/meaning-quiz.js',

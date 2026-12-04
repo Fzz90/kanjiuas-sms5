@@ -1,4 +1,35 @@
-export const BACKGROUND_BUDGET = Object.freeze({ pixels: 1_000_000, dpr: 1.5, fps: 30 });
+export const BACKGROUND_BUDGET = Object.freeze({ pixels: 480_000, dpr: 1.0, fps: 30 });
+
+const SOFTWARE_RENDERER_RE = /swiftshader|llvmpipe|softpipe|software|microsoft basic render|angle.*warp/i;
+
+export function isSoftwareWebGLRenderer(rendererName) {
+  return typeof rendererName === 'string' && SOFTWARE_RENDERER_RE.test(rendererName);
+}
+
+export function shouldPreferCssBackground(env = {}) {
+  const userAgent = String(env.userAgent || '');
+  const hardwareConcurrency = Number(env.hardwareConcurrency || 0);
+  const deviceMemory = Number(env.deviceMemory || 0);
+  const saveData = Boolean(env.saveData);
+
+  if (saveData) return true;
+  if (hardwareConcurrency > 0 && hardwareConcurrency <= 2) return true;
+  if (deviceMemory > 0 && deviceMemory <= 2) return true;
+
+  // Legacy Chrome (< 80) and older Android WebViews often stall on full-screen WebGL shaders.
+  const chromeMatch = userAgent.match(/(?:Chrome|CriOS)\/(\d+)/i);
+  if (chromeMatch && parseInt(chromeMatch[1], 10) < 80) return true;
+
+  // Legacy Safari (< 14) and legacy iOS WebKit (< 14) perform much more smoothly on composited CSS layers.
+  const iosMatch = userAgent.match(/OS (\d+)_(\d+)/i);
+  if (iosMatch && /iPhone|iPad|iPod/i.test(userAgent) && parseInt(iosMatch[1], 10) < 14) return true;
+
+  const isSafari = /Safari\//i.test(userAgent) && !/Chrome|CriOS|Chromium|Edg|OPR|Android/i.test(userAgent);
+  const versionMatch = userAgent.match(/Version\/(\d+)/i);
+  if (isSafari && versionMatch && parseInt(versionMatch[1], 10) < 14) return true;
+
+  return false;
+}
 
 export function backgroundSize(width, height, pixelRatio = 1, quality = 1, maxViewport = [Infinity, Infinity], maxBuffer = Infinity) {
   const w = Math.max(1, width), h = Math.max(1, height);
