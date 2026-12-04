@@ -1,0 +1,6720 @@
+[
+  {
+    "tm": 9,
+    "k": "島",
+    "w": [
+      {
+        "word": "半島",
+        "reading": "はんとう",
+        "meanings_id": [
+          "semenanjung"
+        ],
+        "meanings_en": [
+          "peninsula"
+        ]
+      },
+      {
+        "word": "列島",
+        "reading": "れっとう",
+        "meanings_id": [
+          "kepulauan"
+        ],
+        "meanings_en": [
+          "archipelago"
+        ]
+      },
+      {
+        "word": "無人島",
+        "reading": "むじんとう",
+        "meanings_id": [
+          "pulau tak berpenghuni"
+        ],
+        "meanings_en": [
+          "uninhabited island"
+        ]
+      },
+      {
+        "word": "島民",
+        "reading": "とうみん",
+        "meanings_id": [
+          "warga pulau",
+          "penghuni pulau"
+        ],
+        "meanings_en": [
+          "islanders"
+        ]
+      },
+      {
+        "word": "人工島",
+        "reading": "じんこうとう",
+        "meanings_id": [
+          "pulau buatan"
+        ],
+        "meanings_en": [
+          "artificial island"
+        ]
+      },
+      {
+        "word": "浦島効果",
+        "reading": "うらしまこうか",
+        "meanings_id": [
+          "efek Urashima (dilatasi waktu)"
+        ],
+        "meanings_en": [
+          "time dilation"
+        ]
+      },
+      {
+        "word": "島国根性",
+        "reading": "しまぐにこんじょう",
+        "meanings_id": [
+          "mentalitas negara kepulauan",
+          "insularisme"
+        ],
+        "meanings_en": [
+          "island-nation mentality",
+          "insularism"
+        ]
+      },
+      {
+        "word": "島",
+        "reading": "しま",
+        "meanings_id": [
+          "pulau"
+        ],
+        "meanings_en": [
+          "island"
+        ]
+      },
+      {
+        "word": "小島",
+        "reading": "こじま",
+        "meanings_id": [
+          "pulau kecil"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "宝島",
+        "reading": "たからじま",
+        "meanings_id": [
+          "pulau harta karun"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "孤島",
+        "reading": "ことう",
+        "meanings_id": [
+          "pulau terisolasi"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "島流し",
+        "reading": "しまながし",
+        "meanings_id": [
+          "pengasingan ke pulau"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "離島",
+        "reading": "りとう",
+        "meanings_id": [
+          "pulau terpencil"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "島国",
+        "reading": "しまぐに",
+        "meanings_id": [
+          "negara kepulauan"
+        ],
+        "meanings_en": [
+          "island country"
+        ]
+      }
+    ]
+  },
+  {
+    "tm": 9,
+    "k": "陸",
+    "w": [
+      {
+        "word": "大陸",
+        "reading": "たいりく",
+        "meanings_id": [
+          "benua"
+        ],
+        "meanings_en": [
+          "continent"
+        ]
+      },
+      {
+        "word": "着陸",
+        "reading": "ちゃくりく",
+        "meanings_id": [
+          "pendaratan"
+        ],
+        "meanings_en": [
+          "landing"
+        ]
+      },
+      {
+        "word": "上陸",
+        "reading": "じょうりく",
+        "meanings_id": [
+          "mendarat",
+          "naik ke darat",
+          "berlabuh"
+        ],
+        "meanings_en": [
+          "going ashore"
+        ]
+      },
+      {
+        "word": "陸軍",
+        "reading": "りくぐん",
+        "meanings_id": [
+          "angkatan darat",
+          "tentara"
+        ],
+        "meanings_en": [
+          "army"
+        ]
+      },
+      {
+        "word": "陸上",
+        "reading": "りくじょう",
+        "meanings_id": [
+          "di atas daratan",
+          "olahraga atletik"
+        ],
+        "meanings_en": [
+          "track and field"
+        ]
+      },
+      {
+        "word": "陸",
+        "reading": "りく",
+        "meanings_id": [
+          "daratan"
+        ],
+        "meanings_en": [
+          "land"
+        ]
+      }
+    ]
+  },
+  {
+    "tm": 9,
+    "k": "港",
+    "w": [
+      {
+        "word": "空港",
+        "reading": "くうこう",
+        "meanings_id": [
+          "bandara"
+        ],
+        "meanings_en": [
+          "airport"
+        ]
+      },
+      {
+        "word": "神戸港",
+        "reading": "こうべこう",
+        "meanings_id": [
+          "Pelabuhan Kobe"
+        ],
+        "meanings_en": [
+          "Kobe Port"
+        ]
+      },
+      {
+        "word": "港町",
+        "reading": "みなとまち",
+        "meanings_id": [
+          "kota pelabuhan"
+        ],
+        "meanings_en": [
+          "port town"
+        ]
+      },
+      {
+        "word": "港",
+        "reading": "みなと",
+        "meanings_id": [
+          "pelabuhan"
+        ],
+        "meanings_en": [
+          "port"
+        ]
+      },
+      {
+        "word": "寄港",
+        "reading": "きこう",
+        "meanings_id": [
+          "singgah di pelabuhan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "漁港",
+        "reading": "ぎょこう",
+        "meanings_id": [
+          "pelabuhan perikanan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "港湾",
+        "reading": "こうわん",
+        "meanings_id": [
+          "pelabuhan",
+          "kawasan pelabuhan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "出港",
+        "reading": "しゅっこう",
+        "meanings_id": [
+          "berangkat dari pelabuhan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "港口",
+        "reading": "こうこう",
+        "meanings_id": [
+          "pintu masuk pelabuhan"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 9,
+    "k": "橋",
+    "w": [
+      {
+        "word": "鉄橋",
+        "reading": "てっきょう",
+        "meanings_id": [
+          "jembatan besi",
+          "jembatan kereta api"
+        ],
+        "meanings_en": [
+          "iron bridge; railway bridge"
+        ]
+      },
+      {
+        "word": "歩道橋",
+        "reading": "ほどうきょう",
+        "meanings_id": [
+          "jembatan penyeberangan pejalan kaki",
+          "jembatan penyeberangan"
+        ],
+        "meanings_en": [
+          "pedestrian bridge"
+        ]
+      },
+      {
+        "word": "つり橋",
+        "reading": "つりばし",
+        "meanings_id": [
+          "jembatan gantung"
+        ],
+        "meanings_en": [
+          "suspension bridge"
+        ]
+      },
+      {
+        "word": "橋",
+        "reading": "はし",
+        "meanings_id": [
+          "jembatan"
+        ],
+        "meanings_en": [
+          "bridge"
+        ]
+      },
+      {
+        "word": "架橋",
+        "reading": "かきょう",
+        "meanings_id": [
+          "pembangunan jembatan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "陸橋",
+        "reading": "りっきょう",
+        "meanings_id": [
+          "jembatan darat",
+          "jembatan layang"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "石橋",
+        "reading": "いしばし",
+        "meanings_id": [
+          "jembatan batu"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "木橋",
+        "reading": "もっきょう",
+        "meanings_id": [
+          "jembatan kayu"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "高架橋",
+        "reading": "こうかきょう",
+        "meanings_id": [
+          "jembatan layang"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "桟橋",
+        "reading": "さんばし",
+        "meanings_id": [
+          "dermaga"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "橋梁",
+        "reading": "きょうりょう",
+        "meanings_id": [
+          "jembatan (istilah teknis)"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "架け橋",
+        "reading": "かけはし",
+        "meanings_id": [
+          "jembatan penghubung",
+          "penghubung secara kiasan"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 9,
+    "k": "交",
+    "w": [
+      {
+        "word": "交番",
+        "reading": "こうばん",
+        "meanings_id": [
+          "pos polisi"
+        ],
+        "meanings_en": [
+          "police box"
+        ]
+      },
+      {
+        "word": "交差点",
+        "reading": "こうさてん",
+        "meanings_id": [
+          "persimpangan",
+          "persimpangan jalan"
+        ],
+        "meanings_en": [
+          "intersection"
+        ]
+      },
+      {
+        "word": "交通事故",
+        "reading": "こうつうじこ",
+        "meanings_id": [
+          "kecelakaan lalu lintas"
+        ],
+        "meanings_en": [
+          "traffic accident"
+        ]
+      },
+      {
+        "word": "交換",
+        "reading": "こうかん",
+        "meanings_id": [
+          "pertukaran",
+          "menukar (barang/kontak)"
+        ],
+        "meanings_en": [
+          "exchange"
+        ]
+      },
+      {
+        "word": "外交官",
+        "reading": "がいこうかん",
+        "meanings_id": [
+          "diplomat"
+        ],
+        "meanings_en": [
+          "diplomat"
+        ]
+      },
+      {
+        "word": "交じる",
+        "reading": "まじる",
+        "meanings_id": [
+          "bercampur"
+        ],
+        "meanings_en": [
+          "to mix"
+        ]
+      },
+      {
+        "word": "交わす",
+        "reading": "かわす",
+        "meanings_id": [
+          "saling bertukar (salam, senyum, janji, jabat tangan)",
+          "untuk menukar"
+        ],
+        "meanings_en": [
+          "to exchange"
+        ]
+      },
+      {
+        "word": "交代",
+        "reading": "こうたい",
+        "meanings_id": [
+          "pergantian"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "交錯",
+        "reading": "こうさく",
+        "meanings_id": [
+          "bersilangan",
+          "bercampur"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "交差",
+        "reading": "こうさ",
+        "meanings_id": [
+          "persilangan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "交際",
+        "reading": "こうさい",
+        "meanings_id": [
+          "pergaulan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "交遊",
+        "reading": "こうゆう",
+        "meanings_id": [
+          "bersosialisasi",
+          "pergaulan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "混交",
+        "reading": "こんこう",
+        "meanings_id": [
+          "campur aduk",
+          "percampuran"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "交わる",
+        "reading": "まじわる",
+        "meanings_id": [
+          "bersilangan",
+          "berinteraksi"
+        ],
+        "meanings_en": [
+          "to cross"
+        ]
+      }
+    ]
+  },
+  {
+    "tm": 9,
+    "k": "申",
+    "w": [
+      {
+        "word": "申す",
+        "reading": "もうす",
+        "meanings_id": [
+          "berkata",
+          "mengatakan"
+        ],
+        "meanings_en": [
+          "to tell; My name is ..."
+        ]
+      },
+      {
+        "word": "申し上げる",
+        "reading": "もうしあげる",
+        "meanings_id": [
+          "mengatakan",
+          "menyampaikan"
+        ],
+        "meanings_en": [
+          "I humbly tell you"
+        ]
+      },
+      {
+        "word": "申し込む",
+        "reading": "もうしこむ",
+        "meanings_id": [
+          "mendaftar",
+          "mengajukan permohonan"
+        ],
+        "meanings_en": [
+          "to apply"
+        ]
+      },
+      {
+        "word": "申し訳ない",
+        "reading": "もうしわけない",
+        "meanings_id": [
+          "maaf",
+          "mohon maaf"
+        ],
+        "meanings_en": [
+          "I'm sorry."
+        ]
+      },
+      {
+        "word": "申し出る",
+        "reading": "もうしでる",
+        "meanings_id": [
+          "melapor",
+          "mengajukan diri",
+          "menyampaikan secara resmi",
+          "menawarkan"
+        ],
+        "meanings_en": [
+          "to offer"
+        ]
+      },
+      {
+        "word": "申請書",
+        "reading": "しんせいしょ",
+        "meanings_id": [
+          "formulir permohonan",
+          "surat permohonan",
+          "formulir pendaftaran"
+        ],
+        "meanings_en": [
+          "application form"
+        ]
+      },
+      {
+        "word": "申請",
+        "reading": "しんせい",
+        "meanings_id": [
+          "pengajuan",
+          "permohonan resmi"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "申告",
+        "reading": "しんこく",
+        "meanings_id": [
+          "melaporkan",
+          "deklarasi"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "申出",
+        "reading": "もうしで",
+        "meanings_id": [
+          "permintaan",
+          "penyampaian maksud"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "申述",
+        "reading": "しんじゅつ",
+        "meanings_id": [
+          "pernyataan",
+          "keterangan"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 9,
+    "k": "神",
+    "w": [
+      {
+        "word": "神",
+        "reading": "かみ",
+        "meanings_id": [
+          "Tuhan",
+          "dewa"
+        ],
+        "meanings_en": [
+          "god"
+        ]
+      },
+      {
+        "word": "神様",
+        "reading": "かみさま",
+        "meanings_id": [
+          "Tuhan",
+          "dewa"
+        ],
+        "meanings_en": [
+          "god"
+        ]
+      },
+      {
+        "word": "神社",
+        "reading": "じんじゃ",
+        "meanings_id": [
+          "kuil (Shinto)"
+        ],
+        "meanings_en": [
+          "shrine"
+        ]
+      },
+      {
+        "word": "神経",
+        "reading": "しんけい",
+        "meanings_id": [
+          "saraf"
+        ],
+        "meanings_en": [
+          "nerve"
+        ]
+      },
+      {
+        "word": "精神",
+        "reading": "せいしん",
+        "meanings_id": [
+          "mental",
+          "batin"
+        ],
+        "meanings_en": [
+          "mind"
+        ]
+      },
+      {
+        "word": "神話",
+        "reading": "しんわ",
+        "meanings_id": [
+          "mitos"
+        ],
+        "meanings_en": [
+          "myth"
+        ]
+      },
+      {
+        "word": "神道",
+        "reading": "しんとう",
+        "meanings_id": [
+          "Shinto"
+        ],
+        "meanings_en": [
+          "Shinto"
+        ]
+      },
+      {
+        "word": "神戸",
+        "reading": "こうべ",
+        "meanings_id": [
+          "Kobe"
+        ],
+        "meanings_en": [
+          "Kobe"
+        ]
+      }
+    ]
+  },
+  {
+    "tm": 9,
+    "k": "様",
+    "w": [
+      {
+        "word": "お客様",
+        "reading": "おきゃくさま",
+        "meanings_id": [
+          "tamu",
+          "pelanggan"
+        ],
+        "meanings_en": [
+          "customer"
+        ]
+      },
+      {
+        "word": "皆様",
+        "reading": "みなさま",
+        "meanings_id": [
+          "Bapak/Ibu sekalian",
+          "semua orang"
+        ],
+        "meanings_en": [
+          "everyone"
+        ]
+      },
+      {
+        "word": "神様",
+        "reading": "かみさま",
+        "meanings_id": [
+          "Tuhan",
+          "dewa"
+        ],
+        "meanings_en": [
+          "God"
+        ]
+      },
+      {
+        "word": "王様",
+        "reading": "おうさま",
+        "meanings_id": [
+          "raja"
+        ],
+        "meanings_en": [
+          "king"
+        ]
+      },
+      {
+        "word": "様々",
+        "reading": "さまざま",
+        "meanings_id": [
+          "bermacam-macam",
+          "berbagai"
+        ],
+        "meanings_en": [
+          "various"
+        ]
+      },
+      {
+        "word": "様子",
+        "reading": "ようす",
+        "meanings_id": [
+          "keadaan",
+          "gelagat"
+        ],
+        "meanings_en": [
+          "condition"
+        ]
+      },
+      {
+        "word": "模様",
+        "reading": "もよう",
+        "meanings_id": [
+          "corak",
+          "pola"
+        ],
+        "meanings_en": [
+          "pattern"
+        ]
+      },
+      {
+        "word": "同様",
+        "reading": "どうよう",
+        "meanings_id": [
+          "sama",
+          "serupa"
+        ],
+        "meanings_en": [
+          "similarly"
+        ]
+      },
+      {
+        "word": "多様",
+        "reading": "たよう",
+        "meanings_id": [
+          "beragam"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "様式",
+        "reading": "ようしき",
+        "meanings_id": [
+          "gaya",
+          "bentuk baku"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "田中様",
+        "reading": "たなかさま",
+        "meanings_id": [
+          "Tuan/Nyonya Tanaka"
+        ],
+        "meanings_en": [
+          "Mr./Ms. Tanaka"
+        ]
+      }
+    ]
+  },
+  {
+    "tm": 9,
+    "k": "信",
+    "w": [
+      {
+        "word": "信号",
+        "reading": "しんごう",
+        "meanings_id": [
+          "lampu lalu lintas"
+        ],
+        "meanings_en": [
+          "traffic light"
+        ]
+      },
+      {
+        "word": "信用",
+        "reading": "しんよう",
+        "meanings_id": [
+          "kepercayaan"
+        ],
+        "meanings_en": [
+          "trust"
+        ]
+      },
+      {
+        "word": "自信",
+        "reading": "じしん",
+        "meanings_id": [
+          "kepercayaan diri",
+          "percaya diri"
+        ],
+        "meanings_en": [
+          "confidence"
+        ]
+      },
+      {
+        "word": "信仰",
+        "reading": "しんこう",
+        "meanings_id": [
+          "kepercayaan (agama)"
+        ],
+        "meanings_en": [
+          "faith"
+        ]
+      },
+      {
+        "word": "信じる",
+        "reading": "しんじる",
+        "meanings_id": [
+          "memercayai"
+        ],
+        "meanings_en": [
+          "to believe"
+        ]
+      },
+      {
+        "word": "信頼",
+        "reading": "しんらい",
+        "meanings_id": [
+          "kepercayaan",
+          "mengandalkan"
+        ],
+        "meanings_en": [
+          "trust"
+        ]
+      },
+      {
+        "word": "受信",
+        "reading": "じゅしん",
+        "meanings_id": [
+          "penerimaan pesan/sinyal"
+        ],
+        "meanings_en": [
+          "reception of a message"
+        ]
+      }
+    ]
+  },
+  {
+    "tm": 9,
+    "k": "調",
+    "w": [
+      {
+        "word": "調べる",
+        "reading": "しらべる",
+        "meanings_id": [
+          "memeriksa",
+          "mencari tahu",
+          "menyelidiki"
+        ],
+        "meanings_en": [
+          "to investigate"
+        ]
+      },
+      {
+        "word": "調査",
+        "reading": "ちょうさ",
+        "meanings_id": [
+          "penyelidikan",
+          "penelitian",
+          "survei",
+          "investigasi"
+        ],
+        "meanings_en": [
+          "investigation"
+        ]
+      },
+      {
+        "word": "調える",
+        "reading": "ととのえる",
+        "meanings_id": [
+          "menyiapkan",
+          "melengkapi",
+          "menyelaraskan",
+          "mengatur",
+          "merapikan"
+        ],
+        "meanings_en": [
+          "to arrange"
+        ]
+      },
+      {
+        "word": "強調する",
+        "reading": "きょうちょうする",
+        "meanings_id": [
+          "menekankan",
+          "menegaskan"
+        ],
+        "meanings_en": [
+          "to emphasize"
+        ]
+      },
+      {
+        "word": "調子",
+        "reading": "ちょうし",
+        "meanings_id": [
+          "kondisi",
+          "keadaan",
+          "performa"
+        ],
+        "meanings_en": [
+          "condition"
+        ]
+      },
+      {
+        "word": "調味料",
+        "reading": "ちょうみりょう",
+        "meanings_id": [
+          "bumbu",
+          "bahan penyedap"
+        ],
+        "meanings_en": [
+          "seasoning"
+        ]
+      },
+      {
+        "word": "調節",
+        "reading": "ちょうせつ",
+        "meanings_id": [
+          "pengaturan",
+          "penyesuaian"
+        ],
+        "meanings_en": [
+          "adjustment"
+        ]
+      },
+      {
+        "word": "調理師",
+        "reading": "ちょうりし",
+        "meanings_id": [
+          "koki",
+          "juru masak"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "調理室",
+        "reading": "ちょうりしつ",
+        "meanings_id": [
+          "ruang pengolahan makanan",
+          "dapur masak"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "調理器具",
+        "reading": "ちょうりきぐ",
+        "meanings_id": [
+          "peralatan masak"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "調う",
+        "reading": "ととのう",
+        "meanings_id": [
+          "teratur",
+          "siap",
+          "rapi"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 9,
+    "k": "査",
+    "w": [
+      {
+        "word": "調査",
+        "reading": "ちょうさ",
+        "meanings_id": [
+          "penyelidikan",
+          "investigasi",
+          "survei"
+        ],
+        "meanings_en": [
+          "investigation",
+          "investigate"
+        ]
+      },
+      {
+        "word": "検査",
+        "reading": "けんさ",
+        "meanings_id": [
+          "pemeriksaan",
+          "inspeksi"
+        ],
+        "meanings_en": [
+          "inspection"
+        ]
+      },
+      {
+        "word": "捜査",
+        "reading": "そうさ",
+        "meanings_id": [
+          "penyelidikan polisi",
+          "investigasi kepolisian"
+        ],
+        "meanings_en": [
+          "police investigation"
+        ]
+      },
+      {
+        "word": "審査",
+        "reading": "しんさ",
+        "meanings_id": [
+          "penyaringan",
+          "seleksi",
+          "peninjauan"
+        ],
+        "meanings_en": [
+          "screening"
+        ]
+      },
+      {
+        "word": "巡査",
+        "reading": "じゅんさ",
+        "meanings_id": [
+          "petugas polisi",
+          "polisi patroli"
+        ],
+        "meanings_en": [
+          "police officer"
+        ]
+      },
+      {
+        "word": "監査",
+        "reading": "かんさ",
+        "meanings_id": [
+          "audit",
+          "pemeriksaan keuangan"
+        ],
+        "meanings_en": [
+          "audit"
+        ]
+      },
+      {
+        "word": "査定",
+        "reading": "さてい",
+        "meanings_id": [
+          "penilaian",
+          "penaksiran (nilai, kerusakan, dll.)"
+        ],
+        "meanings_en": [
+          "assessment (of value, damage, etc)"
+        ]
+      }
+    ]
+  },
+  {
+    "tm": 9,
+    "k": "相",
+    "w": [
+      {
+        "word": "相談する",
+        "reading": "そうだんする",
+        "meanings_id": [
+          "berkonsultasi",
+          "berdiskusi",
+          "meminta saran",
+          "konsultasi"
+        ],
+        "meanings_en": [
+          "to consult"
+        ]
+      },
+      {
+        "word": "相手",
+        "reading": "あいて",
+        "meanings_id": [
+          "pasangan",
+          "rekan",
+          "lawan",
+          "teman bicara"
+        ],
+        "meanings_en": [
+          "partner"
+        ]
+      },
+      {
+        "word": "首相",
+        "reading": "しゅしょう",
+        "meanings_id": [
+          "perdana menteri"
+        ],
+        "meanings_en": [
+          "prime minister"
+        ]
+      },
+      {
+        "word": "相違",
+        "reading": "そうい",
+        "meanings_id": [
+          "perbedaan",
+          "ketidaksesuaian"
+        ],
+        "meanings_en": [
+          "difference"
+        ]
+      },
+      {
+        "word": "相変わらず",
+        "reading": "あいかわらず",
+        "meanings_id": [
+          "seperti biasa",
+          "seperti sebelumnya",
+          "tetap seperti sebelumnya"
+        ],
+        "meanings_en": [
+          "as before"
+        ]
+      },
+      {
+        "word": "相当",
+        "reading": "そうとう",
+        "meanings_id": [
+          "sangat",
+          "cukup",
+          "sepadan",
+          "setara"
+        ],
+        "meanings_en": [
+          "considerably"
+        ]
+      },
+      {
+        "word": "相撲",
+        "reading": "すもう",
+        "meanings_id": [
+          "sumo",
+          "olahraga gulat tradisional Jepang"
+        ],
+        "meanings_en": [
+          "sumo wrestling"
+        ]
+      },
+      {
+        "word": "相続",
+        "reading": "そうぞく",
+        "meanings_id": [
+          "warisan",
+          "pewarisan"
+        ],
+        "meanings_en": [
+          "inheritance"
+        ]
+      }
+    ]
+  },
+  {
+    "tm": 10,
+    "k": "談",
+    "w": [
+      {
+        "word": "冗談",
+        "reading": "じょうだん",
+        "meanings_id": [
+          "lelucon",
+          "candaan",
+          "bercanda"
+        ],
+        "meanings_en": [
+          "joke"
+        ]
+      },
+      {
+        "word": "会談",
+        "reading": "かいだん",
+        "meanings_id": [
+          "pertemuan resmi",
+          "perundingan",
+          "konferensi (antar pemimpin)"
+        ],
+        "meanings_en": [
+          "talk",
+          "conference"
+        ]
+      },
+      {
+        "word": "対談",
+        "reading": "たいだん",
+        "meanings_id": [
+          "wawancara",
+          "percakapan dua orang",
+          "dialog dua orang"
+        ],
+        "meanings_en": [
+          "interview"
+        ]
+      },
+      {
+        "word": "相談する",
+        "reading": "そうだんする",
+        "meanings_id": [
+          "konsultasi",
+          "berkonsultasi",
+          "diskusi",
+          "minta pendapat"
+        ],
+        "meanings_en": [
+          "to consult"
+        ]
+      },
+      {
+        "word": "雑談",
+        "reading": "ざつだん",
+        "meanings_id": [
+          "obrolan santai",
+          "mengobrol ringan",
+          "basa-basi"
+        ],
+        "meanings_en": [
+          "chat"
+        ]
+      },
+      {
+        "word": "座談会",
+        "reading": "ざだんかい",
+        "meanings_id": [
+          "diskusi santai",
+          "simposium"
+        ],
+        "meanings_en": [
+          "round-table talk"
+        ]
+      },
+      {
+        "word": "懇談会",
+        "reading": "こんだんかい",
+        "meanings_id": [
+          "pertemuan ramah tamah",
+          "diskusi akrab"
+        ],
+        "meanings_en": [
+          "round-table talk"
+        ]
+      }
+    ]
+  },
+  {
+    "tm": 10,
+    "k": "案",
+    "w": [
+      {
+        "word": "案内",
+        "reading": "あんない",
+        "meanings_id": [
+          "memandu",
+          "panduan",
+          "petunjuk",
+          "menunjukkan jalan"
+        ],
+        "meanings_en": [
+          "to guide"
+        ]
+      },
+      {
+        "word": "提案",
+        "reading": "ていあん",
+        "meanings_id": [
+          "usulan",
+          "proposal",
+          "penawaran"
+        ],
+        "meanings_en": [
+          "proposal"
+        ]
+      },
+      {
+        "word": "案外",
+        "reading": "あんがい",
+        "meanings_id": [
+          "di luar dugaan",
+          "tidak disangka",
+          "ternyata"
+        ],
+        "meanings_en": [
+          "unexpectedly"
+        ]
+      },
+      {
+        "word": "名案",
+        "reading": "めいあん",
+        "meanings_id": [
+          "ide bagus",
+          "ide cemerlang"
+        ],
+        "meanings_en": [
+          "good idea"
+        ]
+      },
+      {
+        "word": "案の定",
+        "reading": "あんのじょう",
+        "meanings_id": [
+          "seperti yang diduga",
+          "sesuai dugaan"
+        ],
+        "meanings_en": [
+          "as expected"
+        ]
+      },
+      {
+        "word": "案",
+        "reading": "あん",
+        "meanings_id": [
+          "rencana",
+          "usulan"
+        ],
+        "meanings_en": [
+          "plan"
+        ]
+      },
+      {
+        "word": "答案用紙",
+        "reading": "とうあんようし",
+        "meanings_id": [
+          "lembar jawaban"
+        ],
+        "meanings_en": [
+          "answer sheet"
+        ]
+      },
+      {
+        "word": "法案",
+        "reading": "ほうあん",
+        "meanings_id": [
+          "rancangan undang-undang"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "廃案",
+        "reading": "はいあん",
+        "meanings_id": [
+          "pembatalan usulan RUU",
+          "RUU yang dibatalkan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "原案",
+        "reading": "げんあん",
+        "meanings_id": [
+          "konsep awal",
+          "rancangan asli"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "案件",
+        "reading": "あんけん",
+        "meanings_id": [
+          "perkara",
+          "kasus",
+          "kasus yang belum terpecahkan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "案内役",
+        "reading": "あんないやく",
+        "meanings_id": [
+          "host pemandu",
+          "pemandu"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 10,
+    "k": "内",
+    "w": [
+      {
+        "word": "案内",
+        "reading": "あんない",
+        "meanings_id": [
+          "panduan",
+          "petunjuk",
+          "bimbingan",
+          "memandu"
+        ],
+        "meanings_en": [
+          "to guide"
+        ]
+      },
+      {
+        "word": "国内",
+        "reading": "こくない",
+        "meanings_id": [
+          "dalam negeri",
+          "domestik"
+        ],
+        "meanings_en": [
+          "domestic"
+        ]
+      },
+      {
+        "word": "内容",
+        "reading": "ないよう",
+        "meanings_id": [
+          "isi",
+          "konten"
+        ],
+        "meanings_en": [
+          "content"
+        ]
+      },
+      {
+        "word": "境内",
+        "reading": "けいだい",
+        "meanings_id": [
+          "kompleks kuil",
+          "halaman kuil"
+        ],
+        "meanings_en": [
+          "temple compound"
+        ]
+      },
+      {
+        "word": "十日以内",
+        "reading": "とおかいない",
+        "meanings_id": [
+          "dalam waktu 10 hari"
+        ],
+        "meanings_en": [
+          "within ten days"
+        ]
+      },
+      {
+        "word": "家内",
+        "reading": "かない",
+        "meanings_id": [
+          "istri saya"
+        ],
+        "meanings_en": [
+          "my wife"
+        ]
+      },
+      {
+        "word": "内",
+        "reading": "うち",
+        "meanings_id": [
+          "di dalam"
+        ],
+        "meanings_en": [
+          "inside"
+        ]
+      },
+      {
+        "word": "内科",
+        "reading": "ないか",
+        "meanings_id": [
+          "penyakit dalam"
+        ],
+        "meanings_en": [
+          "internal medicine"
+        ]
+      }
+    ]
+  },
+  {
+    "tm": 10,
+    "k": "君",
+    "w": [
+      {
+        "word": "君主",
+        "reading": "くんしゅ",
+        "meanings_id": [
+          "penguasa",
+          "raja",
+          "kaisar",
+          "penguasa negara"
+        ],
+        "meanings_en": [
+          "ruler"
+        ]
+      },
+      {
+        "word": "君",
+        "reading": "きみ",
+        "meanings_id": [
+          "kamu"
+        ],
+        "meanings_en": [
+          "you"
+        ]
+      },
+      {
+        "word": "山本君",
+        "reading": "やまもとくん",
+        "meanings_id": [
+          "Tuan Yamamoto",
+          "Saudara Yamamoto"
+        ],
+        "meanings_en": [
+          "Mr. Yamamoto"
+        ]
+      },
+      {
+        "word": "君達",
+        "reading": "きみたち",
+        "meanings_id": [
+          "kalian",
+          "kamu sekalian"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "君国",
+        "reading": "くんこく",
+        "meanings_id": [
+          "raja dan negara",
+          "tanah air"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "諸君",
+        "reading": "しょくん",
+        "meanings_id": [
+          "saudara-saudara",
+          "hadirin sekalian"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "君子",
+        "reading": "くんし",
+        "meanings_id": [
+          "orang yang berilmu",
+          "orang berbudi luhur"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "君主制",
+        "reading": "くんしゅせい",
+        "meanings_id": [
+          "sistem monarki"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 10,
+    "k": "達",
+    "w": [
+      {
+        "word": "友達",
+        "reading": "ともだち",
+        "meanings_id": [
+          "teman",
+          "sahabat"
+        ],
+        "meanings_en": [
+          "friend"
+        ]
+      },
+      {
+        "word": "速達",
+        "reading": "そくたつ",
+        "meanings_id": [
+          "pos ekspres",
+          "pengiriman ekspres",
+          "surat kilat",
+          "pengiriman cepat"
+        ],
+        "meanings_en": [
+          "express mail"
+        ]
+      },
+      {
+        "word": "発達",
+        "reading": "はったつ",
+        "meanings_id": [
+          "perkembangan",
+          "pertumbuhan",
+          "berkembang",
+          "maju"
+        ],
+        "meanings_en": [
+          "to develop"
+        ]
+      },
+      {
+        "word": "達人",
+        "reading": "たつじん",
+        "meanings_id": [
+          "ahli",
+          "pakar",
+          "master"
+        ],
+        "meanings_en": [
+          "expert"
+        ]
+      },
+      {
+        "word": "私達",
+        "reading": "わたしたち",
+        "meanings_id": [
+          "kita",
+          "kami"
+        ],
+        "meanings_en": [
+          "we"
+        ]
+      },
+      {
+        "word": "上達する",
+        "reading": "じょうたつする",
+        "meanings_id": [
+          "peningkatan",
+          "makin jago",
+          "meningkat (kemampuan)"
+        ],
+        "meanings_en": [
+          "to improve"
+        ]
+      },
+      {
+        "word": "配達",
+        "reading": "はいたつ",
+        "meanings_id": [
+          "pengiriman",
+          "pengiriman barang",
+          "kurir"
+        ],
+        "meanings_en": [
+          "delivery"
+        ]
+      },
+      {
+        "word": "達する",
+        "reading": "たっする",
+        "meanings_id": [
+          "mencapai"
+        ],
+        "meanings_en": [
+          "to reach"
+        ]
+      }
+    ]
+  },
+  {
+    "tm": 10,
+    "k": "星",
+    "w": [
+      {
+        "word": "衛星",
+        "reading": "えいせい",
+        "meanings_id": [
+          "satelit"
+        ],
+        "meanings_en": [
+          "satellite"
+        ]
+      },
+      {
+        "word": "流れ星",
+        "reading": "ながれぼし",
+        "meanings_id": [
+          "bintang jatuh"
+        ],
+        "meanings_en": [
+          "shooting star"
+        ]
+      },
+      {
+        "word": "星座",
+        "reading": "せいざ",
+        "meanings_id": [
+          "konstelasi",
+          "rasi bintang"
+        ],
+        "meanings_en": [
+          "constellation"
+        ]
+      },
+      {
+        "word": "火星",
+        "reading": "かせい",
+        "meanings_id": [
+          "Mars"
+        ],
+        "meanings_en": [
+          "Mars"
+        ]
+      },
+      {
+        "word": "星占い",
+        "reading": "ほしうらない",
+        "meanings_id": [
+          "ramalan bintang",
+          "horoskop"
+        ],
+        "meanings_en": [
+          "horoscope"
+        ]
+      },
+      {
+        "word": "惑星",
+        "reading": "わくせい",
+        "meanings_id": [
+          "planet"
+        ],
+        "meanings_en": [
+          "planet"
+        ]
+      },
+      {
+        "word": "明星",
+        "reading": "みょうじょう",
+        "meanings_id": [
+          "Venus",
+          "bintang fajar/senja"
+        ],
+        "meanings_en": [
+          "Venus"
+        ]
+      },
+      {
+        "word": "星",
+        "reading": "ほし",
+        "meanings_id": [
+          "bintang"
+        ],
+        "meanings_en": [
+          "star"
+        ]
+      }
+    ]
+  },
+  {
+    "tm": 10,
+    "k": "雪",
+    "w": [
+      {
+        "word": "大雪",
+        "reading": "おおゆき",
+        "meanings_id": [
+          "salju lebat",
+          "hujan salju lebat"
+        ],
+        "meanings_en": [
+          "heavy snow"
+        ]
+      },
+      {
+        "word": "雪だるま",
+        "reading": "ゆきだるま",
+        "meanings_id": [
+          "boneka salju",
+          "manusia salju"
+        ],
+        "meanings_en": [
+          "snowman"
+        ]
+      },
+      {
+        "word": "新雪",
+        "reading": "しんせつ",
+        "meanings_id": [
+          "salju baru",
+          "salju yang baru saja turun"
+        ],
+        "meanings_en": [
+          "fresh snow"
+        ]
+      },
+      {
+        "word": "降雪",
+        "reading": "こうせつ",
+        "meanings_id": [
+          "turunnya salju",
+          "hujan salju"
+        ],
+        "meanings_en": [
+          "snowfall"
+        ]
+      },
+      {
+        "word": "雪崩",
+        "reading": "なだれ",
+        "meanings_id": [
+          "longsor salju",
+          "longsoran salju"
+        ],
+        "meanings_en": [
+          "avalanche"
+        ]
+      },
+      {
+        "word": "吹雪",
+        "reading": "ふぶき",
+        "meanings_id": [
+          "badai salju"
+        ],
+        "meanings_en": [
+          "snowstorm"
+        ]
+      },
+      {
+        "word": "雪",
+        "reading": "ゆき",
+        "meanings_id": [
+          "salju"
+        ],
+        "meanings_en": [
+          "snow"
+        ]
+      },
+      {
+        "word": "初雪",
+        "reading": "はつゆき",
+        "meanings_id": [
+          "salju pertama"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 10,
+    "k": "降",
+    "w": [
+      {
+        "word": "降りる",
+        "reading": "おりる",
+        "meanings_id": [
+          "turun",
+          "turun dari sesuatu",
+          "keluar"
+        ],
+        "meanings_en": [
+          "to get off"
+        ]
+      },
+      {
+        "word": "降る",
+        "reading": "ふる",
+        "meanings_id": [
+          "turun (hujan/salju)"
+        ],
+        "meanings_en": [
+          "(rain/snow) falls"
+        ]
+      },
+      {
+        "word": "以降",
+        "reading": "いこう",
+        "meanings_id": [
+          "setelah",
+          "sejak",
+          "sejak saat itu"
+        ],
+        "meanings_en": [
+          "after"
+        ]
+      },
+      {
+        "word": "下降",
+        "reading": "かこう",
+        "meanings_id": [
+          "penurunan",
+          "turun",
+          "gerakan turun"
+        ],
+        "meanings_en": [
+          "descent"
+        ]
+      },
+      {
+        "word": "降ろす",
+        "reading": "おろす",
+        "meanings_id": [
+          "menurunkan",
+          "mengeluarkan",
+          "mengambil (uang)"
+        ],
+        "meanings_en": [
+          "to let off"
+        ]
+      },
+      {
+        "word": "降水量",
+        "reading": "こうすいりょう",
+        "meanings_id": [
+          "curah hujan",
+          "jumlah curah hujan"
+        ],
+        "meanings_en": [
+          "rainfall"
+        ]
+      },
+      {
+        "word": "飛び降りる",
+        "reading": "とびおりる",
+        "meanings_id": [
+          "melompat turun",
+          "terjun ke bawah"
+        ],
+        "meanings_en": [
+          "to jump off"
+        ]
+      },
+      {
+        "word": "土砂降り",
+        "reading": "どしゃぶり",
+        "meanings_id": [
+          "hujan deras",
+          "hujan lebat"
+        ],
+        "meanings_en": [
+          "downpour"
+        ]
+      }
+    ]
+  },
+  {
+    "tm": 10,
+    "k": "直",
+    "w": [
+      {
+        "word": "直す",
+        "reading": "なおす",
+        "meanings_id": [
+          "memperbaiki"
+        ],
+        "meanings_en": [
+          "to correct; to fix"
+        ]
+      },
+      {
+        "word": "直接",
+        "reading": "ちょくせつ",
+        "meanings_id": [
+          "langsung",
+          "secara langsung"
+        ],
+        "meanings_en": [
+          "direct"
+        ]
+      },
+      {
+        "word": "正直",
+        "reading": "しょうじき",
+        "meanings_id": [
+          "jujur",
+          "sejujurnya"
+        ],
+        "meanings_en": [
+          "honest"
+        ]
+      },
+      {
+        "word": "直線",
+        "reading": "ちょくせん",
+        "meanings_id": [
+          "garis lurus"
+        ],
+        "meanings_en": [
+          "straight line"
+        ]
+      },
+      {
+        "word": "素直",
+        "reading": "すなお",
+        "meanings_id": [
+          "tulus",
+          "polos",
+          "taat",
+          "patuh"
+        ],
+        "meanings_en": [
+          "docile"
+        ]
+      },
+      {
+        "word": "直ぐ",
+        "reading": "すぐ",
+        "meanings_id": [
+          "segera"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "見直し",
+        "reading": "みなおし",
+        "meanings_id": [
+          "ulas",
+          "peninjauan ulang"
+        ],
+        "meanings_en": [
+          "review"
+        ]
+      },
+      {
+        "word": "直面",
+        "reading": "ちょくめん",
+        "meanings_id": [
+          "menghadapi"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "やり直し",
+        "reading": "やりなおし",
+        "meanings_id": [
+          "mengulang",
+          "pengulangan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "直球",
+        "reading": "ちょっきゅう",
+        "meanings_id": [
+          "terus terang",
+          "bola lurus (bisbol)"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "直る",
+        "reading": "なおる",
+        "meanings_id": [
+          "terperbaiki",
+          "menjadi baik kembali"
+        ],
+        "meanings_en": [
+          "to be fixed"
+        ]
+      },
+      {
+        "word": "見直す",
+        "reading": "みなおす",
+        "meanings_id": [
+          "memeriksa ulang",
+          "meninjau kembali"
+        ],
+        "meanings_en": [
+          "to take another look"
+        ]
+      },
+      {
+        "word": "直ちに",
+        "reading": "ただちに",
+        "meanings_id": [
+          "dengan segera"
+        ],
+        "meanings_en": [
+          "immediately"
+        ]
+      },
+      {
+        "word": "直前",
+        "reading": "ちょくぜん",
+        "meanings_id": [
+          "tepat sebelum"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "直後",
+        "reading": "ちょくご",
+        "meanings_id": [
+          "tepat sesudah"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "やり直す",
+        "reading": "やりなおす",
+        "meanings_id": [
+          "melakukan kembali",
+          "mengulang kembali"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 10,
+    "k": "危",
+    "w": [
+      {
+        "word": "危ない",
+        "reading": "あぶない",
+        "meanings_id": [
+          "berbahaya",
+          "berbahaya (sehari-hari)",
+          "berbahaya (tidak aman)"
+        ],
+        "meanings_en": [
+          "dangerous"
+        ]
+      },
+      {
+        "word": "危険",
+        "reading": "きけん",
+        "meanings_id": [
+          "bahaya",
+          "berbahaya (formal)",
+          "berbahaya (potensi celaka)"
+        ],
+        "meanings_en": [
+          "danger"
+        ]
+      },
+      {
+        "word": "危うい",
+        "reading": "あやうい",
+        "meanings_id": [
+          "genting",
+          "terancam",
+          "berbahaya"
+        ],
+        "meanings_en": [
+          "dangerous"
+        ]
+      },
+      {
+        "word": "危害",
+        "reading": "きがい",
+        "meanings_id": [
+          "bahaya",
+          "kerugian yang ditimbulkan",
+          "cedera"
+        ],
+        "meanings_en": [
+          "harm; injury"
+        ]
+      },
+      {
+        "word": "危機",
+        "reading": "きき",
+        "meanings_id": [
+          "krisis",
+          "keadaan genting"
+        ],
+        "meanings_en": [
+          "crisis"
+        ]
+      },
+      {
+        "word": "危篤",
+        "reading": "きとく",
+        "meanings_id": [
+          "kondisi kritis",
+          "kritis (kondisi orang sakit sangat parah)"
+        ],
+        "meanings_en": [
+          "critical condition"
+        ]
+      }
+    ]
+  },
+  {
+    "tm": 10,
+    "k": "険",
+    "w": [
+      {
+        "word": "危険",
+        "reading": "きけん",
+        "meanings_id": [
+          "bahaya"
+        ],
+        "meanings_en": [
+          "danger"
+        ]
+      },
+      {
+        "word": "険しい山",
+        "reading": "けわしいやま",
+        "meanings_id": [
+          "gunung yang curam"
+        ],
+        "meanings_en": [
+          "steep mountain"
+        ]
+      },
+      {
+        "word": "冒険",
+        "reading": "ぼうけん",
+        "meanings_id": [
+          "petualangan",
+          "berpetualang"
+        ],
+        "meanings_en": [
+          "adventure"
+        ]
+      },
+      {
+        "word": "保険",
+        "reading": "ほけん",
+        "meanings_id": [
+          "asuransi"
+        ],
+        "meanings_en": [
+          "insurance"
+        ]
+      },
+      {
+        "word": "険悪",
+        "reading": "けんあく",
+        "meanings_id": [
+          "bermusuhan",
+          "penuh ketegangan"
+        ],
+        "meanings_en": [
+          "hostile"
+        ]
+      }
+    ]
+  },
+  {
+    "tm": 10,
+    "k": "拾",
+    "w": [
+      {
+        "word": "収拾",
+        "reading": "しゅうしゅう",
+        "meanings_id": [
+          "mengendalikan",
+          "pengendalian (situasi)"
+        ],
+        "meanings_en": [
+          "control"
+        ]
+      },
+      {
+        "word": "拾得物",
+        "reading": "しゅうとくぶつ",
+        "meanings_id": [
+          "barang temuan"
+        ],
+        "meanings_en": [
+          "something found"
+        ]
+      },
+      {
+        "word": "拾得",
+        "reading": "しゅうとく",
+        "meanings_id": [
+          "penemuan (barang hilang)",
+          "menemukan dan mengambil barang"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "拾い物",
+        "reading": "ひろいもの",
+        "meanings_id": [
+          "barang yang ditemukan",
+          "temuan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "命拾い",
+        "reading": "いのちびろい",
+        "meanings_id": [
+          "selamat dari maut",
+          "selamat"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "拾い読み",
+        "reading": "ひろいよみ",
+        "meanings_id": [
+          "membaca bagian-bagian tertentu saja"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "拾い上げる",
+        "reading": "ひろいあげる",
+        "meanings_id": [
+          "memungut",
+          "mengangkat",
+          "menyelamatkan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "拾う",
+        "reading": "ひろう",
+        "meanings_id": [
+          "memungut",
+          "mengambil"
+        ],
+        "meanings_en": [
+          "to pick up"
+        ]
+      }
+    ]
+  },
+  {
+    "tm": 12,
+    "k": "実",
+    "w": [
+      {
+        "word": "実現",
+        "reading": "じつげん",
+        "meanings_id": [
+          "realisasi",
+          "perwujudan",
+          "mewujudkan",
+          "merealisasikan"
+        ],
+        "meanings_en": [
+          "realization"
+        ]
+      },
+      {
+        "word": "現実",
+        "reading": "げんじつ",
+        "meanings_id": [
+          "realitas",
+          "kenyataan"
+        ],
+        "meanings_en": [
+          "reality"
+        ]
+      },
+      {
+        "word": "実験",
+        "reading": "じっけん",
+        "meanings_id": [
+          "eksperimen",
+          "percobaan",
+          "melakukan eksperimen"
+        ],
+        "meanings_en": [
+          "experiment",
+          "trial"
+        ]
+      },
+      {
+        "word": "実力",
+        "reading": "じつりょく",
+        "meanings_id": [
+          "kemampuan sebenarnya"
+        ],
+        "meanings_en": [
+          "real ability"
+        ]
+      },
+      {
+        "word": "実は",
+        "reading": "じつは",
+        "meanings_id": [
+          "sebenarnya",
+          "sesungguhnya"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "実に",
+        "reading": "じつに",
+        "meanings_id": [
+          "sungguh",
+          "benar-benar",
+          "sebenarnya"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "充実",
+        "reading": "じゅうじつ",
+        "meanings_id": [
+          "pemenuhan",
+          "kelengkapan",
+          "kepuasan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "実習",
+        "reading": "じっしゅう",
+        "meanings_id": [
+          "praktik",
+          "pelatihan",
+          "pelatihan praktik",
+          "melakukan praktik"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "実用",
+        "reading": "じつよう",
+        "meanings_id": [
+          "kegunaan praktis",
+          "kegunaan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "実用的",
+        "reading": "じつようてき",
+        "meanings_id": [
+          "bersifat praktis"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "事実",
+        "reading": "じじつ",
+        "meanings_id": [
+          "fakta",
+          "kenyataan"
+        ],
+        "meanings_en": [
+          "fact"
+        ]
+      },
+      {
+        "word": "実際",
+        "reading": "じっさい",
+        "meanings_id": [
+          "sebenarnya",
+          "pada kenyataannya"
+        ],
+        "meanings_en": [
+          "actually",
+          "in reality"
+        ]
+      },
+      {
+        "word": "誠実",
+        "reading": "せいじつ",
+        "meanings_id": [
+          "ketulusan",
+          "kejujuran"
+        ],
+        "meanings_en": [
+          "sincerity"
+        ]
+      },
+      {
+        "word": "果実",
+        "reading": "かじつ",
+        "meanings_id": [
+          "buah (hasil tanaman)"
+        ],
+        "meanings_en": [
+          "fruit (plant product)"
+        ]
+      }
+    ]
+  },
+  {
+    "tm": 12,
+    "k": "数",
+    "w": [
+      {
+        "word": "多数",
+        "reading": "たすう",
+        "meanings_id": [
+          "banyak",
+          "jumlah besar",
+          "mayoritas"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "過半数",
+        "reading": "かはんすう",
+        "meanings_id": [
+          "lebih dari setengah",
+          "mayoritas"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "数字",
+        "reading": "すうじ",
+        "meanings_id": [
+          "angka",
+          "digit"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "手数料",
+        "reading": "てすうりょう",
+        "meanings_id": [
+          "biaya administrasi",
+          "biaya layanan",
+          "biaya transaksi",
+          "biaya penanganan",
+          "komisi"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "人数",
+        "reading": "にんずう",
+        "meanings_id": [
+          "jumlah orang"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "数学",
+        "reading": "すうがく",
+        "meanings_id": [
+          "matematika"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "数える",
+        "reading": "かぞえる",
+        "meanings_id": [
+          "menghitung"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "数",
+        "reading": "かず",
+        "meanings_id": [
+          "jumlah",
+          "angka",
+          "banyaknya sesuatu"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "偶数",
+        "reading": "ぐうすう",
+        "meanings_id": [
+          "bilangan genap"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "奇数",
+        "reading": "きすう",
+        "meanings_id": [
+          "bilangan ganjil"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 12,
+    "k": "現",
+    "w": [
+      {
+        "word": "現在",
+        "reading": "げんざい",
+        "meanings_id": [
+          "sekarang",
+          "saat ini",
+          "masa kini"
+        ],
+        "meanings_en": [
+          "at present"
+        ]
+      },
+      {
+        "word": "現金",
+        "reading": "げんきん",
+        "meanings_id": [
+          "uang tunai"
+        ],
+        "meanings_en": [
+          "cash",
+          "mercenary"
+        ]
+      },
+      {
+        "word": "現に",
+        "reading": "げんに",
+        "meanings_id": [
+          "sebenarnya",
+          "kenyataannya",
+          "secara nyata"
+        ],
+        "meanings_en": [
+          "actually",
+          "really"
+        ]
+      },
+      {
+        "word": "現役",
+        "reading": "げんえき",
+        "meanings_id": [
+          "masih aktif",
+          "sedang menjabat",
+          "aktif berkarier"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "現状",
+        "reading": "げんじょう",
+        "meanings_id": [
+          "kondisi saat ini",
+          "situasi sekarang",
+          "status quo"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "現行",
+        "reading": "げんこう",
+        "meanings_id": [
+          "yang sedang berlaku",
+          "berlaku saat ini",
+          "yang sedang berjalan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "現象",
+        "reading": "げんしょう",
+        "meanings_id": [
+          "fenomena",
+          "gejala alam atau sosial yang dapat diamati"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "現れる",
+        "reading": "あらわれる",
+        "meanings_id": [
+          "muncul",
+          "terlihat",
+          "tampak dengan sendirinya"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "現す",
+        "reading": "あらわす",
+        "meanings_id": [
+          "menampakkan sesuatu secara sengaja",
+          "memunculkan"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 12,
+    "k": "保",
+    "w": [
+      {
+        "word": "保護",
+        "reading": "ほご",
+        "meanings_id": [
+          "perlindungan",
+          "melindungi",
+          "melestarikan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "保証",
+        "reading": "ほしょう",
+        "meanings_id": [
+          "jaminan",
+          "garansi",
+          "menjamin (garansi barang)"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "保険",
+        "reading": "ほけん",
+        "meanings_id": [
+          "asuransi"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "保つ",
+        "reading": "たもつ",
+        "meanings_id": [
+          "menjaga",
+          "merawat",
+          "mempertahankan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "保健",
+        "reading": "ほけん",
+        "meanings_id": [
+          "pemeliharaan kesehatan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "保存",
+        "reading": "ほぞん",
+        "meanings_id": [
+          "penyimpanan",
+          "pelestarian",
+          "menyimpan",
+          "mengawetkan (makanan/file)"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "保持",
+        "reading": "ほじ",
+        "meanings_id": [
+          "mempertahankan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "保有",
+        "reading": "ほゆう",
+        "meanings_id": [
+          "memiliki (formal)"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "保障",
+        "reading": "ほしょう",
+        "meanings_id": [
+          "menjamin (hak asasi)"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "保守",
+        "reading": "ほしゅ",
+        "meanings_id": [
+          "konservatif"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "保管",
+        "reading": "ほかん",
+        "meanings_id": [
+          "menyimpan",
+          "penitipan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "保育",
+        "reading": "ほいく",
+        "meanings_id": [
+          "pengasuhan anak"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 12,
+    "k": "世",
+    "w": [
+      {
+        "word": "世界",
+        "reading": "せかい",
+        "meanings_id": [
+          "dunia"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "世話",
+        "reading": "せわ",
+        "meanings_id": [
+          "mengurus",
+          "merawat",
+          "bantuan",
+          "perawatan",
+          "perhatian"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "世紀",
+        "reading": "せいき",
+        "meanings_id": [
+          "abad"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "世間",
+        "reading": "せけん",
+        "meanings_id": [
+          "masyarakat",
+          "lingkungan sosial",
+          "dunia"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "世代",
+        "reading": "せだい",
+        "meanings_id": [
+          "generasi"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "世の中",
+        "reading": "よのなか",
+        "meanings_id": [
+          "dunia",
+          "kehidupan masyarakat",
+          "masyarakat"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "世論",
+        "reading": "よろん",
+        "meanings_id": [
+          "opini publik",
+          "pendapat umum"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "お世辞",
+        "reading": "おせじ",
+        "meanings_id": [
+          "pujian basa-basi",
+          "sanjungan",
+          "rayuan",
+          "pujian",
+          "basa-basi"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 12,
+    "k": "組",
+    "w": [
+      {
+        "word": "番組",
+        "reading": "ばんぐみ",
+        "meanings_id": [
+          "acara TV",
+          "acara televisi"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "組織",
+        "reading": "そしき",
+        "meanings_id": [
+          "organisasi",
+          "jaringan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "仕組み",
+        "reading": "しくみ",
+        "meanings_id": [
+          "sistem",
+          "cara kerja",
+          "mekanisme"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "組み立てる",
+        "reading": "くみたてる",
+        "meanings_id": [
+          "merakit"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "組",
+        "reading": "くみ",
+        "meanings_id": [
+          "kelompok",
+          "kelas"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "組む",
+        "reading": "くむ",
+        "meanings_id": [
+          "membentuk tim",
+          "berpasangan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "組み合わせ",
+        "reading": "くみあわせ",
+        "meanings_id": [
+          "kombinasi"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "組み合わせる",
+        "reading": "くみあわせる",
+        "meanings_id": [
+          "memadukan",
+          "kombinasi"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "組合",
+        "reading": "くみあい",
+        "meanings_id": [
+          "persatuan",
+          "asosiasi"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 12,
+    "k": "指",
+    "w": [
+      {
+        "word": "指示",
+        "reading": "しじ",
+        "meanings_id": [
+          "instruksi",
+          "arahan",
+          "menginstruksikan",
+          "mengarahkan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "指導",
+        "reading": "しどう",
+        "meanings_id": [
+          "bimbingan",
+          "memimpin"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "指令",
+        "reading": "しれい",
+        "meanings_id": [
+          "perintah",
+          "komando"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "指名手配",
+        "reading": "しめいてはい",
+        "meanings_id": [
+          "daftar pencarian orang (DPO)",
+          "buronan",
+          "pencarian buronan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "親指",
+        "reading": "おやゆび",
+        "meanings_id": [
+          "jempol"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "指",
+        "reading": "ゆび",
+        "meanings_id": [
+          "jari"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "指差す",
+        "reading": "ゆびさす",
+        "meanings_id": [
+          "menunjuk dengan jari"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "指定",
+        "reading": "してい",
+        "meanings_id": [
+          "ditentukan"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 12,
+    "k": "美",
+    "w": [
+      {
+        "word": "美術",
+        "reading": "びじゅつ",
+        "meanings_id": [
+          "seni rupa"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "褒美",
+        "reading": "ほうび",
+        "meanings_id": [
+          "hadiah",
+          "penghargaan",
+          "imbalan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "美容院",
+        "reading": "びよういん",
+        "meanings_id": [
+          "salon kecantikan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "美人",
+        "reading": "びじん",
+        "meanings_id": [
+          "wanita cantik"
+        ],
+        "meanings_en": [
+          "Beautiful Woman"
+        ]
+      },
+      {
+        "word": "美女",
+        "reading": "びじょ",
+        "meanings_id": [
+          "wanita cantik",
+          "perempuan jelita"
+        ],
+        "meanings_en": [
+          "Beautiful Women"
+        ]
+      },
+      {
+        "word": "美容",
+        "reading": "びよう",
+        "meanings_id": [
+          "perawatan kecantikan",
+          "kecantikan"
+        ],
+        "meanings_en": [
+          "Beauty Treatment"
+        ]
+      },
+      {
+        "word": "美化",
+        "reading": "びか",
+        "meanings_id": [
+          "pemercantikan",
+          "memperindah"
+        ],
+        "meanings_en": [
+          "Beautification"
+        ]
+      },
+      {
+        "word": "美神",
+        "reading": "びしん",
+        "meanings_id": [
+          "dewi kecantikan"
+        ],
+        "meanings_en": [
+          "Goddess of Beauty"
+        ]
+      },
+      {
+        "word": "美術館",
+        "reading": "びじゅつかん",
+        "meanings_id": [
+          "museum seni",
+          "galeri seni"
+        ],
+        "meanings_en": [
+          "Art Gallery"
+        ]
+      },
+      {
+        "word": "八方美人",
+        "reading": "はっぽうびじん",
+        "meanings_id": [
+          "orang yang selalu berusaha menyenangkan semua pihak"
+        ],
+        "meanings_en": [
+          "People Pleaser"
+        ]
+      }
+    ]
+  },
+  {
+    "tm": 12,
+    "k": "向",
+    "w": [
+      {
+        "word": "向上",
+        "reading": "こうじょう",
+        "meanings_id": [
+          "peningkatan",
+          "kemajuan",
+          "peningkatan (kualitas/kemampuan)"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "意向",
+        "reading": "いこう",
+        "meanings_id": [
+          "maksud",
+          "niat",
+          "keinginan (formal/bisnis)",
+          "kehendak"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "方向",
+        "reading": "ほうこう",
+        "meanings_id": [
+          "arah"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "向こう",
+        "reading": "むこう",
+        "meanings_id": [
+          "sebelah sana",
+          "sisi seberang",
+          "di sebelah sana"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "向かう",
+        "reading": "むかう",
+        "meanings_id": [
+          "menuju"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "向ける",
+        "reading": "むける",
+        "meanings_id": [
+          "mengarahkan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "動向",
+        "reading": "どうこう",
+        "meanings_id": [
+          "kecenderungan",
+          "perkembangan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "前向き",
+        "reading": "まえむき",
+        "meanings_id": [
+          "positif (sikap/pikiran)",
+          "menghadap ke depan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "〜向け",
+        "reading": "〜むけ",
+        "meanings_id": [
+          "ditujukan untuk...",
+          "dibuat khusus untuk..."
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "傾向",
+        "reading": "けいこう",
+        "meanings_id": [
+          "kecenderungan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "向日",
+        "reading": "こうじつ",
+        "meanings_id": [
+          "menghadap matahari"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 12,
+    "k": "第",
+    "w": [
+      {
+        "word": "第一",
+        "reading": "だいいち",
+        "meanings_id": [
+          "pertama"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "次第",
+        "reading": "しだい",
+        "meanings_id": [
+          "tergantung pada",
+          "urutan",
+          "alasan",
+          "proses"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "第三者",
+        "reading": "だいさんしゃ",
+        "meanings_id": [
+          "pihak ketiga"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "第一人者",
+        "reading": "だいいちにんしゃ",
+        "meanings_id": [
+          "orang terkemuka",
+          "tokoh terkemuka",
+          "pakar nomor satu",
+          "pelopor utama di bidangnya"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "第一歩",
+        "reading": "だいいっぽ",
+        "meanings_id": [
+          "langkah pertama",
+          "langkah awal"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "次第に",
+        "reading": "しだいに",
+        "meanings_id": [
+          "secara bertahap",
+          "perlahan-lahan",
+          "makin lama makin..."
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "落第",
+        "reading": "らくだい",
+        "meanings_id": [
+          "tidak lulus",
+          "gagal ujian",
+          "tinggal kelas",
+          "kegagalan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "第一位",
+        "reading": "だいいちい",
+        "meanings_id": [
+          "peringkat pertama"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "第一線",
+        "reading": "だいいっせん",
+        "meanings_id": [
+          "garis depan",
+          "barisan terdepan"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 12,
+    "k": "各",
+    "w": [
+      {
+        "word": "各地",
+        "reading": "かくち",
+        "meanings_id": [
+          "setiap tempat",
+          "berbagai tempat",
+          "berbagai daerah"
+        ],
+        "meanings_en": [
+          "each place",
+          "every place"
+        ]
+      },
+      {
+        "word": "各種",
+        "reading": "かくしゅ",
+        "meanings_id": [
+          "berbagai macam",
+          "berbagai jenis",
+          "bermacam-macam jenis"
+        ],
+        "meanings_en": [
+          "various",
+          "all sorts"
+        ]
+      },
+      {
+        "word": "各国",
+        "reading": "かっこく",
+        "meanings_id": [
+          "setiap negara",
+          "berbagai negara",
+          "tiap-tiap negara"
+        ],
+        "meanings_en": [
+          "each country",
+          "every country"
+        ]
+      },
+      {
+        "word": "各自",
+        "reading": "かくじ",
+        "meanings_id": [
+          "setiap orang (tindakan)",
+          "masing-masing orang",
+          "pribadi"
+        ],
+        "meanings_en": [
+          "each person",
+          "individually"
+        ]
+      },
+      {
+        "word": "各人",
+        "reading": "かくじん",
+        "meanings_id": [
+          "setiap orang (individu)",
+          "tiap-tiap individu"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "各々",
+        "reading": "おのおの",
+        "meanings_id": [
+          "masing-masing"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "各位",
+        "reading": "かくい",
+        "meanings_id": [
+          "hadirin sekalian"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "各社",
+        "reading": "かくしゃ",
+        "meanings_id": [
+          "berbagai perusahaan",
+          "tiap-tiap perusahaan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "各年",
+        "reading": "かくねん",
+        "meanings_id": [
+          "setiap tahun",
+          "tiap-tiap tahun"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "各校",
+        "reading": "かっこう",
+        "meanings_id": [
+          "berbagai sekolah",
+          "tiap-tiap sekolah"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "各駅",
+        "reading": "かくえき",
+        "meanings_id": [
+          "setiap stasiun"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "各階",
+        "reading": "かっかい",
+        "meanings_id": [
+          "setiap lantai"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 12,
+    "k": "加",
+    "w": [
+      {
+        "word": "参加",
+        "reading": "さんか",
+        "meanings_id": [
+          "partisipasi",
+          "berpartisipasi"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "加える",
+        "reading": "くわえる",
+        "meanings_id": [
+          "menambahkan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "加わる",
+        "reading": "くわわる",
+        "meanings_id": [
+          "bergabung",
+          "bertambah"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "増加",
+        "reading": "ぞうか",
+        "meanings_id": [
+          "peningkatan",
+          "bertambah",
+          "meningkat"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "追加",
+        "reading": "ついか",
+        "meanings_id": [
+          "tambahan",
+          "menambahkan lagi"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "加速",
+        "reading": "かそく",
+        "meanings_id": [
+          "percepatan",
+          "mempercepat"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "加入",
+        "reading": "かにゅう",
+        "meanings_id": [
+          "bergabung",
+          "menjadi anggota",
+          "keanggotaan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "付け加える",
+        "reading": "つけくわえる",
+        "meanings_id": [
+          "menambahkan",
+          "menambahkan informasi"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 12,
+    "k": "命",
+    "w": [
+      {
+        "word": "運命",
+        "reading": "うんめい",
+        "meanings_id": [
+          "takdir",
+          "nasib"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "命令",
+        "reading": "めいれい",
+        "meanings_id": [
+          "perintah"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "命じる",
+        "reading": "めいじる",
+        "meanings_id": [
+          "memerintah",
+          "memerintahkan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "一生懸命",
+        "reading": "いっしょうけんめい",
+        "meanings_id": [
+          "bersungguh-sungguh",
+          "sekuat tenaga",
+          "dengan sekuat tenaga"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "命",
+        "reading": "いのち",
+        "meanings_id": [
+          "nyawa",
+          "jiwa",
+          "hidup"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "生命",
+        "reading": "せいめい",
+        "meanings_id": [
+          "kehidupan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "生命保険",
+        "reading": "せいめいほけん",
+        "meanings_id": [
+          "asuransi jiwa"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "人命",
+        "reading": "じんめい",
+        "meanings_id": [
+          "nyawa manusia",
+          "nyawa seseorang",
+          "jiwa seseorang"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "革命的",
+        "reading": "かくめいてき",
+        "meanings_id": [
+          "revolusioner"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "使命",
+        "reading": "しめい",
+        "meanings_id": [
+          "tugas"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "命がけ",
+        "reading": "いのちがけ",
+        "meanings_id": [
+          "mempertaruhkan nyawa"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "革命",
+        "reading": "かくめい",
+        "meanings_id": [
+          "revolusi"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "任命",
+        "reading": "にんめい",
+        "meanings_id": [
+          "menunjuk"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "亡命",
+        "reading": "ぼうめい",
+        "meanings_id": [
+          "pengasingan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "寿命",
+        "reading": "じゅみょう",
+        "meanings_id": [
+          "masa hidup",
+          "jangka hidup",
+          "umur"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 13,
+    "k": "可",
+    "w": [
+      {
+        "word": "可能",
+        "reading": "かのう",
+        "meanings_id": [
+          "kemungkinan",
+          "mungkin",
+          "dapat dilakukan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "許可",
+        "reading": "きょか",
+        "meanings_id": [
+          "izin",
+          "perizinan",
+          "persetujuan resmi",
+          "persetujuan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "不可",
+        "reading": "ふか",
+        "meanings_id": [
+          "tidak boleh",
+          "tidak mungkin"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "認可",
+        "reading": "にんか",
+        "meanings_id": [
+          "persetujuan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "可決",
+        "reading": "かけつ",
+        "meanings_id": [
+          "pengesahan",
+          "penerimaan (rancangan undang-undang/keputusan)",
+          "disahkan",
+          "disetujui"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "不可欠",
+        "reading": "ふかけつ",
+        "meanings_id": [
+          "sangat penting"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "可否",
+        "reading": "かひ",
+        "meanings_id": [
+          "boleh tidaknya",
+          "setuju atau tidak"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "可愛い",
+        "reading": "かわいい",
+        "meanings_id": [
+          "lucu",
+          "menggemaskan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "不可能",
+        "reading": "ふかのう",
+        "meanings_id": [
+          "mustahil",
+          "tidak mungkin"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "可塑",
+        "reading": "かそ",
+        "meanings_id": [
+          "plastis",
+          "mudah dibentuk"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 13,
+    "k": "面",
+    "w": [
+      {
+        "word": "面接",
+        "reading": "めんせつ",
+        "meanings_id": [
+          "wawancara",
+          "interview"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "面白い",
+        "reading": "おもしろい",
+        "meanings_id": [
+          "menarik",
+          "menyenangkan",
+          "lucu"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "画面",
+        "reading": "がめん",
+        "meanings_id": [
+          "layar",
+          "layar tampilan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "面積",
+        "reading": "めんせき",
+        "meanings_id": [
+          "luas (suatu area)",
+          "luas permukaan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "側面",
+        "reading": "そくめん",
+        "meanings_id": [
+          "sisi",
+          "bagian samping",
+          "aspek"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "正面",
+        "reading": "しょうめん",
+        "meanings_id": [
+          "bagian depan",
+          "tepat di hadapan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "両面",
+        "reading": "りょうめん",
+        "meanings_id": [
+          "kedua sisi",
+          "dua permukaan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "面会",
+        "reading": "めんかい",
+        "meanings_id": [
+          "kunjungan",
+          "kunjungan pertemuan (dengan seseorang)"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "面倒",
+        "reading": "めんどう",
+        "meanings_id": [
+          "merepotkan",
+          "menyusahkan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "場面",
+        "reading": "ばめん",
+        "meanings_id": [
+          "adegan",
+          "situasi"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "方面",
+        "reading": "ほうめん",
+        "meanings_id": [
+          "bidang",
+          "arah",
+          "aspek"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "水面",
+        "reading": "すいめん",
+        "meanings_id": [
+          "permukaan air"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "地面",
+        "reading": "じめん",
+        "meanings_id": [
+          "permukaan tanah"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 13,
+    "k": "期",
+    "w": [
+      {
+        "word": "期待",
+        "reading": "きたい",
+        "meanings_id": [
+          "harapan",
+          "ekspektasi",
+          "mengharapkan (期待する)"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "期限",
+        "reading": "きげん",
+        "meanings_id": [
+          "batas waktu",
+          "masa berlaku"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "時期",
+        "reading": "じき",
+        "meanings_id": [
+          "masa",
+          "waktu tertentu",
+          "musim"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "最期",
+        "reading": "さいご",
+        "meanings_id": [
+          "saat-saat terakhir"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "期間",
+        "reading": "きかん",
+        "meanings_id": [
+          "jangka waktu",
+          "periode"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "定期",
+        "reading": "ていき",
+        "meanings_id": [
+          "berkala"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "期日",
+        "reading": "きじつ",
+        "meanings_id": [
+          "tanggal jatuh tempo"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "短期",
+        "reading": "たんき",
+        "meanings_id": [
+          "jangka pendek"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "長期",
+        "reading": "ちょうき",
+        "meanings_id": [
+          "jangka panjang"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "早期",
+        "reading": "そうき",
+        "meanings_id": [
+          "dini"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "任期",
+        "reading": "にんき",
+        "meanings_id": [
+          "masa jabatan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "前期",
+        "reading": "ぜんき",
+        "meanings_id": [
+          "periode awal"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "後期",
+        "reading": "こうき",
+        "meanings_id": [
+          "periode akhir"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 13,
+    "k": "団",
+    "w": [
+      {
+        "word": "集団",
+        "reading": "しゅうだん",
+        "meanings_id": [
+          "kelompok"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "布団",
+        "reading": "ふとん",
+        "meanings_id": [
+          "alas tidur",
+          "futon"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "球団",
+        "reading": "きゅうだん",
+        "meanings_id": [
+          "klub baseball",
+          "tim baseball"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "団地",
+        "reading": "だんち",
+        "meanings_id": [
+          "kompleks perumahan",
+          "lahan kelompok"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "公団",
+        "reading": "こうだん",
+        "meanings_id": [
+          "badan publik",
+          "korporasi publik"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "団結",
+        "reading": "だんけつ",
+        "meanings_id": [
+          "persatuan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "暴力団",
+        "reading": "ぼうりょくだん",
+        "meanings_id": [
+          "gangster"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "劇団",
+        "reading": "げきだん",
+        "meanings_id": [
+          "grup teater"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 13,
+    "k": "愛",
+    "w": [
+      {
+        "word": "愛する",
+        "reading": "あいする",
+        "meanings_id": [
+          "mencintai",
+          "menyayangi"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "愛情",
+        "reading": "あいじょう",
+        "meanings_id": [
+          "kasih sayang",
+          "afeksi"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "恋愛",
+        "reading": "れんあい",
+        "meanings_id": [
+          "cinta romantis",
+          "asmara",
+          "cinta (dalam hubungan romantis)"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "可愛い",
+        "reading": "かわいい",
+        "meanings_id": [
+          "lucu",
+          "imut",
+          "menggemaskan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "愛用",
+        "reading": "あいよう",
+        "meanings_id": [
+          "sering menggunakan & menyukai sesuatu",
+          "barang kesayangan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "愛着",
+        "reading": "あいちゃく",
+        "meanings_id": [
+          "kelekatan emosional",
+          "ketertarikan (kepada hal-hal)"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "愛想",
+        "reading": "あいそ・あいそう",
+        "meanings_id": [
+          "keramahan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "愛",
+        "reading": "あい",
+        "meanings_id": [
+          "cinta (perasaan cinta secara luas)"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "可愛がる",
+        "reading": "かわいがる",
+        "meanings_id": [
+          "menyayangi"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 13,
+    "k": "府",
+    "w": [
+      {
+        "word": "政府",
+        "reading": "せいふ",
+        "meanings_id": [
+          "pemerintah",
+          "administrasi"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "府庁",
+        "reading": "ふちょう",
+        "meanings_id": [
+          "kantor pemerintahan prefektur"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "府県",
+        "reading": "ふけん",
+        "meanings_id": [
+          "prefektur perkotaan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "都道府県",
+        "reading": "とどうふけん",
+        "meanings_id": [
+          "prefektur jepang"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "幕府",
+        "reading": "ばくふ",
+        "meanings_id": [
+          "keshogunan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "府立",
+        "reading": "ふりつ",
+        "meanings_id": [
+          "milik pemerintah prefektur"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "大阪府",
+        "reading": "おおさかふ",
+        "meanings_id": [
+          "prefektur osaka"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 13,
+    "k": "再",
+    "w": [
+      {
+        "word": "再び",
+        "reading": "ふたたび",
+        "meanings_id": [
+          "sekali lagi",
+          "dua kali",
+          "untuk kedua kalinya"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "再開",
+        "reading": "さいかい",
+        "meanings_id": [
+          "membuka kembali",
+          "dimulai kembali",
+          "melanjutkan kembali"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "再生",
+        "reading": "さいせい",
+        "meanings_id": [
+          "daur ulang",
+          "pemutaran kembali",
+          "pemutaran ulang (playback)"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "再会",
+        "reading": "さいかい",
+        "meanings_id": [
+          "bertemu kembali",
+          "reuni"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "再発",
+        "reading": "さいはつ",
+        "meanings_id": [
+          "kambuh",
+          "terjadi kembali"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "再現",
+        "reading": "さいげん",
+        "meanings_id": [
+          "rekonstruksi",
+          "menghadirkan kembali",
+          "menciptakan kembali"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "再度",
+        "reading": "さいど",
+        "meanings_id": [
+          "sekali lagi"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "再考",
+        "reading": "さいこう",
+        "meanings_id": [
+          "mempertimbangkan kembali"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 13,
+    "k": "位",
+    "w": [
+      {
+        "word": "地位",
+        "reading": "ちい",
+        "meanings_id": [
+          "kedudukan",
+          "pangkat",
+          "status sosial",
+          "status"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "上位",
+        "reading": "じょうい",
+        "meanings_id": [
+          "peringkat atas"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "優位",
+        "reading": "ゆうい",
+        "meanings_id": [
+          "keunggulan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "単位",
+        "reading": "たんい",
+        "meanings_id": [
+          "satuan",
+          "kredit",
+          "satuan kredit semester (SKS)"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "位置",
+        "reading": "いち",
+        "meanings_id": [
+          "posisi",
+          "lokasi",
+          "letak"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "順位",
+        "reading": "じゅんい",
+        "meanings_id": [
+          "peringkat",
+          "urutan",
+          "rangking"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "品位",
+        "reading": "ひんい",
+        "meanings_id": [
+          "martabat"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "下位",
+        "reading": "かい",
+        "meanings_id": [
+          "peringkat bawah"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "方位",
+        "reading": "ほうい",
+        "meanings_id": [
+          "arah mata angin"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "学位",
+        "reading": "がくい",
+        "meanings_id": [
+          "gelar akademik"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 13,
+    "k": "改",
+    "w": [
+      {
+        "word": "改善",
+        "reading": "かいぜん",
+        "meanings_id": [
+          "perbaikan",
+          "peningkatan",
+          "memperbaiki/membenahi (situasi, kondisi, kebiasaan)"
+        ],
+        "meanings_en": [
+          "improvement"
+        ]
+      },
+      {
+        "word": "改革",
+        "reading": "かいかく",
+        "meanings_id": [
+          "reformasi",
+          "mereformasi/merombak (skala besar)"
+        ],
+        "meanings_en": [
+          "reform"
+        ]
+      },
+      {
+        "word": "改正",
+        "reading": "かいせい",
+        "meanings_id": [
+          "revisi",
+          "amandemen",
+          "merevisi/mengamendemen (peraturan, hukum, jadwal)"
+        ],
+        "meanings_en": [
+          "revision",
+          "amendment"
+        ]
+      },
+      {
+        "word": "改造",
+        "reading": "かいぞう",
+        "meanings_id": [
+          "modifikasi",
+          "memodifikasi/merombak (benda fisik/struktur)"
+        ],
+        "meanings_en": [
+          "modification"
+        ]
+      },
+      {
+        "word": "改定",
+        "reading": "かいてい",
+        "meanings_id": [
+          "peninjauan ulang",
+          "merevisi/mengubah (tarif, harga, ketentuan)"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "改まる",
+        "reading": "あらたまる",
+        "meanings_id": [
+          "berubah",
+          "diperbarui",
+          "bersikap formal (kaku)"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "改選",
+        "reading": "かいせん",
+        "meanings_id": [
+          "pemilihan ulang"
+        ],
+        "meanings_en": [
+          "re-election"
+        ]
+      },
+      {
+        "word": "改作",
+        "reading": "かいさく",
+        "meanings_id": [
+          "adaptasi cerita",
+          "pengubahan karya"
+        ],
+        "meanings_en": [
+          "adaptation of a story"
+        ]
+      },
+      {
+        "word": "改めて",
+        "reading": "あらためて",
+        "meanings_id": [
+          "sekali lagi",
+          "kembali",
+          "lain kali"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "改良",
+        "reading": "かいりょう",
+        "meanings_id": [
+          "menyempurnakan",
+          "meningkatkan kualitas (barang, teknologi, metode)"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "改める",
+        "reading": "あらためる",
+        "meanings_id": [
+          "mengubah",
+          "memperbaiki"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 13,
+    "k": "求",
+    "w": [
+      {
+        "word": "求める",
+        "reading": "もとめる",
+        "meanings_id": [
+          "meminta",
+          "menuntut",
+          "mencari",
+          "menginginkan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "請求",
+        "reading": "せいきゅう",
+        "meanings_id": [
+          "tagihan",
+          "menagih",
+          "meminta pembayaran"
+        ],
+        "meanings_en": [
+          "claim"
+        ]
+      },
+      {
+        "word": "追求",
+        "reading": "ついきゅう",
+        "meanings_id": [
+          "mengejar",
+          "mengupayakan"
+        ],
+        "meanings_en": [
+          "pursuit"
+        ]
+      },
+      {
+        "word": "求職",
+        "reading": "きゅうしょく",
+        "meanings_id": [
+          "mencari pekerjaan"
+        ],
+        "meanings_en": [
+          "job hunting"
+        ]
+      },
+      {
+        "word": "求人",
+        "reading": "きゅうじん",
+        "meanings_id": [
+          "lowongan pekerjaan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "探求",
+        "reading": "たんきゅう",
+        "meanings_id": [
+          "penyelidikan",
+          "pencarian mendalam",
+          "menyelidiki",
+          "mencari secara mendalam"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "要求",
+        "reading": "ようきゅう",
+        "meanings_id": [
+          "meminta",
+          "menuntut"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "求め",
+        "reading": "もとめ",
+        "meanings_id": [
+          "permintaan",
+          "pencarian"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "欲求",
+        "reading": "よっきゅう",
+        "meanings_id": [
+          "keinginan",
+          "hasrat"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "欣求",
+        "reading": "ごんぐ",
+        "meanings_id": [
+          "keinginan mendalam"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 13,
+    "k": "協",
+    "w": [
+      {
+        "word": "協会",
+        "reading": "きょうかい",
+        "meanings_id": [
+          "asosiasi",
+          "perkumpulan",
+          "himpunan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "協議",
+        "reading": "きょうぎ",
+        "meanings_id": [
+          "musyawarah",
+          "diskusi"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "協定",
+        "reading": "きょうてい",
+        "meanings_id": [
+          "perjanjian",
+          "kesepakatan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "協力",
+        "reading": "きょうりょく",
+        "meanings_id": [
+          "kerja sama"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "協調",
+        "reading": "きょうちょう",
+        "meanings_id": [
+          "koordinasi",
+          "keselarasan",
+          "kerja sama"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "妥協",
+        "reading": "だきょう",
+        "meanings_id": [
+          "kompromi",
+          "mengalah"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "協調性",
+        "reading": "きょうちょうせい",
+        "meanings_id": [
+          "jiwa kerja sama"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "農協",
+        "reading": "のうきょう",
+        "meanings_id": [
+          "koperasi pertanian"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "農業協同組合",
+        "reading": "のうぎょうきょうどうくみあい",
+        "meanings_id": [
+          "koperasi pertanian"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "生協",
+        "reading": "せいきょう",
+        "meanings_id": [
+          "koperasi konsumen"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "不協和音",
+        "reading": "ふきょうわおん",
+        "meanings_id": [
+          "ketidakselarasan",
+          "disonansi"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 13,
+    "k": "得",
+    "w": [
+      {
+        "word": "納得",
+        "reading": "なっとく",
+        "meanings_id": [
+          "memahami dan menerima",
+          "merasa puas",
+          "pemahaman"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "得る",
+        "reading": "える・うる",
+        "meanings_id": [
+          "mendapatkan",
+          "memperoleh"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "得",
+        "reading": "とく",
+        "meanings_id": [
+          "untung",
+          "menguntungkan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "得意",
+        "reading": "とくい",
+        "meanings_id": [
+          "mahir",
+          "pandai",
+          "andalan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "習得",
+        "reading": "しゅうとく",
+        "meanings_id": [
+          "menguasai",
+          "menguasai (keterampilan atau ilmu)"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "心得る",
+        "reading": "こころえる",
+        "meanings_id": [
+          "memahami",
+          "menyanggupi",
+          "memahami (aturan/keadaan)"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "会得",
+        "reading": "えとく",
+        "meanings_id": [
+          "memahami sepenuhnya",
+          "memahami (sesuatu secara mendalam)"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "得意先",
+        "reading": "とくいさき",
+        "meanings_id": [
+          "pelanggan tetap"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "心得",
+        "reading": "こころえ",
+        "meanings_id": [
+          "pengetahuan dasar",
+          "pedoman sikap"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "やむを得ず",
+        "reading": "やむをえず",
+        "meanings_id": [
+          "terpaksa",
+          "tidak ada pilihan lain"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 13,
+    "k": "省",
+    "w": [
+      {
+        "word": "省庁",
+        "reading": "しょうちょう",
+        "meanings_id": [
+          "kementerian dan lembaga pemerintahan",
+          "kementerian / lembaga pemerintah",
+          "kementerian / lembaga negara"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "反省",
+        "reading": "はんせい",
+        "meanings_id": [
+          "introspeksi",
+          "refleksi diri"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "省略",
+        "reading": "しょうりゃく",
+        "meanings_id": [
+          "penyingkatan",
+          "penghilangan",
+          "memangkas atau menyingkat (省略する)"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "帰省",
+        "reading": "きせい",
+        "meanings_id": [
+          "mudik",
+          "pulang ke kampung halaman"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "省エネ",
+        "reading": "しょうえね",
+        "meanings_id": [
+          "penghematan energi",
+          "hemat energi",
+          "menghemat energi"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "省く",
+        "reading": "はぶく",
+        "meanings_id": [
+          "memangkas",
+          "menyingkat",
+          "menghilangkan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "省力",
+        "reading": "しょうりょく",
+        "meanings_id": [
+          "penghematan tenaga"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "文部科学省",
+        "reading": "もんぶかがくしょう",
+        "meanings_id": [
+          "kementerian pendidikan, kebudayaan, olahraga, sains, dan teknologi (Jepang)"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "外務省",
+        "reading": "がいむしょう",
+        "meanings_id": [
+          "kementerian luar negeri"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 13,
+    "k": "件",
+    "w": [
+      {
+        "word": "事件",
+        "reading": "じけん",
+        "meanings_id": [
+          "kejadian",
+          "insiden",
+          "kasus"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "条件",
+        "reading": "じょうけん",
+        "meanings_id": [
+          "syarat",
+          "kondisi"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "用件",
+        "reading": "ようけん",
+        "meanings_id": [
+          "urusan",
+          "keperluan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "案件",
+        "reading": "あんけん",
+        "meanings_id": [
+          "kasus",
+          "proyek",
+          "kasus yang ditangani"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "物件",
+        "reading": "ぶっけん",
+        "meanings_id": [
+          "properti",
+          "barang"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "件数",
+        "reading": "けんすう",
+        "meanings_id": [
+          "jumlah kasus"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "要件",
+        "reading": "ようけん",
+        "meanings_id": [
+          "persyaratan",
+          "hal penting"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "件名",
+        "reading": "けんめい",
+        "meanings_id": [
+          "subjek (misalnya email)"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "人件費",
+        "reading": "じんけんひ",
+        "meanings_id": [
+          "biaya tenaga kerja"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "労働条件",
+        "reading": "ろうどうじょうけん",
+        "meanings_id": [
+          "kondisi kerja"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "一件",
+        "reading": "いっけん",
+        "meanings_id": [
+          "1 kasus",
+          "satu perkara"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 14,
+    "k": "在",
+    "w": [
+      {
+        "word": "存在",
+        "reading": "そんざい",
+        "meanings_id": [
+          "keberadaan",
+          "eksistensi",
+          "ada"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "滞在",
+        "reading": "たいざい",
+        "meanings_id": [
+          "tinggal sementara",
+          "menginap",
+          "berkunjung di suatu tempat"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "不在",
+        "reading": "ふざい",
+        "meanings_id": [
+          "tidak ada di tempat",
+          "absen",
+          "tidak di rumah"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "現在",
+        "reading": "げんざい",
+        "meanings_id": [
+          "saat ini",
+          "masa sekarang",
+          "sekarang"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "在宅",
+        "reading": "ざいたく",
+        "meanings_id": [
+          "berada di rumah",
+          "work from home (WFH)"
+        ],
+        "meanings_en": [
+          "work from home"
+        ]
+      },
+      {
+        "word": "在庫",
+        "reading": "ざいこ",
+        "meanings_id": [
+          "stok barang",
+          "persediaan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "在日",
+        "reading": "ざいにち",
+        "meanings_id": [
+          "berada di Jepang",
+          "tinggal di Jepang"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "在籍",
+        "reading": "ざいせき",
+        "meanings_id": [
+          "terdaftar sebagai anggota/siswa/karyawan suatu institusi"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "在住",
+        "reading": "ざいじゅう",
+        "meanings_id": [
+          "bertempat tinggal di (suatu daerah/negara)"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 14,
+    "k": "報",
+    "w": [
+      {
+        "word": "情報",
+        "reading": "じょうほう",
+        "meanings_id": [
+          "informasi"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "報道",
+        "reading": "ほうどう",
+        "meanings_id": [
+          "pemberitaan",
+          "liputan",
+          "meliput",
+          "menyiarkan",
+          "laporan berita"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "報告",
+        "reading": "ほうこく",
+        "meanings_id": [
+          "laporan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "予報",
+        "reading": "よほう",
+        "meanings_id": [
+          "prakiraan",
+          "ramalan",
+          "perkiraan (cuaca)"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "報酬",
+        "reading": "ほうしゅう",
+        "meanings_id": [
+          "imbalan",
+          "honorarium",
+          "hadiah",
+          "insentif"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "報いる",
+        "reading": "むくいる",
+        "meanings_id": [
+          "membalas",
+          "membalas budi",
+          "membalas kebaikan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "報じる",
+        "reading": "ほうじる",
+        "meanings_id": [
+          "memberitakan",
+          "menginformasikan",
+          "membalas"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "通報",
+        "reading": "つうほう",
+        "meanings_id": [
+          "laporan (ke polisi/pihak berwenang)",
+          "melaporkan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "電報",
+        "reading": "でんぽう",
+        "meanings_id": [
+          "telegram"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "警報",
+        "reading": "けいほう",
+        "meanings_id": [
+          "peringatan bahaya",
+          "alarm"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "報われる",
+        "reading": "むくわれる",
+        "meanings_id": [
+          "terbalas"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "報ずる",
+        "reading": "ほうずる",
+        "meanings_id": [
+          "membalas",
+          "memberitakan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "速報",
+        "reading": "そくほう",
+        "meanings_id": [
+          "berita terkini",
+          "berita kilat"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "天気予報",
+        "reading": "てんきよほう",
+        "meanings_id": [
+          "ramalan cuaca"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "報告書",
+        "reading": "ほうこくしょ",
+        "meanings_id": [
+          "laporan tertulis"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "広報",
+        "reading": "こうほう",
+        "meanings_id": [
+          "hubungan masyarakat (humas)"
+        ],
+        "meanings_en": [
+          "PR"
+        ]
+      }
+    ]
+  },
+  {
+    "tm": 14,
+    "k": "優",
+    "w": [
+      {
+        "word": "優しい",
+        "reading": "やさしい",
+        "meanings_id": [
+          "baik hati",
+          "ramah",
+          "lembut"
+        ],
+        "meanings_en": [
+          "kind"
+        ]
+      },
+      {
+        "word": "優秀",
+        "reading": "ゆうしゅう",
+        "meanings_id": [
+          "unggul",
+          "berprestasi"
+        ],
+        "meanings_en": [
+          "excellent"
+        ]
+      },
+      {
+        "word": "優れる",
+        "reading": "すぐれる",
+        "meanings_id": [
+          "unggul"
+        ],
+        "meanings_en": [
+          "be excellent"
+        ]
+      },
+      {
+        "word": "優良",
+        "reading": "ゆうりょう",
+        "meanings_id": [
+          "berkualitas baik"
+        ],
+        "meanings_en": [
+          "superior"
+        ]
+      },
+      {
+        "word": "優美",
+        "reading": "ゆうび",
+        "meanings_id": [
+          "anggun"
+        ],
+        "meanings_en": [
+          "elegant"
+        ]
+      },
+      {
+        "word": "優先",
+        "reading": "ゆうせん",
+        "meanings_id": [
+          "prioritas",
+          "mendahulukan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "女優",
+        "reading": "じょゆう",
+        "meanings_id": [
+          "aktris"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "優勝",
+        "reading": "ゆうしょう",
+        "meanings_id": [
+          "kemenangan",
+          "juara pertama"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "優雅",
+        "reading": "ゆうが",
+        "meanings_id": [
+          "anggun",
+          "elegan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "優越",
+        "reading": "ゆうえつ",
+        "meanings_id": [
+          "keunggulan",
+          "superioritas"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "優等生",
+        "reading": "ゆうとうせい",
+        "meanings_id": [
+          "siswa berprestasi"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 14,
+    "k": "局",
+    "w": [
+      {
+        "word": "郵便局",
+        "reading": "ゆうびんきょく",
+        "meanings_id": [
+          "kantor pos"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "薬局",
+        "reading": "やっきょく",
+        "meanings_id": [
+          "apotek"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "放送局",
+        "reading": "ほうそうきょく",
+        "meanings_id": [
+          "stasiun penyiaran",
+          "stasiun TV atau radio"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "結局",
+        "reading": "けっきょく",
+        "meanings_id": [
+          "pada akhirnya",
+          "kesimpulan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "局長",
+        "reading": "きょくちょう",
+        "meanings_id": [
+          "kepala biro",
+          "kepala kantor",
+          "kepala bagian",
+          "kepala departemen"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "局面",
+        "reading": "きょくめん",
+        "meanings_id": [
+          "situasi",
+          "keadaan",
+          "aspek"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "当局",
+        "reading": "とうきょく",
+        "meanings_id": [
+          "pihak berwenang",
+          "otoritas terkait"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "支局",
+        "reading": "しきょく",
+        "meanings_id": [
+          "kantor cabang",
+          "kantor perwakilan",
+          "biro"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "破局",
+        "reading": "はきょく",
+        "meanings_id": [
+          "kehancuran",
+          "perpisahan",
+          "putus hubungan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "局",
+        "reading": "きょく",
+        "meanings_id": [
+          "biro",
+          "kantor",
+          "badan",
+          "stasiun"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "事務局",
+        "reading": "じむきょく",
+        "meanings_id": [
+          "sekretariat",
+          "biro administrasi"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "政局",
+        "reading": "せいきょく",
+        "meanings_id": [
+          "situasi politik"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "局員",
+        "reading": "きょくいん",
+        "meanings_id": [
+          "staf biro",
+          "pegawai kantor"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "局地的",
+        "reading": "きょくちてき",
+        "meanings_id": [
+          "bersifat regional",
+          "bersifat lokal"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "局限",
+        "reading": "きょくげん",
+        "meanings_id": [
+          "pembatasan (ruang lingkup)",
+          "lokalisasi"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 14,
+    "k": "解",
+    "w": [
+      {
+        "word": "解釈",
+        "reading": "かいしゃく",
+        "meanings_id": [
+          "interpretasi",
+          "penafsiran"
+        ],
+        "meanings_en": [
+          "interpretation",
+          "explanation"
+        ]
+      },
+      {
+        "word": "解消",
+        "reading": "かいしょう",
+        "meanings_id": [
+          "penghilangan (stres/masalah)",
+          "pembatalan"
+        ],
+        "meanings_en": [
+          "cancellation",
+          "clear"
+        ]
+      },
+      {
+        "word": "理解",
+        "reading": "りかい",
+        "meanings_id": [
+          "pemahaman",
+          "mengerti"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "解説",
+        "reading": "かいせつ",
+        "meanings_id": [
+          "penjelasan",
+          "ulasan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "誤解",
+        "reading": "ごかい",
+        "meanings_id": [
+          "salah paham",
+          "kesalahpahaman"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "解決",
+        "reading": "かいけつ",
+        "meanings_id": [
+          "penyelesaian (masalah)"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "解答",
+        "reading": "かいとう",
+        "meanings_id": [
+          "jawaban (soal/ujian)"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "正解",
+        "reading": "せいかい",
+        "meanings_id": [
+          "jawaban yang benar"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "解く",
+        "reading": "とく",
+        "meanings_id": [
+          "mengurai",
+          "memecahkan",
+          "melepaskan"
+        ],
+        "meanings_en": [
+          "untie",
+          "solve",
+          "remove"
+        ]
+      },
+      {
+        "word": "見解",
+        "reading": "けんかい",
+        "meanings_id": [
+          "pandangan",
+          "pendapat"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "解散",
+        "reading": "かいさん",
+        "meanings_id": [
+          "pembubaran (grup, rapat, parlemen)"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "解除",
+        "reading": "かいじょ",
+        "meanings_id": [
+          "pembatalan",
+          "pencabutan (kunci, kontrak, larangan)"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "解雇",
+        "reading": "かいこ",
+        "meanings_id": [
+          "pemecatan (PHK)"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "解体",
+        "reading": "かいたい",
+        "meanings_id": [
+          "pembongkaran (bangunan, mesin)"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "解放",
+        "reading": "かいほう",
+        "meanings_id": [
+          "pembebasan",
+          "pelepasan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "分解",
+        "reading": "ぶんかい",
+        "meanings_id": [
+          "penguraian"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 14,
+    "k": "示",
+    "w": [
+      {
+        "word": "提示",
+        "reading": "ていじ",
+        "meanings_id": [
+          "menunjukkan (misalnya paspor, kartu identitas)",
+          "menampilkan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "告示",
+        "reading": "こくじ",
+        "meanings_id": [
+          "pengumuman resmi",
+          "pemberitahuan",
+          "pengumuman"
+        ],
+        "meanings_en": [
+          "notice"
+        ]
+      },
+      {
+        "word": "展示",
+        "reading": "てんじ",
+        "meanings_id": [
+          "pameran"
+        ],
+        "meanings_en": [
+          "display"
+        ]
+      },
+      {
+        "word": "例示",
+        "reading": "れいじ",
+        "meanings_id": [
+          "pemberian contoh",
+          "ilustrasi contoh"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "示唆",
+        "reading": "しさ",
+        "meanings_id": [
+          "petunjuk",
+          "isyarat"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "明示",
+        "reading": "めいじ",
+        "meanings_id": [
+          "menyatakan dengan jelas",
+          "menunjukkan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "示す",
+        "reading": "しめす",
+        "meanings_id": [
+          "menunjukkan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "指示",
+        "reading": "しじ",
+        "meanings_id": [
+          "petunjuk",
+          "instruksi"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "表示",
+        "reading": "ひょうじ",
+        "meanings_id": [
+          "tampilan",
+          "menampilkan (seperti tampilan monitor, gambar)"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "開示",
+        "reading": "かいじ",
+        "meanings_id": [
+          "pengungkapan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "公示",
+        "reading": "こうじ",
+        "meanings_id": [
+          "pengumuman publik"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "内示",
+        "reading": "ないじ",
+        "meanings_id": [
+          "pemberitahuan tidak resmi",
+          "pengumuman internal"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 14,
+    "k": "参",
+    "w": [
+      {
+        "word": "参加",
+        "reading": "さんか",
+        "meanings_id": [
+          "berpartisipasi",
+          "partisipasi",
+          "ikut serta dalam acara atau kegiatan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "参考",
+        "reading": "さんこう",
+        "meanings_id": [
+          "referensi",
+          "bahan pertimbangan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "参上",
+        "reading": "さんじょう",
+        "meanings_id": [
+          "datang menghadap (bahasa merendah)"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "参照",
+        "reading": "さんしょう",
+        "meanings_id": [
+          "merujuk",
+          "referensi",
+          "membandingkan (sebagai acuan)"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "参入",
+        "reading": "さんにゅう",
+        "meanings_id": [
+          "masuk/terjun (ke pasar atau bidang)",
+          "berpartisipasi"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "参議院",
+        "reading": "さんぎいん",
+        "meanings_id": [
+          "Dewan Penasihat Jepang (Majelis Tinggi)"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "参院",
+        "reading": "さんいん",
+        "meanings_id": [
+          "Dewan Penasihat Jepang (singkatan 参議院)"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "参列",
+        "reading": "さんれつ",
+        "meanings_id": [
+          "menghadiri suatu acara/upacara"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "持参",
+        "reading": "じさん",
+        "meanings_id": [
+          "membawa sesuatu"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "参る",
+        "reading": "まいる",
+        "meanings_id": [
+          "pergi/datang (bahasa merendah)"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "参拝",
+        "reading": "さんぱい",
+        "meanings_id": [
+          "berdoa/berkunjung ke kuil atau makam"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "参戦",
+        "reading": "さんせん",
+        "meanings_id": [
+          "ikut bertanding",
+          "terjun ke arena kompetisi/konflik"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "参集",
+        "reading": "さんしゅう",
+        "meanings_id": [
+          "berkumpul bersama"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 14,
+    "k": "価",
+    "w": [
+      {
+        "word": "価格",
+        "reading": "かかく",
+        "meanings_id": [
+          "harga"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "評価",
+        "reading": "ひょうか",
+        "meanings_id": [
+          "penilaian",
+          "evaluasi",
+          "peringkat",
+          "mengakui nilai sesuatu"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "価値",
+        "reading": "かち",
+        "meanings_id": [
+          "nilai",
+          "keberhargaan",
+          "bobot",
+          "kelayakan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "定価",
+        "reading": "ていか",
+        "meanings_id": [
+          "harga tetap",
+          "harga resmi"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "地価",
+        "reading": "ちか",
+        "meanings_id": [
+          "harga tanah"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "株価",
+        "reading": "かぶか",
+        "meanings_id": [
+          "harga saham"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "価値観",
+        "reading": "かちかん",
+        "meanings_id": [
+          "pandangan tentang nilai",
+          "pandangan hidup",
+          "nilai-nilai"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "単価",
+        "reading": "たんか",
+        "meanings_id": [
+          "harga satuan"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 14,
+    "k": "打",
+    "w": [
+      {
+        "word": "打開",
+        "reading": "だかい",
+        "meanings_id": [
+          "terobosan",
+          "memecah kebuntuan",
+          "membuka jalan keluar",
+          "mengatasi masalah"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "打ち上げる",
+        "reading": "うちあげる",
+        "meanings_id": [
+          "meluncurkan (roket/kembang api)"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "打ち合わせる",
+        "reading": "うちあわせる",
+        "meanings_id": [
+          "berdiskusi",
+          "mendiskusikan",
+          "briefing"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "打ち上げ",
+        "reading": "うちあげ",
+        "meanings_id": [
+          "peluncuran"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "打撲",
+        "reading": "だぼく",
+        "meanings_id": [
+          "memar"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "強打",
+        "reading": "きょうだ",
+        "meanings_id": [
+          "pukulan keras",
+          "menghantam keras"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "打ち込む",
+        "reading": "うちこむ",
+        "meanings_id": [
+          "menembakkan ke dalam",
+          "menembak masuk",
+          "memukul masuk",
+          "mencurahkan diri"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "打ち出す",
+        "reading": "うちだす",
+        "meanings_id": [
+          "mencetuskan",
+          "mengumumkan (kebijakan atau rencana baru)"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "打ち切る",
+        "reading": "うちきる",
+        "meanings_id": [
+          "menghentikan",
+          "memutus (acara/pembicaraan) di tengah jalan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "打ち明ける",
+        "reading": "うちあける",
+        "meanings_id": [
+          "mencurahkan isi hati",
+          "mengungkapkan",
+          "mengakui (rahasia/perasaan)"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "打ち消す",
+        "reading": "うちけす",
+        "meanings_id": [
+          "menyangkal",
+          "meniadakan",
+          "menepis (rumor/suara)"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "打者",
+        "reading": "だしゃ",
+        "meanings_id": [
+          "pemukul (dalam bisbol)"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "打ち合わせ",
+        "reading": "うちあわせ",
+        "meanings_id": [
+          "rapat"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 14,
+    "k": "税",
+    "w": [
+      {
+        "word": "税金",
+        "reading": "ぜいきん",
+        "meanings_id": [
+          "pajak"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "消費税",
+        "reading": "しょうひぜい",
+        "meanings_id": [
+          "pajak konsumsi"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "減税",
+        "reading": "げんぜい",
+        "meanings_id": [
+          "pemotongan pajak",
+          "pengurangan pajak"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "納税",
+        "reading": "のうぜい",
+        "meanings_id": [
+          "pembayaran pajak"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "脱税",
+        "reading": "だつぜい",
+        "meanings_id": [
+          "penggelapan pajak",
+          "penghindaran pajak"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "税込み",
+        "reading": "ぜいこみ",
+        "meanings_id": [
+          "termasuk pajak"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "課税",
+        "reading": "かぜい",
+        "meanings_id": [
+          "pengenaan pajak"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "関税",
+        "reading": "かんぜい",
+        "meanings_id": [
+          "bea cukai",
+          "tarif impor"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "税理士",
+        "reading": "ぜいりし",
+        "meanings_id": [
+          "konsultan pajak"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "税関",
+        "reading": "ぜいかん",
+        "meanings_id": [
+          "bea cukai"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "所得税",
+        "reading": "しょとくぜい",
+        "meanings_id": [
+          "pajak penghasilan"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 14,
+    "k": "支",
+    "w": [
+      {
+        "word": "支配",
+        "reading": "しはい",
+        "meanings_id": [
+          "menguasai",
+          "kekuasaan",
+          "penguasaan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "支出",
+        "reading": "ししゅつ",
+        "meanings_id": [
+          "pengeluaran",
+          "mengeluarkan uang"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "支える",
+        "reading": "ささえる",
+        "meanings_id": [
+          "menopang",
+          "mendukung"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "支払い",
+        "reading": "しはらい",
+        "meanings_id": [
+          "pembayaran",
+          "pelunasan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "収支",
+        "reading": "しゅうし",
+        "meanings_id": [
+          "pemasukan dan pengeluaran"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "支給",
+        "reading": "しきゅう",
+        "meanings_id": [
+          "memberikan",
+          "menyediakan",
+          "pemberian tunjangan/upah"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "支社",
+        "reading": "ししゃ",
+        "meanings_id": [
+          "kantor cabang"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "支店",
+        "reading": "してん",
+        "meanings_id": [
+          "toko cabang",
+          "cabang perusahaan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "支払う",
+        "reading": "しはらう",
+        "meanings_id": [
+          "membayar"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "支持",
+        "reading": "しじ",
+        "meanings_id": [
+          "dukungan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "支援",
+        "reading": "しえん",
+        "meanings_id": [
+          "bantuan",
+          "dukungan"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 14,
+    "k": "基",
+    "w": [
+      {
+        "word": "基礎",
+        "reading": "きそ",
+        "meanings_id": [
+          "landasan",
+          "fondasi",
+          "dasar"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "基準",
+        "reading": "きじゅん",
+        "meanings_id": [
+          "standar",
+          "patokan",
+          "kriteria",
+          "dasar",
+          "norma",
+          "referensi"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "基地",
+        "reading": "きち",
+        "meanings_id": [
+          "markas",
+          "pangkalan"
+        ],
+        "meanings_en": [
+          "base"
+        ]
+      },
+      {
+        "word": "基本",
+        "reading": "きほん",
+        "meanings_id": [
+          "dasar",
+          "prinsip dasar"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "基づく",
+        "reading": "もとづく",
+        "meanings_id": [
+          "berdasarkan pada",
+          "berdasarkan"
+        ],
+        "meanings_en": [
+          "base on"
+        ]
+      },
+      {
+        "word": "基調",
+        "reading": "きちょう",
+        "meanings_id": [
+          "nada dasar"
+        ],
+        "meanings_en": [
+          "keynote"
+        ]
+      },
+      {
+        "word": "基金",
+        "reading": "ききん",
+        "meanings_id": [
+          "dana",
+          "dana abadi"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "基本的人権",
+        "reading": "きほんてきじんけん",
+        "meanings_id": [
+          "hak asasi manusia (HAM)"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 14,
+    "k": "告",
+    "w": [
+      {
+        "word": "報告",
+        "reading": "ほうこく",
+        "meanings_id": [
+          "laporan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "警告",
+        "reading": "けいこく",
+        "meanings_id": [
+          "peringatan",
+          "perhatian"
+        ],
+        "meanings_en": [
+          "warning"
+        ]
+      },
+      {
+        "word": "予告",
+        "reading": "よこく",
+        "meanings_id": [
+          "peringatan awal",
+          "pemberitahuan awal"
+        ],
+        "meanings_en": [
+          "preview"
+        ]
+      },
+      {
+        "word": "告白",
+        "reading": "こくはく",
+        "meanings_id": [
+          "pengakuan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "広告",
+        "reading": "こうこく",
+        "meanings_id": [
+          "iklan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "被告",
+        "reading": "ひこく",
+        "meanings_id": [
+          "terdakwa"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "申告",
+        "reading": "しんこく",
+        "meanings_id": [
+          "laporan resmi"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "告知",
+        "reading": "こくち",
+        "meanings_id": [
+          "pengumuman resmi"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "原告",
+        "reading": "げんこく",
+        "meanings_id": [
+          "penggugat"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "告発",
+        "reading": "こくはつ",
+        "meanings_id": [
+          "menuntut",
+          "pelaporan tindak pidana"
+        ],
+        "meanings_en": []
+      }
+    ]
+  },
+  {
+    "tm": 14,
+    "k": "算",
+    "w": [
+      {
+        "word": "算数",
+        "reading": "さんすう",
+        "meanings_id": [
+          "aritmetika",
+          "matematika dasar"
+        ],
+        "meanings_en": [
+          "arithmetic"
+        ]
+      },
+      {
+        "word": "換算",
+        "reading": "かんさん",
+        "meanings_id": [
+          "konversi",
+          "mengonversi",
+          "menukarkan"
+        ],
+        "meanings_en": [
+          "conversion"
+        ]
+      },
+      {
+        "word": "精算",
+        "reading": "せいさん",
+        "meanings_id": [
+          "pelunasan",
+          "penyelesaian tagihan",
+          "penggantian biaya (perjalanan)"
+        ],
+        "meanings_en": [
+          "settlements"
+        ]
+      },
+      {
+        "word": "通算",
+        "reading": "つうさん",
+        "meanings_id": [
+          "total",
+          "secara keseluruhan",
+          "jumlah"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "清算",
+        "reading": "せいさん",
+        "meanings_id": [
+          "likuidasi"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "試算",
+        "reading": "しさん",
+        "meanings_id": [
+          "perhitungan percobaan",
+          "neraca percobaan"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "採算",
+        "reading": "さいさん",
+        "meanings_id": [
+          "profitabilitas",
+          "kalkulasi untung-rugi",
+          "kelayakan laba"
+        ],
+        "meanings_en": []
+      },
+      {
+        "word": "決算",
+        "reading": "けっさん",
+        "meanings_id": [
+          "laporan keuangan akhir tahun",
+          "penutupan buku"
+        ],
+        "meanings_en": [
+          "balance sheet"
+        ]
+      },
+      {
+        "word": "計算",
+        "reading": "けいさん",
+        "meanings_id": [
+          "perhitungan",
+          "kalkulasi"
+        ],
+        "meanings_en": [
+          "calculation"
+        ]
+      },
+      {
+        "word": "予算",
+        "reading": "よさん",
+        "meanings_id": [
+          "anggaran"
+        ],
+        "meanings_en": [
+          "budget"
+        ]
+      },
+      {
+        "word": "足し算",
+        "reading": "たしざん",
+        "meanings_id": [
+          "penjumlahan"
+        ],
+        "meanings_en": [
+          "addition"
+        ]
+      },
+      {
+        "word": "算出",
+        "reading": "さんしゅつ",
+        "meanings_id": [
+          "perhitungan",
+          "kalkulasi"
+        ],
+        "meanings_en": [
+          "calculation",
+          "computation"
+        ]
+      }
+    ]
+  }
+]
