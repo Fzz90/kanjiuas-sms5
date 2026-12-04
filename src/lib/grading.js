@@ -24,7 +24,7 @@ export function resample(points, count = 32) {
 }
 
 function bounds(strokes) {
-  const points = strokes.flat();
+  const points = strokes.reduce((acc, stroke) => acc.concat(stroke), []);
   const xs = points.map(p => p.x), ys = points.map(p => p.y);
   const minX = Math.min(...xs), maxX = Math.max(...xs), minY = Math.min(...ys), maxY = Math.max(...ys);
   return { width: maxX - minX, height: maxY - minY, cx: (minX + maxX) / 2, cy: (minY + maxY) / 2 };
@@ -41,7 +41,7 @@ const tolerances = { relaxed: .15, normal: .115, strict: .085 };
 
 function simplify(points, epsilon = .016) {
   if (points.length < 3) return points;
-  const first = points[0], last = points.at(-1);
+  const first = points[0], last = points[points.length - 1];
   const dx = last.x - first.x, dy = last.y - first.y, denominator = dx * dx + dy * dy;
   let furthest = 0, maximum = 0;
   for (let i = 1; i < points.length - 1; i++) {
@@ -55,7 +55,7 @@ function simplify(points, epsilon = .016) {
 }
 
 export function gradeDrawing(drawn, reference, sensitivity = 'normal') {
-  if (sensitivity !== 'free' && !reference?.length) return { correct: false, type: 'unavailable', message: 'Contoh stroke belum tersedia. Coba muat ulang.' };
+  if (sensitivity !== 'free' && !(reference && reference.length)) return { correct: false, type: 'unavailable', message: 'Contoh stroke belum tersedia. Coba muat ulang.' };
   if (!Array.isArray(drawn) || !drawn.length) return { correct: false, type: 'empty', message: 'Kotak masih kosong. Tulis kanjinya terlebih dahulu.' };
   if (drawn.some(stroke => !Array.isArray(stroke) || !stroke.length || stroke.some(p => !Number.isFinite(p.x) || !Number.isFinite(p.y)))) {
     return { correct: false, type: 'invalid', message: 'Jejak tulisan belum terbaca. Hapus dan coba lagi.' };
@@ -68,12 +68,14 @@ export function gradeDrawing(drawn, reference, sensitivity = 'normal') {
   if (ratio < .5 || ratio > 1.8) return { correct: false, type: 'shape', message: 'Perbandingan lebar dan tinggi belum sesuai.' };
   const actual = align(drawn, reference).map(stroke => resample(simplify(stroke)));
   const expected = reference.map(stroke => resample(stroke));
-  const tolerance = tolerances[sensitivity] ?? tolerances.normal;
+  const tolerance = tolerances[sensitivity] || tolerances.normal;
   let total = 0;
   for (let i = 0; i < actual.length; i++) {
     const stroke = actual[i], target = expected[i], error = meanDistance(stroke, target);
-    const backwards = meanDistance(stroke, [...target].reverse());
-    if (backwards + .025 < error && distance(target[0], target.at(-1)) > .08) {
+    const backwards = meanDistance(stroke, target.slice().reverse());
+    const targetEnd = target[target.length - 1];
+    const strokeEnd = stroke[stroke.length - 1];
+    if (backwards + .025 < error && distance(target[0], targetEnd) > .08) {
       return { correct: false, type: 'direction', stroke: i, message: `Arah stroke ${i + 1} terbalik. Coba dari titik awalnya.` };
     }
     const alternate = expected.findIndex((other, j) => j !== i && error > .007 && meanDistance(stroke, other) < error * .6);
@@ -81,7 +83,7 @@ export function gradeDrawing(drawn, reference, sensitivity = 'normal') {
       return { correct: false, type: 'order', stroke: i, message: `Urutan stroke ${i + 1} belum sesuai. Perhatikan urutan pada animasi.` };
     }
     const drawnLength = pathLength(stroke), targetLength = pathLength(target);
-    if (error > tolerance * 1.55 || distance(stroke[0], target[0]) > tolerance * 2 || distance(stroke.at(-1), target.at(-1)) > tolerance * 2 || drawnLength < targetLength * .42 - .015 || drawnLength > targetLength * 2.2 + .045) {
+    if (error > tolerance * 1.55 || distance(stroke[0], target[0]) > tolerance * 2 || distance(strokeEnd, targetEnd) > tolerance * 2 || drawnLength < targetLength * .42 - .015 || drawnLength > targetLength * 2.2 + .045) {
       return { correct: false, type: 'shape', stroke: i, message: `Bentuk atau posisi stroke ${i + 1} belum sesuai. Coba tulis ulang.` };
     }
     total += error;

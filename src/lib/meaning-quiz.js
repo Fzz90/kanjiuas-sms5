@@ -65,7 +65,8 @@ export function stemIndonesian(token) {
 }
 
 export function extractMeaningTokens(text) {
-  const rawTokens = String(text || '').toLowerCase().split(/[^\p{L}]+/u).filter(Boolean);
+  // Explicit Latin + Latin Extended letter class (safe on legacy Chrome < 64 & Safari < 11.1 without \p{} escapes).
+  const rawTokens = String(text || '').toLowerCase().split(/[^a-z\u00C0-\u024F]+/).filter(Boolean);
   const tokens = new Set();
 
   for (const raw of rawTokens) {

@@ -13,23 +13,43 @@ let enabled = true;
 let context, activeSource, activeMedia, playback = 0;
 const buffers = new Map();
 const media = new Map();
-const volume = name => sounds[name].volume ?? (name === 'correct' ? .65 : .6);
+const volume = name => (sounds[name].volume !== undefined ? sounds[name].volume : (name === 'correct' ? .65 : .6));
 
 function getContext() {
   if (typeof window === 'undefined') return null;
-  const AudioContext = window.AudioContext || window.webkitAudioContext;
-  if (!AudioContext) return null;
+  const AudioContextCtor = window.AudioContext || window.webkitAudioContext;
+  if (!AudioContextCtor) return null;
   try {
-    if (!context || context.state === 'closed') context = new AudioContext();
+    if (!context || context.state === 'closed') context = new AudioContextCtor();
     return context;
   } catch { return null; }
 }
 
+// Supports both legacy callback-only Safari webkitAudioContext and modern Promise decodeAudioData.
+function decodeAudioCompat(audioContext, bytes) {
+  return new Promise((resolve, reject) => {
+    try {
+      const maybePromise = audioContext.decodeAudioData(
+        bytes,
+        decoded => resolve(decoded),
+        err => reject(err || new Error('Decode failed'))
+      );
+      if (maybePromise && typeof maybePromise.then === 'function') {
+        maybePromise.then(resolve, reject);
+      }
+    } catch (err) {
+      reject(err);
+    }
+  });
+}
+
 function loadBuffer(name) {
   if (!buffers.has(name)) {
+    const ctx = getContext();
+    if (!ctx) return Promise.resolve(null);
     buffers.set(name, fetch(assetUrl(`sfx/${sounds[name].file}`))
       .then(response => { if (!response.ok) throw new Error('Sound unavailable'); return response.arrayBuffer(); })
-      .then(bytes => context.decodeAudioData(bytes))
+      .then(bytes => decodeAudioCompat(ctx, bytes))
       .catch(() => null));
   }
   return buffers.get(name);
@@ -50,9 +70,9 @@ function loadMedia(name) {
 
 export function stopSounds() {
   playback += 1;
-  try { activeSource?.stop(); } catch {}
+  try { if (activeSource) activeSource.stop(); } catch {}
   activeSource = null;
-  try { activeMedia?.pause(); } catch {}
+  try { if (activeMedia) activeMedia.pause(); } catch {}
   activeMedia = null;
 }
 
@@ -67,9 +87,16 @@ export function prepareSounds() {
   if (!enabled) return;
   const audioContext = getContext();
   if (audioContext) {
-    if (audioContext.state === 'suspended' || audioContext.state === 'interrupted') void audioContext.resume().catch(() => {});
+    if (audioContext.state === 'suspended' || audioContext.state === 'interrupted') {
+      try {
+        const res = audioContext.resume();
+        if (res && typeof res.catch === 'function') res.catch(() => {});
+      } catch {}
+    }
     Object.keys(sounds).forEach(loadBuffer);
-  } else Object.keys(sounds).forEach(loadMedia);
+  } else {
+    Object.keys(sounds).forEach(loadMedia);
+  }
 }
 
 async function playMedia(name) {
@@ -79,7 +106,8 @@ async function playMedia(name) {
   try {
     activeMedia = audio;
     audio.currentTime = 0;
-    await audio.play();
+    const playPromise = audio.play();
+    if (playPromise && typeof playPromise.then === 'function') await playPromise;
   } catch {}
 }
 
@@ -90,15 +118,22 @@ export async function playSound(name) {
   const audioContext = getContext();
   if (!audioContext) { await playMedia(name); return; }
   try {
-    if (audioContext.state === 'suspended' || audioContext.state === 'interrupted') await audioContext.resume();
+    if (audioContext.state === 'suspended' || audioContext.state === 'interrupted') {
+      await audioContext.resume();
+    }
     const buffer = await loadBuffer(name);
     if (request !== playback) return;
     if (audioContext.state !== 'running') { await playMedia(name); return; }
     const gain = audioContext.createGain();
     const source = buffer ? audioContext.createBufferSource() : audioContext.createOscillator();
-    source.connect(gain).connect(audioContext.destination);
+    // Separate connect calls for legacy Safari webkitAudioContext (where connect() returns void).
+    source.connect(gain);
+    gain.connect(audioContext.destination);
     activeSource = source;
-    source.onended = () => { source.disconnect(); gain.disconnect(); if (activeSource === source) activeSource = null; };
+    source.onended = () => {
+      try { source.disconnect(); gain.disconnect(); } catch {}
+      if (activeSource === source) activeSource = null;
+    };
     const now = audioContext.currentTime;
     if (buffer) {
       source.buffer = buffer;

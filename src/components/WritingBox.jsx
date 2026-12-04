@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { RotateCcw, Undo2 } from 'lucide-react';
 
 const pathData = points => points.map((p, i) => `${i ? 'L' : 'M'}${(p.x * 109).toFixed(2)},${(p.y * 109).toFixed(2)}`).join(' ');
+const hasPointerEvents = () => typeof window !== 'undefined' && 'PointerEvent' in window;
 
 export default function WritingBox({ number, strokes, onChange, onActivity, asset, showAnswer, delay, failed, failedStroke, disabled, correctAnswer, allowDot = false, onAnswerAnimationStart, onAnswerAnimationEnd }) {
   const readOnly = disabled || showAnswer;
@@ -15,70 +16,137 @@ export default function WritingBox({ number, strokes, onChange, onActivity, asse
 
   useEffect(() => () => {
     cancelFrame();
-    onActivity?.(token.current, false);
+    if (onActivity) onActivity(token.current, false);
   }, [onActivity]);
 
-  const position = event => {
-    const box = event.currentTarget.getBoundingClientRect();
-    return { x: Math.min(1, Math.max(0, (event.clientX - box.left) / box.width)), y: Math.min(1, Math.max(0, (event.clientY - box.top) / box.height)) };
+  const toLocalPoint = (clientX, clientY, box) => ({
+    x: Math.min(1, Math.max(0, (clientX - box.left) / box.width)),
+    y: Math.min(1, Math.max(0, (clientY - box.top) / box.height)),
+  });
+
+  const startStroke = (id, clientX, clientY, target) => {
+    const box = target.getBoundingClientRect();
+    pointer.current = id;
+    active.current = [toLocalPoint(clientX, clientY, box)];
+    setLiveStroke(active.current.slice());
+    if (onActivity) onActivity(token.current, true);
   };
 
-  const finish = (event, cancelled = false) => {
-    if (pointer.current !== event.pointerId) return;
-    const points = [...active.current];
-    if (!cancelled && event.type === 'pointerup') {
-      const end = position(event);
-      if (Math.hypot(end.x - points.at(-1).x, end.y - points.at(-1).y) > .0025) points.push(end);
+  const appendSamples = (samples, target) => {
+    const box = target.getBoundingClientRect();
+    const next = active.current;
+    for (let i = 0; i < samples.length; i++) {
+      const sample = samples[i];
+      const point = toLocalPoint(sample.clientX, sample.clientY, box);
+      const prev = next[next.length - 1];
+      if (!prev || Math.hypot(point.x - prev.x, point.y - prev.y) > .0025) next.push(point);
+    }
+    active.current = next;
+    // Preserve every input sample; only redraw the preview once per screen frame.
+    if (!frame.current) {
+      frame.current = requestAnimationFrame(() => {
+        frame.current = 0;
+        setLiveStroke(active.current.slice());
+      });
+    }
+  };
+
+  const finishStroke = (id, endClient, target, cancelled = false) => {
+    if (pointer.current !== id) return;
+    const points = active.current.slice();
+    if (!cancelled && endClient && points.length) {
+      const box = target.getBoundingClientRect();
+      const end = toLocalPoint(endClient.clientX, endClient.clientY, box);
+      const lastPoint = points[points.length - 1];
+      if (Math.hypot(end.x - lastPoint.x, end.y - lastPoint.y) > .0025) points.push(end);
     }
     pointer.current = null;
     active.current = [];
     cancelFrame();
     setLiveStroke([]);
-    onActivity?.(token.current, false);
+    if (onActivity) onActivity(token.current, false);
     if (!cancelled && !readOnly && (points.length > 1 || allowDot)) {
       onChange([...strokes, points.length === 1 ? [points[0], { ...points[0] }] : points]);
     }
-    if (event.currentTarget.hasPointerCapture?.(event.pointerId)) event.currentTarget.releasePointerCapture?.(event.pointerId);
   };
+
+  const useFallbackEvents = !hasPointerEvents();
 
   return (
     <div className={`writing-cell ${failed ? 'shake invalid' : ''}`}>
       <div className="cell-meta"><span>Kanji {number}</span><span>{strokes.length} stroke</span></div>
       <svg
         className="writing-box"
+        width="109"
+        height="109"
         viewBox="0 0 109 109"
         role="img"
         aria-label={`Kotak tulis kanji ${number}`}
         aria-describedby="writing-instruction"
         aria-disabled={Boolean(readOnly)}
-        onPointerDown={event => {
+        onPointerDown={useFallbackEvents ? undefined : event => {
           if (readOnly || pointer.current !== null || (event.pointerType === 'mouse' && event.button !== 0)) return;
           event.preventDefault();
-          pointer.current = event.pointerId;
-          active.current = [position(event)];
-          setLiveStroke([...active.current]);
-          onActivity?.(token.current, true);
-          try { event.currentTarget.setPointerCapture?.(event.pointerId); } catch { /* Synthetic or already-ended pointer. */ }
+          startStroke(event.pointerId, event.clientX, event.clientY, event.currentTarget);
+          try { if (event.currentTarget.setPointerCapture) event.currentTarget.setPointerCapture(event.pointerId); } catch {}
         }}
-        onPointerMove={event => {
+        onPointerMove={useFallbackEvents ? undefined : event => {
           if (readOnly || pointer.current !== event.pointerId) return;
-          const box = event.currentTarget.getBoundingClientRect();
-          const events = event.nativeEvent.getCoalescedEvents?.() ?? [event.nativeEvent];
-          const next = active.current;
-          for (const sample of events.length ? events : [event.nativeEvent]) {
-            const point = { x: Math.min(1, Math.max(0, (sample.clientX - box.left) / box.width)), y: Math.min(1, Math.max(0, (sample.clientY - box.top) / box.height)) };
-            if (Math.hypot(point.x - next.at(-1).x, point.y - next.at(-1).y) > .0025) next.push(point);
-          }
-          active.current = next;
-          // Preserve every input sample; only redraw the preview once per screen frame.
-          if (!frame.current) frame.current = requestAnimationFrame(() => {
-            frame.current = 0;
-            setLiveStroke([...active.current]);
-          });
+          const coalesced = event.nativeEvent.getCoalescedEvents ? event.nativeEvent.getCoalescedEvents() : null;
+          const samples = coalesced && coalesced.length ? coalesced : [event.nativeEvent];
+          appendSamples(samples, event.currentTarget);
         }}
-        onPointerUp={event => finish(event)}
-        onPointerCancel={event => finish(event, true)}
-        onLostPointerCapture={event => { if (pointer.current === event.pointerId) finish(event, true); }}
+        onPointerUp={useFallbackEvents ? undefined : event => {
+          finishStroke(event.pointerId, event, event.currentTarget, false);
+          if (event.currentTarget.hasPointerCapture && event.currentTarget.hasPointerCapture(event.pointerId)) {
+            event.currentTarget.releasePointerCapture(event.pointerId);
+          }
+        }}
+        onPointerCancel={useFallbackEvents ? undefined : event => {
+          finishStroke(event.pointerId, null, event.currentTarget, true);
+          if (event.currentTarget.hasPointerCapture && event.currentTarget.hasPointerCapture(event.pointerId)) {
+            event.currentTarget.releasePointerCapture(event.pointerId);
+          }
+        }}
+        onLostPointerCapture={useFallbackEvents ? undefined : event => {
+          if (pointer.current === event.pointerId) finishStroke(event.pointerId, null, event.currentTarget, true);
+        }}
+        onMouseDown={useFallbackEvents ? event => {
+          if (readOnly || pointer.current !== null || event.button !== 0) return;
+          event.preventDefault();
+          startStroke('mouse', event.clientX, event.clientY, event.currentTarget);
+        } : undefined}
+        onMouseMove={useFallbackEvents ? event => {
+          if (readOnly || pointer.current !== 'mouse') return;
+          appendSamples([event], event.currentTarget);
+        } : undefined}
+        onMouseUp={useFallbackEvents ? event => finishStroke('mouse', event, event.currentTarget, false) : undefined}
+        onMouseLeave={useFallbackEvents ? event => finishStroke('mouse', event, event.currentTarget, false) : undefined}
+        onTouchStart={useFallbackEvents ? event => {
+          if (readOnly || pointer.current !== null || !event.touches.length) return;
+          event.preventDefault();
+          const touch = event.touches[0];
+          startStroke(touch.identifier, touch.clientX, touch.clientY, event.currentTarget);
+        } : undefined}
+        onTouchMove={useFallbackEvents ? event => {
+          if (readOnly || pointer.current === null) return;
+          for (let i = 0; i < event.touches.length; i++) {
+            if (event.touches[i].identifier === pointer.current) {
+              event.preventDefault();
+              appendSamples([event.touches[i]], event.currentTarget);
+              break;
+            }
+          }
+        } : undefined}
+        onTouchEnd={useFallbackEvents ? event => {
+          for (let i = 0; i < event.changedTouches.length; i++) {
+            if (event.changedTouches[i].identifier === pointer.current) {
+              finishStroke(pointer.current, event.changedTouches[i], event.currentTarget, false);
+              break;
+            }
+          }
+        } : undefined}
+        onTouchCancel={useFallbackEvents ? event => finishStroke(pointer.current, null, event.currentTarget, true) : undefined}
       >
         <path className="guide-line" d="M54.5 0V109 M0 54.5H109" />
         <path className="guide-reticle" d="M8 15V8H15 M94 8H101V15 M8 94V101H15 M94 101H101V94" />
@@ -93,7 +161,7 @@ export default function WritingBox({ number, strokes, onChange, onActivity, asse
             key={localReplay}
             className="answer-animation"
             onAnimationEnd={event => {
-              if (event.animationName === 'write-stroke' && event.target === event.currentTarget.lastElementChild) onAnswerAnimationEnd?.();
+              if (event.animationName === 'write-stroke' && event.target === event.currentTarget.lastElementChild && onAnswerAnimationEnd) onAnswerAnimationEnd();
             }}
           >
             {asset.paths.map((d, i) => <path key={i} d={d} pathLength="1" style={{ '--stroke-delay': `${.5 + (localReplay ? 0 : delay) + i * .58}s` }} />)}
@@ -114,7 +182,7 @@ export default function WritingBox({ number, strokes, onChange, onActivity, asse
             aria-label={`Ulangi animasi kanji ${number}`}
             disabled={!asset}
             onClick={() => {
-              onAnswerAnimationStart?.();
+              if (onAnswerAnimationStart) onAnswerAnimationStart();
               setLocalReplay(previous => previous + 1);
             }}
           >

@@ -2,39 +2,43 @@ import { backgroundSize } from './background-budget.js';
 
 export const SPACE_THEME_PALETTES = Object.freeze({
   home: Object.freeze({
-    voidColor: [0.0275, 0.0431, 0.0863],
-    nebulaA: [0.118, 0.196, 0.405],
-    nebulaB: [0.068, 0.245, 0.325],
-    nebulaC: [0.205, 0.145, 0.385],
-    starTint: [0.84, 0.91, 1.0],
+    voidColor: [0.0275, 0.0314, 0.0863],
+    nebulaA: [0.165, 0.135, 0.420],
+    nebulaB: [0.065, 0.215, 0.365],
+    nebulaC: [0.255, 0.120, 0.335],
+    starTint: [0.88, 0.90, 1.0],
   }),
   reading: Object.freeze({
-    voidColor: [0.0275, 0.0431, 0.0902],
-    nebulaA: [0.105, 0.215, 0.465],
-    nebulaB: [0.065, 0.265, 0.405],
-    nebulaC: [0.165, 0.148, 0.375],
-    starTint: [0.80, 0.90, 1.0],
+    voidColor: [0.0314, 0.0275, 0.0941],
+    nebulaA: [0.220, 0.145, 0.485],
+    nebulaB: [0.125, 0.145, 0.400],
+    nebulaC: [0.305, 0.130, 0.385],
+    starTint: [0.87, 0.84, 1.0],
   }),
   writing: Object.freeze({
-    voidColor: [0.0245, 0.052, 0.068],
-    nebulaA: [0.062, 0.275, 0.295],
-    nebulaB: [0.082, 0.220, 0.340],
-    nebulaC: [0.095, 0.310, 0.265],
-    starTint: [0.78, 0.97, 0.91],
+    voidColor: [0.0235, 0.0392, 0.0863],
+    nebulaA: [0.060, 0.240, 0.435],
+    nebulaB: [0.105, 0.165, 0.420],
+    nebulaC: [0.080, 0.295, 0.380],
+    starTint: [0.78, 0.94, 1.0],
   }),
   meaning: Object.freeze({
-    voidColor: [0.036, 0.038, 0.075],
-    nebulaA: [0.305, 0.205, 0.125],
-    nebulaB: [0.165, 0.135, 0.335],
-    nebulaC: [0.265, 0.155, 0.205],
-    starTint: [1.0, 0.91, 0.78],
+    voidColor: [0.0392, 0.0235, 0.0745],
+    nebulaA: [0.335, 0.125, 0.295],
+    nebulaB: [0.165, 0.120, 0.380],
+    nebulaC: [0.380, 0.150, 0.265],
+    starTint: [1.0, 0.86, 0.94],
   }),
 });
 
 export const SPACE_SCENE = Object.freeze({
   speed: 0.78,
   seed: 17.0,
-  ...SPACE_THEME_PALETTES.home,
+  voidColor: SPACE_THEME_PALETTES.home.voidColor,
+  nebulaA: SPACE_THEME_PALETTES.home.nebulaA,
+  nebulaB: SPACE_THEME_PALETTES.home.nebulaB,
+  nebulaC: SPACE_THEME_PALETTES.home.nebulaC,
+  starTint: SPACE_THEME_PALETTES.home.starTint,
 });
 
 const VERTEX_SHADER = `
@@ -54,6 +58,8 @@ export function createSpaceRenderer(canvas, fragmentSource, initialTheme = 'home
     gl = canvas.getContext('webgl', {
       alpha: false, antialias: false, depth: false, stencil: false,
       powerPreference: 'low-power',
+    }) || canvas.getContext('experimental-webgl', {
+      alpha: false, antialias: false, depth: false, stencil: false,
     });
   } catch { return null; }
   if (!gl) return null;
@@ -107,13 +113,13 @@ export function createSpaceRenderer(canvas, fragmentSource, initialTheme = 'home
       scene: gl.getUniformLocation(program, 'u_scene'),
     };
 
-    const startPalette = SPACE_THEME_PALETTES[initialTheme] ?? SPACE_THEME_PALETTES.home;
+    const startPalette = SPACE_THEME_PALETTES[initialTheme] || SPACE_THEME_PALETTES.home;
     const current = {
-      voidColor: [...startPalette.voidColor],
-      nebulaA: [...startPalette.nebulaA],
-      nebulaB: [...startPalette.nebulaB],
-      nebulaC: [...startPalette.nebulaC],
-      starTint: [...startPalette.starTint],
+      voidColor: startPalette.voidColor.slice(),
+      nebulaA: startPalette.nebulaA.slice(),
+      nebulaB: startPalette.nebulaB.slice(),
+      nebulaC: startPalette.nebulaC.slice(),
+      starTint: startPalette.starTint.slice(),
     };
     let target = startPalette;
 
@@ -131,13 +137,13 @@ export function createSpaceRenderer(canvas, fragmentSource, initialTheme = 'home
 
     return {
       setTheme(themeName, instant = false) {
-        target = SPACE_THEME_PALETTES[themeName] ?? SPACE_THEME_PALETTES.home;
+        target = SPACE_THEME_PALETTES[themeName] || SPACE_THEME_PALETTES.home;
         if (instant) {
-          current.voidColor = [...target.voidColor];
-          current.nebulaA = [...target.nebulaA];
-          current.nebulaB = [...target.nebulaB];
-          current.nebulaC = [...target.nebulaC];
-          current.starTint = [...target.starTint];
+          current.voidColor = target.voidColor.slice();
+          current.nebulaA = target.nebulaA.slice();
+          current.nebulaB = target.nebulaB.slice();
+          current.nebulaC = target.nebulaC.slice();
+          current.starTint = target.starTint.slice();
           uploadPalette();
         }
       },

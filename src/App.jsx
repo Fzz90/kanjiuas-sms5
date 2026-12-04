@@ -29,9 +29,18 @@ const CHOICE_KEYS = {
 };
 const PREVIEW_MEANING_FURIGANA = [{ text: '星座', reading: 'せいざ' }];
 const MODE_ARTWORKS = {
-  reading: assetUrl('space/mode-yomikata.webp'),
-  writing: assetUrl('space/mode-renshuu.webp'),
-  meaning: assetUrl('space/mode-tebak-arti.webp'),
+  reading: {
+    webp: assetUrl('space/mode-yomikata.webp'),
+    jpg: assetUrl('space/mode-yomikata.jpg'),
+  },
+  writing: {
+    webp: assetUrl('space/mode-renshuu.webp'),
+    jpg: assetUrl('space/mode-renshuu.jpg'),
+  },
+  meaning: {
+    webp: assetUrl('space/mode-tebak-arti.webp'),
+    jpg: assetUrl('space/mode-tebak-arti.jpg'),
+  },
 };
 
 function readProgress() {
@@ -54,7 +63,7 @@ function Practice({ mode, item, sensitivity, onSensitivity, onAttempt, onHelp, o
   const kanji = characters.filter(isKanji);
   const writingUnits = characters.reduce((units, character, index) => {
     if (isKanji(character)) units.push({ character, index, kana: '' });
-    else if (units.length) units.at(-1).kana += character;
+    else if (units.length) units[units.length - 1].kana += character;
     else units.push({ character: null, index, kana: character });
     return units;
   }, []);
@@ -205,7 +214,7 @@ function Practice({ mode, item, sensitivity, onSensitivity, onAttempt, onHelp, o
         : { correct: false, message: 'Bacaan belum sesuai. Coba lagi atau buka jawabannya.' };
     } else {
       const checked = drawings.map((strokes, i) => gradeDrawing(strokes, assets[i]?.reference, sensitivity));
-      const failures = checked.flatMap((grade, i) => (grade.correct ? [] : [i]));
+      const failures = checked.reduce((list, grade, i) => (grade.correct ? list : list.concat(i)), []);
       setFailedBoxes(failures);
       setFailedStrokes(checked.map(grade => (grade.correct ? null : grade.stroke ?? null)));
       result = failures.length
@@ -526,12 +535,18 @@ export default function App() {
 
   useLayoutEffect(() => {
     const properties = themeStyle(activeTheme);
-    const previous = Object.fromEntries(Object.keys(properties).map(key => [key, document.body.style.getPropertyValue(key)]));
+    const previous = {};
+    Object.keys(properties).forEach(key => {
+      previous[key] = document.body.style.getPropertyValue(key);
+    });
     const previousTheme = document.body.dataset.studyTheme;
-    Object.entries(properties).forEach(([key, value]) => document.body.style.setProperty(key, value));
+    Object.keys(properties).forEach(key => document.body.style.setProperty(key, properties[key]));
     document.body.dataset.studyTheme = activeTheme;
     return () => {
-      Object.entries(previous).forEach(([key, value]) => (value ? document.body.style.setProperty(key, value) : document.body.style.removeProperty(key)));
+      Object.keys(previous).forEach(key => {
+        if (previous[key]) document.body.style.setProperty(key, previous[key]);
+        else document.body.style.removeProperty(key);
+      });
       if (previousTheme) document.body.dataset.studyTheme = previousTheme;
       else delete document.body.dataset.studyTheme;
     };
@@ -691,7 +706,10 @@ export default function App() {
               <div className="mode-choices">
                 <button type="button" className="mode-card reading-card" data-mode="reading" style={themeStyle('reading')} onClick={() => chooseMode('reading')}>
                   <div className="mode-preview reading-preview" aria-hidden="true">
-                    <img className="mode-preview-art" src={MODE_ARTWORKS.reading} alt="" width="800" height="450" decoding="async" />
+                    <picture>
+                      <source srcSet={MODE_ARTWORKS.reading.webp} type="image/webp" />
+                      <img className="mode-preview-art" src={MODE_ARTWORKS.reading.jpg} alt="" width="800" height="450" decoding="async" />
+                    </picture>
                     <div className="mode-preview-stage">
                       <span className="japanese" lang="ja">星座</span>
                       <span className="preview-reading">せいざ</span>
@@ -707,7 +725,10 @@ export default function App() {
 
                 <button type="button" className="mode-card writing-card" data-mode="writing" style={themeStyle('writing')} onClick={() => chooseMode('writing')}>
                   <div className="mode-preview writing-preview" aria-hidden="true">
-                    <img className="mode-preview-art" src={MODE_ARTWORKS.writing} alt="" width="800" height="450" decoding="async" />
+                    <picture>
+                      <source srcSet={MODE_ARTWORKS.writing.webp} type="image/webp" />
+                      <img className="mode-preview-art" src={MODE_ARTWORKS.writing.jpg} alt="" width="800" height="450" decoding="async" />
+                    </picture>
                     <div className="mode-preview-stage">
                       <div className="preview-writing-word japanese" lang="ja">
                         <div className="preview-square">
@@ -727,7 +748,10 @@ export default function App() {
 
                 <button type="button" className="mode-card meaning-card" data-mode="meaning" style={themeStyle('meaning')} onClick={() => chooseMode('meaning')}>
                   <div className="mode-preview meaning-preview" aria-hidden="true">
-                    <img className="mode-preview-art" src={MODE_ARTWORKS.meaning} alt="" width="800" height="450" decoding="async" />
+                    <picture>
+                      <source srcSet={MODE_ARTWORKS.meaning.webp} type="image/webp" />
+                      <img className="mode-preview-art" src={MODE_ARTWORKS.meaning.jpg} alt="" width="800" height="450" decoding="async" />
+                    </picture>
                     <div className="mode-preview-stage">
                       <FuriganaWord className="japanese preview-furigana" segments={PREVIEW_MEANING_FURIGANA} fallbackWord="星座" />
                       <span className="preview-meaning">konstelasi; rasi bintang</span>
