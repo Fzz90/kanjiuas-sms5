@@ -71,7 +71,7 @@ test('bank enforces exact 5 meetings (9, 10, 12, 13, 14), 65 kanji, 659 occurren
     assert.ok(!rawBankText.includes(`"${marker}"`), `Unexpected PII key ${marker} in bank.json`);
   }
 
-  // Every entry comes from source-vocabulary.json, has unique 16-hex ID, non-empty Indonesian meanings, and valid furigana
+  // Every entry comes from source-vocabulary.json, has unique 16-hex ID, non-empty Indonesian & English meanings, and valid furigana
   assert.equal(new Set(bank.entries.map(e => e.id)).size, 646);
   const sourcePairs = new Set(source.flatMap(g => g.w.map(item => `${item.word}\0${item.reading}`)));
   for (const item of bank.entries) {
@@ -79,6 +79,7 @@ test('bank enforces exact 5 meetings (9, 10, 12, 13, 14), 65 kanji, 659 occurren
     assert.ok(sourcePairs.has(`${item.word}\0${item.reading}`), `Foreign entry: ${item.word}`);
     assert.ok(Array.isArray(item.meanings) && item.meanings.length >= 1, `${item.word}: missing Indonesian meanings`);
     assert.ok(item.meanings.every(m => typeof m === 'string' && m.trim().length > 0), `${item.word}: empty meaning string`);
+    assert.ok(typeof item.englishMeaning === 'string' && item.englishMeaning.trim().length > 0, `${item.word}: missing English meaning`);
     assert.ok(Array.isArray(item.furigana) && item.furigana.length >= 1, `${item.word}: missing furigana`);
     assert.equal(item.furigana.map(seg => seg.text).join(''), item.word, `${item.word}: furigana round-trip failed`);
     for (const seg of item.furigana) {
@@ -89,9 +90,11 @@ test('bank enforces exact 5 meetings (9, 10, 12, 13, 14), 65 kanji, 659 occurren
     }
   }
 
-  // Every source occurrence maps to its exact TM and root
+  // Every source occurrence maps to its exact TM and root and includes non-empty English meanings
   for (const group of source) {
     for (const item of group.w) {
+      assert.ok(Array.isArray(item.meanings_en) && item.meanings_en.length >= 1, `${item.word}: missing source meanings_en`);
+      assert.ok(item.meanings_en.every(m => typeof m === 'string' && m.trim().length > 0), `${item.word}: empty source meanings_en`);
       const found = bank.entries.find(e => e.word === item.word && e.reading === item.reading);
       assert.ok(found, `Missing entry ${item.word} (${item.reading})`);
       assert.ok(found.tms.includes(group.tm), `${item.word}: missing TM ${group.tm}`);
