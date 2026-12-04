@@ -33,10 +33,10 @@ Every foreground text, accent, control border, and filled-button label pair is m
 | `--red` / `--stat-skipped` | `#FFA3B8` | Error states and skipped count |
 | `.meaning-id` / `.meaning-en` | `#6EEFD0` / `#F58CC4` | Indonesian glosses and optional English reference glosses |
 
-## Self-Hosted Space & Main Typography (`Orbitron` + `DM Sans`) & Japanese CJK (`Hina Mincho`)
+## Self-Hosted Display (`DM Sans`), Space UI (`Oxanium`), & Japanese CJK (`Hina Mincho`)
 
-- **Space Display (`Orbitron`, self-hosted via `@fontsource/orbitron` weights 500, 600, 700, `.woff2` + legacy `.woff`)**: Geometric aerospace display typeface for the brand title, hero headline, mode titles, TM badges, choice key indices (`1-4`), and result numbers.
-- **Main UI & Body (`DM Sans`, self-hosted via `@fontsource/dm-sans` weights 400, 500, 600, 700, 700 italic, `.woff2` + legacy `.woff`)**: Crisp geometric sans used as the main body font across navigation pills, Indonesian quiz choices, instructions, buttons, prompt meanings, and romaji placeholders.
+- **Display / Headings (`DM Sans`, self-hosted via `@fontsource/dm-sans` weights 500, 600, 700, 700 italic, `.woff2` + legacy `.woff`)**: Clean modern geometric sans replacing Orbitron on brand title, hero headline, mode titles, TM card headings, choice key indices (`1-4`), and result stats.
+- **Space Body & UI (`Oxanium`, self-hosted via `@fontsource/oxanium` weights 400, 500, 600, 700, `.woff2` + legacy `.woff`)**: Squared geometric space sans carrying navigation pills, Indonesian quiz choices, instructions, buttons, prompt meanings, and romaji placeholders.
 - **Japanese Kanji & Furigana (`Hina Mincho` + local Mincho/CJK fallbacks)**: Expressive literary Mincho typeface keeping kanji brush strokes, kana, and `<rt>` furigana distinct and legible from `280px` foldable phones up to `1440px` monitors (bolded cleanly on practice prompts via `font-synthesis: weight`).
 
 ## Bespoke Cosmic Card Artwork (`public/space/*.webp` + legacy `.jpg`)

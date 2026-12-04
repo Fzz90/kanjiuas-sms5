@@ -37,8 +37,8 @@
   --ease-out-quint: cubic-bezier(0.22, 1, 0.36, 1);
   --surface-sheen: inset 0 1px 0 rgba(220, 226, 255, 0.13);
   --shadow: 0 16px 40px rgba(2, 3, 14, 0.58), 0 2px 10px rgba(2, 3, 14, 0.38);
-  --font-display: 'Orbitron', 'DM Sans', 'Segoe UI', system-ui, sans-serif;
-  --font-body: 'DM Sans', 'Segoe UI', system-ui, sans-serif;
+  --font-display: 'DM Sans', 'Segoe UI', system-ui, sans-serif;
+  --font-body: 'Oxanium', 'Segoe UI', system-ui, sans-serif;
   --font-japanese: 'Hina Mincho', 'Hiragino Mincho ProN', 'Yu Mincho', 'MS PMincho', serif;
   color: var(--text);
   background: var(--bg);
@@ -52,7 +52,7 @@ button, a, select { transition: background-color .18s var(--ease-out-quint), bor
 button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
 .text-button:hover:not(:disabled) { color: var(--accent); }
 
-/* Space-mission display typography (self-hosted Orbitron) for headings, brand, TM labels, and indices. */
+/* Clean DM Sans display typography for headings, brand, TM labels, and indices; Oxanium carries Space UI copy. */
 .brand-title,
 .intro h1,
 .mode-content h2,
@@ -131,7 +131,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .mode-nav button:hover { background: var(--accent-soft); border-color: var(--accent-border-subtle); }
 .mode-nav button.active { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
 
-.brand { justify-content: center; font-family: var(--font-display); font-size: 1.75rem; line-height: 1.18; font-weight: 700; gap: 15px; text-align: left; letter-spacing: 0.03em; }
+.brand { justify-content: center; font-family: var(--font-display); font-size: 1.9375rem; line-height: 1.15; font-weight: 700; gap: 15px; text-align: left; letter-spacing: -0.01em; }
 .brand-mark {
   position: relative;
   color: var(--accent);
@@ -186,7 +186,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 
 .home-screen, .meeting-screen { width: 100%; max-width: none; padding: 8px 0 38px; }
 .intro { display: block; text-align: center; margin: 2px 0 32px; }
-.intro h1 { font-size: 1.75rem; font-size: clamp(1.375rem, 2.8vw, 1.9375rem); font-weight: 700; letter-spacing: 0.03em; margin-bottom: 12px; }
+.intro h1 { font-size: 1.875rem; font-size: clamp(1.5rem, 3.2vw, 2.125rem); font-weight: 700; letter-spacing: -0.015em; margin-bottom: 12px; }
 .intro p { font-size: 1.0625rem; line-height: 1.65; margin: 0; letter-spacing: 0.02em; }
 
 /* Home Astrarium Mode Cards with Nebula Violet, Pulsar Cyan, and Supernova Rose artwork. */
@@ -312,7 +312,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   border: 1px solid var(--accent-border-subtle);
   border-radius: 11px;
 }
-.mode-content h2 { font-size: 1.25rem; font-weight: 700; letter-spacing: 0.03em; padding-right: 46px; }
+.mode-content h2 { font-size: 1.4375rem; font-weight: 700; letter-spacing: -0.01em; padding-right: 46px; }
 .mode-content p { font-size: 0.96875rem; min-height: 54px; margin-bottom: 22px; }
 .mode-start {
   margin-top: auto;
@@ -362,14 +362,14 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   .meeting-card:hover { transform: translateY(-3px); }
 }
 .meeting-title h2 {
-  letter-spacing: 0.05em;
+  letter-spacing: 0.01em;
   font-weight: 700;
   color: var(--tm-accent);
   background: var(--tm-soft);
   border: 1px solid var(--tm-border);
   border-radius: 10px;
   padding: 6px 12px;
-  font-size: 0.96875rem;
+  font-size: 1.125rem;
 }
 .meeting-title svg { color: var(--tm-accent); }
 .meeting-card .meeting-kanji { color: var(--text); letter-spacing: 0.06em; }
