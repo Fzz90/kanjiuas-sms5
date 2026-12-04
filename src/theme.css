@@ -69,6 +69,18 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 
 .japanese, [lang="ja"], .preview-reading, #reading { font-family: var(--font-japanese); font-weight: 400; letter-spacing: 0; }
 .word-prompt, .kana-prompt, .kanji-card-character, .writing-correct-answer > strong { font-weight: 400; }
+.prompt .word-prompt,
+.prompt .kana-prompt,
+.prompt .furigana-heading {
+  font-synthesis: weight;
+  font-weight: 700;
+  -webkit-text-stroke: 0.014em currentColor;
+}
+.prompt .furigana-word rt {
+  font-synthesis: weight;
+  font-weight: 700;
+  -webkit-text-stroke: 0;
+}
 
 .app-shell { position: relative; z-index: 1; max-width: 1180px; padding: 28px 24px 0; margin: auto; }
 .site-header {
@@ -489,13 +501,13 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .prompt h2 {
   color: var(--accent);
   line-height: 1.4;
-  font-weight: 500;
+  font-weight: 700;
   text-shadow: 0 0 16px var(--accent-text-glow);
 }
 .prompt .furigana-heading { line-height: 2; }
-.meaning-id { color: #6EEFD0; font-style: italic; margin-top: 4px; }
+.meaning-id { color: #6EEFD0; font-style: italic; font-weight: 700; margin-top: 4px; }
 .meaning-id q { quotes: '“' '”' '‘' '’'; }
-.meaning.meaning-en { color: #F58CC4; font-size: 1.4375rem; line-height: 1.5; overflow-wrap: anywhere; word-break: break-word; }
+.meaning.meaning-en { color: #F58CC4; font-size: 1.4375rem; font-weight: 700; line-height: 1.5; overflow-wrap: anywhere; word-break: break-word; }
 
 .writing-unit { display: flex; flex-direction: column; flex: 0 1 260px; max-width: 100%; min-width: 0; gap: 8px; }
 .writing-unit > .okurigana { align-self: flex-end; overflow-wrap: anywhere; word-break: break-word; max-width: 100%; }
