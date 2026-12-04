@@ -4,20 +4,51 @@
   z-index: 0;
   overflow: hidden;
   pointer-events: none;
-  background-color: #0B0F1A;
-  /* Static deep-cosmos nebula and subtle starfield fallback when WebGL is unavailable or lost. */
+  background-color: #070B16;
+  /* Deep-cosmos nebula fallback when WebGL is unavailable or lost. */
   background-image:
-    radial-gradient(1.2px 1.2px at 14% 22%, #EAF0FA99, transparent 100%),
-    radial-gradient(1.5px 1.5px at 38% 14%, #A8C4FFB3, transparent 100%),
-    radial-gradient(1.2px 1.2px at 63% 28%, #EAF0FA88, transparent 100%),
-    radial-gradient(1.4px 1.4px at 84% 19%, #C7B9FF99, transparent 100%),
-    radial-gradient(1.2px 1.2px at 24% 68%, #8AE0C280, transparent 100%),
-    radial-gradient(1.5px 1.5px at 76% 74%, #EAF0FA99, transparent 100%),
-    radial-gradient(1.1px 1.1px at 51% 52%, #A8C4FF80, transparent 100%),
-    radial-gradient(1.2px 1.2px at 91% 56%, #EAF0FA77, transparent 100%),
-    radial-gradient(ellipse at 68% 64%, #24455E5E, transparent 64%),
-    radial-gradient(ellipse at 28% 32%, #312B636E, transparent 60%),
-    radial-gradient(ellipse at 84% 18%, #1F2E5C66, transparent 58%);
+    radial-gradient(ellipse 68% 54% at 72% 62%, #1D4B6366, transparent 68%),
+    radial-gradient(ellipse 60% 48% at 24% 30%, #37286E78, transparent 64%),
+    radial-gradient(ellipse 52% 44% at 84% 18%, #1E3A786E, transparent 62%);
+}
+
+.space-background[data-theme="writing"] {
+  background-image:
+    radial-gradient(ellipse 68% 54% at 72% 62%, #134C4A70, transparent 68%),
+    radial-gradient(ellipse 60% 48% at 24% 30%, #173F586E, transparent 64%),
+    radial-gradient(ellipse 52% 44% at 84% 18%, #1B534A66, transparent 62%);
+}
+
+.space-background[data-theme="meaning"] {
+  background-image:
+    radial-gradient(ellipse 68% 54% at 72% 62%, #4D331E6E, transparent 68%),
+    radial-gradient(ellipse 60% 48% at 24% 30%, #31255C70, transparent 64%),
+    radial-gradient(ellipse 52% 44% at 84% 18%, #47283862, transparent 62%);
+}
+
+.space-fallback-stars {
+  position: absolute;
+  inset: -40px;
+  background-image:
+    radial-gradient(1.5px 1.5px at 12% 20%, #EDF3FCc4, transparent 100%),
+    radial-gradient(1.8px 1.8px at 36% 14%, #A6C8FFd4, transparent 100%),
+    radial-gradient(1.3px 1.3px at 62% 26%, #EDF3FCaa, transparent 100%),
+    radial-gradient(1.7px 1.7px at 84% 18%, #CCBFFFcc, transparent 100%),
+    radial-gradient(1.4px 1.4px at 22% 68%, #86E5C6b0, transparent 100%),
+    radial-gradient(1.8px 1.8px at 74% 74%, #F5C484cc, transparent 100%),
+    radial-gradient(1.2px 1.2px at 49% 52%, #A6C8FFa6, transparent 100%),
+    radial-gradient(1.4px 1.4px at 90% 56%, #EDF3FC9e, transparent 100%),
+    radial-gradient(1.2px 1.2px at 16% 84%, #EDF3FC99, transparent 100%),
+    radial-gradient(1.5px 1.5px at 56% 86%, #A6C8FFb3, transparent 100%);
+  animation: space-fallback-drift 28s ease-in-out infinite alternate;
+}
+
+.space-background[data-renderer="webgl"] .space-fallback-stars {
+  display: none;
+}
+
+.space-background[data-motion="static"] .space-fallback-stars {
+  animation: none;
 }
 
 .space-background canvas {
@@ -26,17 +57,30 @@
   width: 100%;
   height: 100%;
   opacity: 0;
+  transition: opacity .35s ease-out;
 }
 
 .space-background[data-renderer="webgl"] canvas {
   opacity: 1;
 }
 
+/* Gentle radial vignette preserves exposed text readability without muting the live cosmos. */
 .space-background::after {
   content: '';
   position: absolute;
   inset: 0;
-  background: rgba(11, 15, 26, .46);
+  background: radial-gradient(ellipse at 50% 42%, rgba(7, 11, 22, .16) 0%, rgba(7, 11, 22, .42) 100%);
+}
+
+@keyframes space-fallback-drift {
+  from { transform: translate3d(-12px, -8px, 0); opacity: .78; }
+  to { transform: translate3d(12px, 8px, 0); opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .space-fallback-stars {
+    animation: none;
+  }
 }
 
 @media print {

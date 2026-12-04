@@ -5,6 +5,7 @@ import WritingBox from './components/WritingBox.jsx';
 import FuriganaWord from './components/FuriganaWord.jsx';
 import SpaceBackground from './components/SpaceBackground.jsx';
 import { themeStyle, meetingStyle } from './lib/study-themes.js';
+import { assetUrl } from './lib/assets.js';
 import { ALL_TM, entries, meetingOptions, meetingLabel, meetingEntries, shuffle, checkReading, normalizeReading, isKanji, loadCharacter } from './lib/bank.js';
 import { buildMeaningQuestion, formatMeaningLabel } from './lib/meaning-quiz.js';
 import { gradeDrawing } from './lib/grading.js';
@@ -27,6 +28,11 @@ const CHOICE_KEYS = {
   d: 3,
 };
 const PREVIEW_MEANING_FURIGANA = [{ text: '星座', reading: 'せいざ' }];
+const MODE_ARTWORKS = {
+  reading: assetUrl('space/mode-yomikata.webp'),
+  writing: assetUrl('space/mode-renshuu.webp'),
+  meaning: assetUrl('space/mode-tebak-arti.webp'),
+};
 
 function readProgress() {
   try {
@@ -685,44 +691,53 @@ export default function App() {
               <div className="mode-choices">
                 <button type="button" className="mode-card reading-card" data-mode="reading" style={themeStyle('reading')} onClick={() => chooseMode('reading')}>
                   <div className="mode-preview reading-preview" aria-hidden="true">
-                    <span className="japanese" lang="ja">星座</span>
-                    <span className="preview-reading">せいざ</span>
+                    <img className="mode-preview-art" src={MODE_ARTWORKS.reading} alt="" width="800" height="450" decoding="async" />
+                    <div className="mode-preview-stage">
+                      <span className="japanese" lang="ja">星座</span>
+                      <span className="preview-reading">せいざ</span>
+                    </div>
                   </div>
                   <div className="mode-content">
-                    <span className="mode-icon"><BookOpen size={23} /></span>
+                    <span className="mode-icon"><BookOpen size={21} /></span>
                     <h2>Yomikata</h2>
                     <p>Lihat jukugo.<br />Tebak bacaan hiragananya.</p>
-                    <span className="mode-start">Latihan membaca <ArrowRight size={20} /></span>
+                    <span className="mode-start">Latihan membaca <ArrowRight size={19} /></span>
                   </div>
                 </button>
 
                 <button type="button" className="mode-card writing-card" data-mode="writing" style={themeStyle('writing')} onClick={() => chooseMode('writing')}>
                   <div className="mode-preview writing-preview" aria-hidden="true">
-                    <div className="preview-writing-word japanese" lang="ja">
-                      <div className="preview-square">
-                        <span className="preview-kanji">星</span>
-                        <span className="preview-pen"><PenLine size={24} /></span>
+                    <img className="mode-preview-art" src={MODE_ARTWORKS.writing} alt="" width="800" height="450" decoding="async" />
+                    <div className="mode-preview-stage">
+                      <div className="preview-writing-word japanese" lang="ja">
+                        <div className="preview-square">
+                          <span className="preview-kanji">星</span>
+                          <span className="preview-pen"><PenLine size={22} /></span>
+                        </div>
                       </div>
                     </div>
                   </div>
                   <div className="mode-content">
-                    <span className="mode-icon"><PenLine size={23} /></span>
+                    <span className="mode-icon"><PenLine size={21} /></span>
                     <h2>Kanji Renshuu</h2>
                     <p>Lihat hiragana.<br />Tulis kanji, periksa bentuk dan stroke.</p>
-                    <span className="mode-start">Latihan menulis <ArrowRight size={20} /></span>
+                    <span className="mode-start">Latihan menulis <ArrowRight size={19} /></span>
                   </div>
                 </button>
 
                 <button type="button" className="mode-card meaning-card" data-mode="meaning" style={themeStyle('meaning')} onClick={() => chooseMode('meaning')}>
                   <div className="mode-preview meaning-preview" aria-hidden="true">
-                    <FuriganaWord className="japanese preview-furigana" segments={PREVIEW_MEANING_FURIGANA} fallbackWord="星座" />
-                    <span className="preview-meaning">konstelasi; rasi bintang</span>
+                    <img className="mode-preview-art" src={MODE_ARTWORKS.meaning} alt="" width="800" height="450" decoding="async" />
+                    <div className="mode-preview-stage">
+                      <FuriganaWord className="japanese preview-furigana" segments={PREVIEW_MEANING_FURIGANA} fallbackWord="星座" />
+                      <span className="preview-meaning">konstelasi; rasi bintang</span>
+                    </div>
                   </div>
                   <div className="mode-content">
-                    <span className="mode-icon"><Compass size={23} /></span>
+                    <span className="mode-icon"><Compass size={21} /></span>
                     <h2>Tebak Arti</h2>
                     <p>Lihat jukugo berfurigana.<br />Pilih arti bahasa Indonesia yang tepat.</p>
-                    <span className="mode-start">Latihan arti <ArrowRight size={20} /></span>
+                    <span className="mode-start">Latihan arti <ArrowRight size={19} /></span>
                   </div>
                 </button>
               </div>
@@ -757,6 +772,18 @@ export default function App() {
                         <h2>{value.id === ALL_TM && <Orbit size={20} />}{meetingLabel(value.id)}</h2>
                         <ArrowRight size={21} />
                       </div>
+                      {value.id === ALL_TM && (
+                        <svg className="all-tm-orbit-art" viewBox="0 0 360 180" fill="none" aria-hidden="true">
+                          <circle cx="275" cy="90" r="118" stroke="currentColor" strokeOpacity="0.14" strokeWidth="1" />
+                          <circle cx="275" cy="90" r="82" stroke="currentColor" strokeOpacity="0.22" strokeWidth="1" strokeDasharray="4 5" />
+                          <ellipse cx="275" cy="90" rx="146" ry="44" transform="rotate(-18 275 90)" stroke="currentColor" strokeOpacity="0.26" strokeWidth="1.2" />
+                          <circle cx="275" cy="90" r="24" stroke="currentColor" strokeOpacity="0.32" strokeWidth="1" />
+                          <circle cx="198" cy="60" r="2.6" fill="currentColor" fillOpacity="0.65" />
+                          <circle cx="326" cy="48" r="2.2" fill="currentColor" fillOpacity="0.55" />
+                          <circle cx="242" cy="134" r="2" fill="currentColor" fillOpacity="0.5" />
+                          <circle cx="338" cy="122" r="3" fill="currentColor" fillOpacity="0.7" />
+                        </svg>
+                      )}
                       {value.id === ALL_TM ? (
                         <p className="all-tm-description">Campur seluruh kanji TM 9, 10, 12–14. Soal diacak dalam satu sesi.</p>
                       ) : (

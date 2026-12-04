@@ -81,6 +81,8 @@ export default function WritingBox({ number, strokes, onChange, onActivity, asse
         onLostPointerCapture={event => { if (pointer.current === event.pointerId) finish(event, true); }}
       >
         <path className="guide-line" d="M54.5 0V109 M0 54.5H109" />
+        <path className="guide-reticle" d="M8 15V8H15 M94 8H101V15 M8 94V101H15 M94 101H101V94" />
+        <circle className="guide-center" cx="54.5" cy="54.5" r="1.4" />
         {showAnswer && asset && <g className="answer-shadow">{asset.paths.map((d, i) => <path key={i} d={d} />)}</g>}
         <g className="user-ink">
           {strokes.map((stroke, i) => <path key={i} className={failed && failedStroke === i ? 'stroke-error' : undefined} data-stroke-number={i + 1} d={pathData(stroke)} />)}

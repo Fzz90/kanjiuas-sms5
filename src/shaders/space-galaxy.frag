@@ -63,32 +63,73 @@ float fbm(vec2 p) {
   float amp = 0.5;
   for (int i = 0; i < 4; i++) {
     value += amp * noise(p);
-    p = p * 2.02 + vec2(11.3, 7.1);
+    p = p * 2.03 + vec2(11.3, 7.1);
     amp *= 0.5;
   }
   return value;
 }
 
-vec3 starLayer(vec2 p, float scale, float density, float t, float layerSeed) {
+vec3 starLayer(vec2 p, float scale, float density, float t, float layerSeed, float flareStrength) {
   vec2 uv = p * scale;
   vec2 cell = floor(uv);
   vec2 local = fract(uv) - 0.5;
   vec2 rnd = hash22(cell + vec2(layerSeed, layerSeed * 1.7));
 
   float present = step(density, rnd.x);
-  vec2 offset = (rnd - 0.5) * 0.68;
-  float d = length(local - offset);
+  vec2 offset = (rnd - 0.5) * 0.66;
+  vec2 delta = local - offset;
+  float d = length(delta);
 
-  float radius = mix(0.032, 0.068, rnd.y);
+  float radius = mix(0.032, 0.072, rnd.y);
   float core = smoothstep(radius, 0.0, d);
-  float halo = exp(-d * 18.0) * 0.28;
-  float twinkle = 0.72 + 0.28 * sin(t * (1.1 + rnd.y * 1.8) + rnd.x * 6.28318);
+  float halo = exp(-d * 14.0) * 0.36;
 
-  vec3 warm = vec3(1.0, 0.91, 0.80);
-  vec3 cool = u_starTint;
-  vec3 tint = mix(cool, warm, smoothstep(0.65, 1.0, rnd.y));
+  // Delicate 4-point optical diffraction spikes on the brightest foreground stars.
+  float spikeH = exp(-abs(delta.y) * 58.0) * exp(-abs(delta.x) * 8.5);
+  float spikeV = exp(-abs(delta.x) * 58.0) * exp(-abs(delta.y) * 8.5);
+  float flare = (spikeH + spikeV) * flareStrength * smoothstep(0.68, 1.0, rnd.y);
 
-  return tint * (core * 0.68 + halo) * twinkle * present;
+  float twinkle = 0.62 + 0.38 * sin(t * (1.7 + rnd.y * 2.6) + rnd.x * 6.28318);
+
+  vec3 warm = vec3(1.0, 0.89, 0.72);
+  vec3 paleCyan = vec3(0.74, 0.94, 1.0);
+  vec3 tint = mix(u_starTint, warm, smoothstep(0.62, 0.96, rnd.y));
+  tint = mix(tint, paleCyan, smoothstep(0.84, 1.0, fract(rnd.x * 17.3)) * 0.45);
+
+  return tint * (core * 0.85 + halo + flare) * twinkle * present;
+}
+
+vec3 shootingStar(vec2 p, float t, float period, float phaseOffset, float laneSeed) {
+  float shifted = t + phaseOffset;
+  float cycle = floor(shifted / period);
+  float localT = fract(shifted / period);
+
+  // Brief luminous glide during the first 22% of each cycle.
+  float duration = 0.22;
+  float active = step(localT, duration);
+  if (active < 0.5) return vec3(0.0);
+
+  float progress = localT / duration;
+  vec2 rnd = hash22(vec2(cycle + laneSeed, laneSeed * 3.1));
+
+  // Start across the upper sky and sweep gently downward-right.
+  vec2 startPos = vec2(mix(-0.85, 0.45, rnd.x), mix(0.10, 0.62, rnd.y));
+  vec2 dir = normalize(vec2(0.86, -0.44 - rnd.y * 0.14));
+  float travel = 0.95;
+  vec2 head = startPos + dir * (progress * travel);
+
+  vec2 rel = p - head;
+  float along = dot(rel, dir);
+  float perp = abs(dot(rel, vec2(-dir.y, dir.x)));
+
+  float tailLen = 0.24;
+  float tailMask = smoothstep(-tailLen, 0.0, along) * smoothstep(0.025, 0.0, along);
+  float beam = exp(-perp * 260.0) * tailMask;
+  float tip = exp(-length(rel) * 65.0) * 1.1;
+
+  float envelope = sin(progress * 3.14159);
+  vec3 meteorColor = mix(u_starTint, vec3(1.0, 0.96, 0.88), 0.55);
+  return meteorColor * (beam * 0.72 + tip * 0.55) * envelope;
 }
 
 void main() {
@@ -96,32 +137,44 @@ void main() {
   vec2 p = (gl_FragCoord.xy - 0.5 * u_resolution.xy) / max(min(u_resolution.x, u_resolution.y), 1.0);
 
   float t = mod(u_time, 628.3185);
-  vec2 drift = vec2(sin(t * 0.09) * 0.08, cos(t * 0.07) * 0.06);
 
-  // Diagonal cosmic dust band tilted softly across the observatory field.
-  float angle = 0.42;
+  // Tilted Milky Way galactic arm with animated domain-warped nebula flow.
+  float angle = 0.36;
   float ca = cos(angle), sa = sin(angle);
   vec2 rp = mat2(ca, -sa, sa, ca) * p;
-  float bandMask = exp(-rp.y * rp.y * 3.1);
 
-  float warp = fbm(rp * 1.45 + drift + u_seed * 0.13);
-  float dustA = fbm(rp * 2.1 + vec2(warp * 0.9, -t * 0.025));
-  float dustB = fbm(rp * 3.3 - vec2(warp * 0.7, t * 0.018) + vec2(4.2, 1.9));
+  vec2 nebFlow = vec2(t * 0.055, -t * 0.024);
+  float bandWave = sin(rp.x * 2.1 - t * 0.16) * 0.12;
+  float bandMask = exp(-pow(rp.y + bandWave, 2.0) * 2.35);
 
+  float warp = fbm(rp * 1.35 + nebFlow * 0.7 + u_seed * 0.13);
+  float dustA = fbm(rp * 1.95 + vec2(warp * 1.15 - t * 0.06, -t * 0.032));
+  float dustB = fbm(rp * 3.15 - vec2(warp * 0.85 + t * 0.045, t * 0.028) + vec2(4.2, 1.9));
+  float auroraArc = smoothstep(0.46, 0.92, fbm(rp * 2.4 + vec2(-t * 0.05, warp * 1.3)));
+
+  float breathe = 0.88 + 0.12 * sin(t * 0.42);
   vec3 col = u_void;
-  col = mix(col, u_nebulaA, smoothstep(0.32, 0.85, dustA) * bandMask * 0.62);
-  col = mix(col, u_nebulaB, smoothstep(0.42, 0.88, dustB) * bandMask * 0.44);
-  col = mix(col, u_nebulaC, smoothstep(0.45, 0.92, warp) * (0.28 + 0.35 * bandMask) * 0.42);
+  col = mix(col, u_nebulaA, smoothstep(0.24, 0.84, dustA) * (0.28 + 0.72 * bandMask) * 0.78 * breathe);
+  col = mix(col, u_nebulaB, smoothstep(0.32, 0.86, dustB) * (0.22 + 0.78 * bandMask) * 0.66);
+  col = mix(col, u_nebulaC, auroraArc * (0.30 + 0.52 * bandMask) * 0.58);
 
-  // Subtle multi-layer twinkling starfield kept within dark WCAG AA background bounds.
+  // Subtle dark cosmic dust lane running through the bright core for depth.
+  float darkLane = smoothstep(0.38, 0.78, fbm(rp * 4.2 + vec2(t * 0.03, -t * 0.015)));
+  col *= 1.0 - darkLane * bandMask * 0.24;
+
+  // 3-depth parallax drifting starfield so orbital motion is visibly alive.
   vec3 stars = vec3(0.0);
-  stars += starLayer(p + drift * 0.12, 9.0, 0.78, t, 3.0) * 0.58;
-  stars += starLayer(p + drift * 0.18, 16.0, 0.80, t * 1.15, 11.0) * 0.44;
-  stars += starLayer(p + drift * 0.25, 25.0, 0.82, t * 1.3, 23.0) * 0.32;
+  stars += starLayer(p + vec2(t * 0.012, -t * 0.005), 24.0, 0.78, t * 0.9, 23.0, 0.0) * 0.42;
+  stars += starLayer(p + vec2(t * 0.024, -t * 0.010), 14.0, 0.77, t * 1.15, 11.0, 0.16) * 0.66;
+  stars += starLayer(p + vec2(t * 0.040, -t * 0.017), 7.6, 0.81, t * 1.35, 3.0, 0.45) * 0.90;
 
-  float edgeVignette = 1.0 - 0.28 * smoothstep(0.4, 1.25, length(screenUv - 0.5) * 1.4142);
-  col = col * edgeVignette + stars * (0.72 + 0.28 * edgeVignette);
+  // Two delicate staggered shooting stars gliding across the cosmos.
+  vec3 meteors = shootingStar(p, t, 6.2, 1.4, 7.0) + shootingStar(p, t, 8.7, 5.1, 19.0);
 
-  col += (grainHash(gl_FragCoord.xy + vec2(u_seed * 7.0, u_seed * 13.0)) - 0.5) * 0.008;
+  // Soft edge framing that keeps the center open and UI copy crisp.
+  float edgeVignette = 1.0 - 0.24 * smoothstep(0.45, 1.3, length(screenUv - 0.5) * 1.4142);
+  col = col * edgeVignette + (stars + meteors) * (0.78 + 0.22 * edgeVignette);
+
+  col += (grainHash(gl_FragCoord.xy + vec2(u_seed * 7.0, u_seed * 13.0)) - 0.5) * 0.006;
   gl_FragColor = vec4(clamp(col, 0.0, 1.0), 1.0);
 }

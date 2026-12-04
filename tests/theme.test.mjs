@@ -1,6 +1,9 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { existsSync, statSync } from 'node:fs';
+import { resolve } from 'node:path';
 import { STUDY_THEMES, MEETING_THEMES, themeStyle, meetingStyle } from '../src/lib/study-themes.js';
+import { SPACE_THEME_PALETTES } from '../src/lib/space-shader.js';
 
 function luminance(hex) {
   const channels = [1, 3, 5]
@@ -14,8 +17,9 @@ function contrast(first, second) {
   return (lighter + 0.05) / (darker + 0.05);
 }
 
-test('study themes and meeting themes cover expected modes/TMs and exclude TM 11', () => {
+test('study themes, meeting themes, and space shader palettes cover expected modes/TMs and exclude TM 11', () => {
   assert.deepEqual(Object.keys(STUDY_THEMES).sort(), ['home', 'meaning', 'reading', 'writing']);
+  assert.deepEqual(Object.keys(SPACE_THEME_PALETTES).sort(), ['home', 'meaning', 'reading', 'writing']);
   assert.equal(Object.prototype.hasOwnProperty.call(MEETING_THEMES, 11), false);
   for (const key of ['all', 9, 10, 12, 13, 14]) {
     assert.ok(MEETING_THEMES[key], `Missing MEETING_THEMES[${key}]`);
@@ -25,8 +29,8 @@ test('study themes and meeting themes cover expected modes/TMs and exclude TM 11
   assert.equal(meetingStyle(9)['--tm-accent'], MEETING_THEMES[9].accent);
 });
 
-test('all mode and meeting colors meet WCAG AA (>= 4.5:1) on Deep-Cosmos surfaces and filled accents', () => {
-  const baseSurfaces = ['#0B0F1A', '#141B2D', '#0F1524'];
+test('all mode and meeting colors meet WCAG AA (>= 4.5:1) on Deep-Cosmos Astrarium surfaces and filled accents', () => {
+  const baseSurfaces = ['#070B16', '#101729', '#0B1120'];
   const themes = { ...STUDY_THEMES, ...MEETING_THEMES };
 
   for (const [name, theme] of Object.entries(themes)) {
@@ -37,16 +41,22 @@ test('all mode and meeting colors meet WCAG AA (>= 4.5:1) on Deep-Cosmos surface
       }
     }
     for (const fill of [theme.accent, theme.deep].filter(Boolean)) {
-      const ratio = contrast('#0B0F1A', fill);
-      assert.ok(ratio >= 4.5, `${name}: #0B0F1A on filled ${fill} is ${ratio.toFixed(2)}:1`);
+      const ratio = contrast('#070B16', fill);
+      assert.ok(ratio >= 4.5, `${name}: #070B16 on filled ${fill} is ${ratio.toFixed(2)}:1`);
     }
   }
 
-  for (const color of ['#EAF0FA', '#A8B6CC', '#8FE0B5', '#FFA1AB']) {
-    for (const surface of [...baseSurfaces, '#1C362E', '#3D222B']) {
+  for (const color of ['#EDF3FC', '#A3B4CE', '#8FE0B5', '#FFA1AB']) {
+    for (const surface of [...baseSurfaces, '#18342C', '#3A1F29']) {
       const ratio = contrast(color, surface);
       assert.ok(ratio >= 4.5, `${color} on ${surface}: ${ratio.toFixed(2)}:1`);
     }
+  }
+
+  // Non-text control border contrast >= 3:1 (WCAG 1.4.11)
+  for (const surface of ['#101729', '#0B1120']) {
+    const borderRatio = contrast('#556C94', surface);
+    assert.ok(borderRatio >= 3.0, `control-border #556C94 on ${surface} is ${borderRatio.toFixed(2)}:1`);
   }
 
   // Meaning colors rendered on practice prompt surfaces
@@ -57,9 +67,19 @@ test('all mode and meeting colors meet WCAG AA (>= 4.5:1) on Deep-Cosmos surface
     }
   }
 
-  // Result stat colors on #141B2D
-  for (const statColor of ['#8FE0B5', '#C7B9FF', '#FFA1AB']) {
-    const ratio = contrast(statColor, '#141B2D');
-    assert.ok(ratio >= 4.5, `stat ${statColor} on #141B2D: ${ratio.toFixed(2)}:1`);
+  // Result stat colors on #101729
+  for (const statColor of ['#8FE0B5', '#CCBFFF', '#FFA1AB']) {
+    const ratio = contrast(statColor, '#101729');
+    assert.ok(ratio >= 4.5, `stat ${statColor} on #101729: ${ratio.toFixed(2)}:1`);
+  }
+});
+
+test('bespoke space mode card artworks exist and are lightweight WebP assets', () => {
+  const spaceDir = resolve(process.cwd(), 'public', 'space');
+  for (const file of ['mode-yomikata.webp', 'mode-renshuu.webp', 'mode-tebak-arti.webp']) {
+    const full = resolve(spaceDir, file);
+    assert.ok(existsSync(full), `Missing artwork ${file}`);
+    const bytes = statSync(full).size;
+    assert.ok(bytes > 2000 && bytes < 120_000, `${file} unexpected size: ${bytes} bytes`);
   }
 });

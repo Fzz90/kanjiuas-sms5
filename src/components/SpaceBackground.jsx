@@ -8,12 +8,19 @@ export default function SpaceBackground({ theme = 'home', paused = false }) {
   const containerRef = useRef(null);
   const canvasRef = useRef(null);
   const pausedRef = useRef(paused);
+  const themeRef = useRef(theme);
   const syncRef = useRef(null);
+  const themeSyncRef = useRef(null);
 
   useEffect(() => {
     pausedRef.current = paused;
     syncRef.current?.();
   }, [paused]);
+
+  useEffect(() => {
+    themeRef.current = theme;
+    themeSyncRef.current?.(theme);
+  }, [theme]);
 
   useEffect(() => {
     const container = containerRef.current;
@@ -62,8 +69,14 @@ export default function SpaceBackground({ theme = 'home', paused = false }) {
         frameId = window.requestAnimationFrame(tick);
       }
     };
+    const applyTheme = nextTheme => {
+      if (!renderer) return;
+      const isStatic = container.dataset.motion === 'static';
+      renderer.setTheme(nextTheme, isStatic);
+      if (isStatic) renderer.draw(clock.elapsed);
+    };
     const initialize = () => {
-      renderer = createSpaceRenderer(canvas, fragmentShader);
+      renderer = createSpaceRenderer(canvas, fragmentShader, themeRef.current);
       resize(true); // Draw first frame immediately, including reduced-motion mounts.
       container.dataset.renderer = renderer ? 'webgl' : 'fallback';
       syncMotion();
@@ -78,6 +91,7 @@ export default function SpaceBackground({ theme = 'home', paused = false }) {
     const restored = () => initialize();
 
     syncRef.current = syncMotion;
+    themeSyncRef.current = applyTheme;
     canvas.addEventListener('webglcontextlost', lost);
     canvas.addEventListener('webglcontextrestored', restored);
     initialize();
@@ -92,6 +106,7 @@ export default function SpaceBackground({ theme = 'home', paused = false }) {
     return () => {
       stop();
       syncRef.current = null;
+      themeSyncRef.current = null;
       observer?.disconnect();
       window.removeEventListener('resize', resize);
       if (preference.removeEventListener) preference.removeEventListener('change', syncMotion);
@@ -105,6 +120,7 @@ export default function SpaceBackground({ theme = 'home', paused = false }) {
 
   return (
     <div className="space-background" ref={containerRef} data-theme={theme} aria-hidden="true">
+      <div className="space-fallback-stars" />
       <canvas ref={canvasRef} />
     </div>
   );
