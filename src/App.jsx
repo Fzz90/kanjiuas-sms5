@@ -711,8 +711,8 @@ export default function App() {
                       <img className="mode-preview-art" src={MODE_ARTWORKS.reading.jpg} alt="" width="800" height="450" decoding="async" />
                     </picture>
                     <div className="mode-preview-stage">
-                      <span className="japanese" lang="ja">星座</span>
-                      <span className="preview-reading">せいざ</span>
+                      <span className="japanese" lang="ja">星空</span>
+                      <span className="preview-reading">ほしぞら</span>
                     </div>
                   </div>
                   <div className="mode-content">
