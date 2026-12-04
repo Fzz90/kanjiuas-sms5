@@ -33,11 +33,10 @@ Every foreground text, accent, control border, and filled-button label pair is m
 | `--red` / `--stat-skipped` | `#FFA3B8` | Error states and skipped count |
 | `.meaning-id` / `.meaning-en` | `#6EEFD0` / `#F58CC4` | Indonesian glosses and optional English reference glosses |
 
-## Self-Hosted Space Typography (`@fontsource`) & Japanese CJK
+## Self-Hosted Latin Typography (`@fontsource/dm-sans`) & Japanese CJK (`Hina Mincho`)
 
-- **Space Display (`Orbitron`, self-hosted via `@fontsource/orbitron` weights 500, 600, 700, `.woff2` + legacy `.woff`)**: Geometric aerospace display typeface for brand title, hero heading, card headings, TM badges, choice key indices (`1-4`), and result numbers.
-- **Space Body & UI (`Oxanium`, self-hosted via `@fontsource/oxanium` weights 400, 500, 600, 700, `.woff2` + legacy `.woff`)**: Squared geometric sci-fi sans engineered for crisp legibility across navigation pills, Indonesian quiz choices, instructions, buttons, and romaji input placeholders.
-- **Japanese Kanji & Furigana (`Hina Mincho` + local Mincho/CJK fallbacks)**: Expressive literary Mincho typeface keeping kanji brush strokes, kana, and `<rt>` furigana distinct and legible from `280px` foldable phones up to `1440px` monitors.
+- **Latin Display & UI (`DM Sans`, self-hosted via `@fontsource/dm-sans` weights 400, 500, 600, 700, 700 italic, `.woff2` + legacy `.woff`)**: Geometric humanist sans-serif carried uniformly across headings, navigation pills, TM badges, Indonesian quiz choices, instructions, and italic glosses (`tabular-nums` on counts and progress indicators).
+- **Japanese Kanji & Furigana (`Hina Mincho` + local Mincho/CJK fallbacks)**: Expressive literary Mincho typeface keeping kanji brush strokes, kana, and `<rt>` furigana distinct and legible from `280px` foldable phones up to `1440px` monitors (bolded cleanly on practice prompts via `font-synthesis: weight`).
 
 ## Bespoke Cosmic Card Artwork (`public/space/*.webp` + legacy `.jpg`)
 
