@@ -37,7 +37,7 @@
   --ease-out-quint: cubic-bezier(0.22, 1, 0.36, 1);
   --surface-sheen: inset 0 1px 0 rgba(220, 226, 255, 0.13);
   --shadow: 0 16px 40px rgba(2, 3, 14, 0.58), 0 2px 10px rgba(2, 3, 14, 0.38);
-  --font-display: 'DM Sans', 'Segoe UI', system-ui, sans-serif;
+  --font-display: 'Orbitron', 'DM Sans', 'Segoe UI', system-ui, sans-serif;
   --font-body: 'DM Sans', 'Segoe UI', system-ui, sans-serif;
   --font-japanese: 'Hina Mincho', 'Hiragino Mincho ProN', 'Yu Mincho', 'MS PMincho', serif;
   color: var(--text);
