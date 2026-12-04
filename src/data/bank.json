@@ -53,7 +53,7 @@
         "加",
         "命"
       ],
-      "sourceCount": 135
+      "sourceCount": 149
     },
     {
       "id": 13,
@@ -73,7 +73,7 @@
         "省",
         "件"
       ],
-      "sourceCount": 140
+      "sourceCount": 151
     },
     {
       "id": 14,
@@ -93,7 +93,7 @@
         "告",
         "算"
       ],
-      "sourceCount": 165
+      "sourceCount": 175
     }
   ],
   "entries": [
@@ -8078,6 +8078,107 @@
       ]
     },
     {
+      "id": "cb1f739cb06fa2c5",
+      "word": "労働組合",
+      "reading": "ろうどうくみあい",
+      "readings": [
+        "ろうどうくみあい"
+      ],
+      "acceptedReadings": [
+        "ろうどうくみあい"
+      ],
+      "furigana": [
+        {
+          "text": "労働組合",
+          "reading": "ろうどうくみあい"
+        }
+      ],
+      "meanings": [
+        "serikat pekerja",
+        "serikat buruh"
+      ],
+      "englishMeaning": "labor union; trade union",
+      "tms": [
+        12
+      ],
+      "roots": [
+        "組"
+      ]
+    },
+    {
+      "id": "016dc7aaa923c965",
+      "word": "〜組",
+      "reading": "〜くみ・〜ぐみ",
+      "readings": [
+        "〜くみ",
+        "〜ぐみ"
+      ],
+      "acceptedReadings": [
+        "〜くみ",
+        "〜ぐみ"
+      ],
+      "furigana": [
+        {
+          "text": "〜"
+        },
+        {
+          "text": "組",
+          "reading": "くみ"
+        }
+      ],
+      "meanings": [
+        "rombongan (akhiran)",
+        "kelas (akhiran)",
+        "set (akhiran)"
+      ],
+      "englishMeaning": "group of (suffix); class (suffix); set (suffix)",
+      "tms": [
+        12
+      ],
+      "roots": [
+        "組"
+      ]
+    },
+    {
+      "id": "4491ae43449f43a0",
+      "word": "組み立て",
+      "reading": "くみたて",
+      "readings": [
+        "くみたて"
+      ],
+      "acceptedReadings": [
+        "くみたて"
+      ],
+      "furigana": [
+        {
+          "text": "組",
+          "reading": "く"
+        },
+        {
+          "text": "み"
+        },
+        {
+          "text": "立",
+          "reading": "た"
+        },
+        {
+          "text": "て"
+        }
+      ],
+      "meanings": [
+        "perakitan",
+        "rangkaian",
+        "struktur"
+      ],
+      "englishMeaning": "assembly; construction",
+      "tms": [
+        12
+      ],
+      "roots": [
+        "組"
+      ]
+    },
+    {
       "id": "cc2da5ab8ecd69d0",
       "word": "指示",
       "reading": "しじ",
@@ -8299,6 +8400,66 @@
         "ditentukan"
       ],
       "englishMeaning": "designation; designated",
+      "tms": [
+        12
+      ],
+      "roots": [
+        "指"
+      ]
+    },
+    {
+      "id": "aac2f82732e1d978",
+      "word": "指す",
+      "reading": "さす",
+      "readings": [
+        "さす"
+      ],
+      "acceptedReadings": [
+        "さす"
+      ],
+      "furigana": [
+        {
+          "text": "指",
+          "reading": "さ"
+        },
+        {
+          "text": "す"
+        }
+      ],
+      "meanings": [
+        "menunjuk",
+        "mengacu pada",
+        "mengarah ke"
+      ],
+      "englishMeaning": "to point; to indicate",
+      "tms": [
+        12
+      ],
+      "roots": [
+        "指"
+      ]
+    },
+    {
+      "id": "338a17611962d0c5",
+      "word": "指数",
+      "reading": "しすう",
+      "readings": [
+        "しすう"
+      ],
+      "acceptedReadings": [
+        "しすう"
+      ],
+      "furigana": [
+        {
+          "text": "指数",
+          "reading": "しすう"
+        }
+      ],
+      "meanings": [
+        "indeks",
+        "eksponen (pangkat)"
+      ],
+      "englishMeaning": "index; exponent",
       "tms": [
         12
       ],
@@ -8575,6 +8736,65 @@
         "orang yang selalu berusaha menyenangkan semua pihak"
       ],
       "englishMeaning": "People Pleaser",
+      "tms": [
+        12
+      ],
+      "roots": [
+        "美"
+      ]
+    },
+    {
+      "id": "d0552a0707da26da",
+      "word": "美しい",
+      "reading": "うつくしい",
+      "readings": [
+        "うつくしい"
+      ],
+      "acceptedReadings": [
+        "うつくしい"
+      ],
+      "furigana": [
+        {
+          "text": "美",
+          "reading": "うつく"
+        },
+        {
+          "text": "しい"
+        }
+      ],
+      "meanings": [
+        "indah",
+        "cantik"
+      ],
+      "englishMeaning": "beautiful",
+      "tms": [
+        12
+      ],
+      "roots": [
+        "美"
+      ]
+    },
+    {
+      "id": "f6fc85a0335962a8",
+      "word": "美",
+      "reading": "び",
+      "readings": [
+        "び"
+      ],
+      "acceptedReadings": [
+        "び"
+      ],
+      "furigana": [
+        {
+          "text": "美",
+          "reading": "び"
+        }
+      ],
+      "meanings": [
+        "keindahan",
+        "kecantikan"
+      ],
+      "englishMeaning": "beauty",
       "tms": [
         12
       ],
@@ -8908,6 +9128,138 @@
       ]
     },
     {
+      "id": "02ee5dcfaa23f99f",
+      "word": "向く",
+      "reading": "むく",
+      "readings": [
+        "むく"
+      ],
+      "acceptedReadings": [
+        "むく"
+      ],
+      "furigana": [
+        {
+          "text": "向",
+          "reading": "む"
+        },
+        {
+          "text": "く"
+        }
+      ],
+      "meanings": [
+        "menghadap ke",
+        "cocok untuk"
+      ],
+      "englishMeaning": "to face; to turn toward; to be suited for",
+      "tms": [
+        12
+      ],
+      "roots": [
+        "向"
+      ]
+    },
+    {
+      "id": "4df9ca01c43afde9",
+      "word": "向かい",
+      "reading": "むかい",
+      "readings": [
+        "むかい"
+      ],
+      "acceptedReadings": [
+        "むかい"
+      ],
+      "furigana": [
+        {
+          "text": "向",
+          "reading": "む"
+        },
+        {
+          "text": "かい"
+        }
+      ],
+      "meanings": [
+        "seberang",
+        "berhadapan"
+      ],
+      "englishMeaning": "facing; opposite; across the street",
+      "tms": [
+        12
+      ],
+      "roots": [
+        "向"
+      ]
+    },
+    {
+      "id": "8e39609f4be02421",
+      "word": "向き",
+      "reading": "むき",
+      "readings": [
+        "むき"
+      ],
+      "acceptedReadings": [
+        "むき"
+      ],
+      "furigana": [
+        {
+          "text": "向",
+          "reading": "む"
+        },
+        {
+          "text": "き"
+        }
+      ],
+      "meanings": [
+        "arah hadap",
+        "kecocokan"
+      ],
+      "englishMeaning": "direction; orientation; suitability",
+      "tms": [
+        12
+      ],
+      "roots": [
+        "向"
+      ]
+    },
+    {
+      "id": "03b9325842ad7424",
+      "word": "後ろ向き",
+      "reading": "うしろむき",
+      "readings": [
+        "うしろむき"
+      ],
+      "acceptedReadings": [
+        "うしろむき"
+      ],
+      "furigana": [
+        {
+          "text": "後",
+          "reading": "うし"
+        },
+        {
+          "text": "ろ"
+        },
+        {
+          "text": "向",
+          "reading": "む"
+        },
+        {
+          "text": "き"
+        }
+      ],
+      "meanings": [
+        "menghadap ke belakang",
+        "pesimis",
+        "pasif (sikap)"
+      ],
+      "englishMeaning": "facing backward; negative; passive",
+      "tms": [
+        12
+      ],
+      "roots": [
+        "向"
+      ]
+    },
+    {
       "id": "57575aa5b3548d9e",
       "word": "第一",
       "reading": "だいいち",
@@ -9159,6 +9511,33 @@
         "barisan terdepan"
       ],
       "englishMeaning": "front line; forefront",
+      "tms": [
+        12
+      ],
+      "roots": [
+        "第"
+      ]
+    },
+    {
+      "id": "a0c820873ebec9ab",
+      "word": "第二次世界大戦",
+      "reading": "だいにじせかいたいせん",
+      "readings": [
+        "だいにじせかいたいせん"
+      ],
+      "acceptedReadings": [
+        "だいにじせかいたいせん"
+      ],
+      "furigana": [
+        {
+          "text": "第二次世界大戦",
+          "reading": "だいにじせかいたいせん"
+        }
+      ],
+      "meanings": [
+        "Perang Dunia II"
+      ],
+      "englishMeaning": "World War II",
       "tms": [
         12
       ],
@@ -9495,6 +9874,65 @@
         "setiap lantai"
       ],
       "englishMeaning": "each floor",
+      "tms": [
+        12
+      ],
+      "roots": [
+        "各"
+      ]
+    },
+    {
+      "id": "b40e5350c601265f",
+      "word": "各〜",
+      "reading": "かく〜",
+      "readings": [
+        "かく〜"
+      ],
+      "acceptedReadings": [
+        "かく〜"
+      ],
+      "furigana": [
+        {
+          "text": "各",
+          "reading": "かく"
+        },
+        {
+          "text": "〜"
+        }
+      ],
+      "meanings": [
+        "setiap ~",
+        "masing-masing ~ (awalan)"
+      ],
+      "englishMeaning": "each ~; every ~ (prefix)",
+      "tms": [
+        12
+      ],
+      "roots": [
+        "各"
+      ]
+    },
+    {
+      "id": "71a7f5842fb72b6d",
+      "word": "各団体",
+      "reading": "かくだんたい",
+      "readings": [
+        "かくだんたい"
+      ],
+      "acceptedReadings": [
+        "かくだんたい"
+      ],
+      "furigana": [
+        {
+          "text": "各団体",
+          "reading": "かくだんたい"
+        }
+      ],
+      "meanings": [
+        "setiap organisasi",
+        "berbagai organisasi"
+      ],
+      "englishMeaning": "each organization; various organizations",
       "tms": [
         12
       ],
@@ -10448,6 +10886,35 @@
         "mudah dibentuk"
       ],
       "englishMeaning": "plastic; malleable",
+      "tms": [
+        13
+      ],
+      "roots": [
+        "可"
+      ]
+    },
+    {
+      "id": "0bba16433c5e62f7",
+      "word": "可",
+      "reading": "か",
+      "readings": [
+        "か"
+      ],
+      "acceptedReadings": [
+        "か"
+      ],
+      "furigana": [
+        {
+          "text": "可",
+          "reading": "か"
+        }
+      ],
+      "meanings": [
+        "boleh",
+        "dapat diterima",
+        "nilai C (cukup)"
+      ],
+      "englishMeaning": "passable; acceptable; grade C",
       "tms": [
         13
       ],
@@ -11631,6 +12098,37 @@
       ]
     },
     {
+      "id": "dc4df41e2a63f4df",
+      "word": "愛す",
+      "reading": "あいす",
+      "readings": [
+        "あいす"
+      ],
+      "acceptedReadings": [
+        "あいす"
+      ],
+      "furigana": [
+        {
+          "text": "愛",
+          "reading": "あい"
+        },
+        {
+          "text": "す"
+        }
+      ],
+      "meanings": [
+        "mencintai (bentuk sastra)",
+        "mengasihi"
+      ],
+      "englishMeaning": "to love",
+      "tms": [
+        13
+      ],
+      "roots": [
+        "愛"
+      ]
+    },
+    {
       "id": "0ee1f68ba27dbf85",
       "word": "政府",
       "reading": "せいふ",
@@ -11813,6 +12311,33 @@
         "prefektur osaka"
       ],
       "englishMeaning": "Osaka Prefecture",
+      "tms": [
+        13
+      ],
+      "roots": [
+        "府"
+      ]
+    },
+    {
+      "id": "335be529b5e4bc37",
+      "word": "京都府",
+      "reading": "きょうとふ",
+      "readings": [
+        "きょうとふ"
+      ],
+      "acceptedReadings": [
+        "きょうとふ"
+      ],
+      "furigana": [
+        {
+          "text": "京都府",
+          "reading": "きょうとふ"
+        }
+      ],
+      "meanings": [
+        "Prefektur Kyoto"
+      ],
+      "englishMeaning": "Kyoto Prefecture",
       "tms": [
         13
       ],
@@ -12321,6 +12846,66 @@
         "gelar akademik"
       ],
       "englishMeaning": "academic degree",
+      "tms": [
+        13
+      ],
+      "roots": [
+        "位"
+      ]
+    },
+    {
+      "id": "9cade04f85b102ba",
+      "word": "位",
+      "reading": "くらい",
+      "readings": [
+        "くらい"
+      ],
+      "acceptedReadings": [
+        "くらい"
+      ],
+      "furigana": [
+        {
+          "text": "位",
+          "reading": "くらい"
+        }
+      ],
+      "meanings": [
+        "tingkatan",
+        "derajat",
+        "kira-kira"
+      ],
+      "englishMeaning": "rank; grade; approximately",
+      "tms": [
+        13
+      ],
+      "roots": [
+        "位"
+      ]
+    },
+    {
+      "id": "cee03787d8c9d23f",
+      "word": "〜位",
+      "reading": "〜い",
+      "readings": [
+        "〜い"
+      ],
+      "acceptedReadings": [
+        "〜い"
+      ],
+      "furigana": [
+        {
+          "text": "〜"
+        },
+        {
+          "text": "位",
+          "reading": "い"
+        }
+      ],
+      "meanings": [
+        "peringkat ke-~",
+        "posisi ke-~"
+      ],
+      "englishMeaning": "-th place; rank (suffix)",
       "tms": [
         13
       ],
@@ -13242,6 +13827,33 @@
       ]
     },
     {
+      "id": "6793e3fc40bd221b",
+      "word": "生活協同組合",
+      "reading": "せいかつきょうどうくみあい",
+      "readings": [
+        "せいかつきょうどうくみあい"
+      ],
+      "acceptedReadings": [
+        "せいかつきょうどうくみあい"
+      ],
+      "furigana": [
+        {
+          "text": "生活協同組合",
+          "reading": "せいかつきょうどうくみあい"
+        }
+      ],
+      "meanings": [
+        "koperasi konsumen (nama lengkap)"
+      ],
+      "englishMeaning": "consumers' cooperative",
+      "tms": [
+        13
+      ],
+      "roots": [
+        "協"
+      ]
+    },
+    {
       "id": "83e6d8b0d518cf91",
       "word": "納得",
       "reading": "なっとく",
@@ -13797,6 +14409,63 @@
       ]
     },
     {
+      "id": "9756778581297fc9",
+      "word": "省",
+      "reading": "しょう",
+      "readings": [
+        "しょう"
+      ],
+      "acceptedReadings": [
+        "しょう"
+      ],
+      "furigana": [
+        {
+          "text": "省",
+          "reading": "しょう"
+        }
+      ],
+      "meanings": [
+        "kementerian"
+      ],
+      "englishMeaning": "ministry; government department",
+      "tms": [
+        13
+      ],
+      "roots": [
+        "省"
+      ]
+    },
+    {
+      "id": "cd7fe92e02afd316",
+      "word": "〜省",
+      "reading": "〜しょう",
+      "readings": [
+        "〜しょう"
+      ],
+      "acceptedReadings": [
+        "〜しょう"
+      ],
+      "furigana": [
+        {
+          "text": "〜"
+        },
+        {
+          "text": "省",
+          "reading": "しょう"
+        }
+      ],
+      "meanings": [
+        "Kementerian ~ (akhiran)"
+      ],
+      "englishMeaning": "Ministry of ~ (suffix)",
+      "tms": [
+        13
+      ],
+      "roots": [
+        "省"
+      ]
+    },
+    {
       "id": "f968647b6790efa8",
       "word": "事件",
       "reading": "じけん",
@@ -14074,6 +14743,91 @@
       ]
     },
     {
+      "id": "405e9d9487158ebf",
+      "word": "件",
+      "reading": "けん",
+      "readings": [
+        "けん"
+      ],
+      "acceptedReadings": [
+        "けん"
+      ],
+      "furigana": [
+        {
+          "text": "件",
+          "reading": "けん"
+        }
+      ],
+      "meanings": [
+        "perkara",
+        "hal",
+        "masalah"
+      ],
+      "englishMeaning": "matter; affair; case",
+      "tms": [
+        13
+      ],
+      "roots": [
+        "件"
+      ]
+    },
+    {
+      "id": "ec4fb3646663f693",
+      "word": "必要条件",
+      "reading": "ひつようじょうけん",
+      "readings": [
+        "ひつようじょうけん"
+      ],
+      "acceptedReadings": [
+        "ひつようじょうけん"
+      ],
+      "furigana": [
+        {
+          "text": "必要条件",
+          "reading": "ひつようじょうけん"
+        }
+      ],
+      "meanings": [
+        "syarat mutlak",
+        "syarat perlu"
+      ],
+      "englishMeaning": "necessary condition; prerequisite",
+      "tms": [
+        13
+      ],
+      "roots": [
+        "件"
+      ]
+    },
+    {
+      "id": "08e62cc8db098f57",
+      "word": "別件",
+      "reading": "べっけん",
+      "readings": [
+        "べっけん"
+      ],
+      "acceptedReadings": [
+        "べっけん"
+      ],
+      "furigana": [
+        {
+          "text": "別件",
+          "reading": "べっけん"
+        }
+      ],
+      "meanings": [
+        "kasus lain",
+        "urusan terpisah"
+      ],
+      "englishMeaning": "separate matter; another case",
+      "tms": [
+        13
+      ],
+      "roots": [
+        "件"
+      ]
+    },
+    {
       "id": "11a22d7c05d33d16",
       "word": "存在",
       "reading": "そんざい",
@@ -14291,6 +15045,63 @@
         "bertempat tinggal di (suatu daerah/negara)"
       ],
       "englishMeaning": "residing in",
+      "tms": [
+        14
+      ],
+      "roots": [
+        "在"
+      ]
+    },
+    {
+      "id": "bed9ac3b856c623a",
+      "word": "在学",
+      "reading": "ざいがく",
+      "readings": [
+        "ざいがく"
+      ],
+      "acceptedReadings": [
+        "ざいがく"
+      ],
+      "furigana": [
+        {
+          "text": "在学",
+          "reading": "ざいがく"
+        }
+      ],
+      "meanings": [
+        "sedang menempuh pendidikan",
+        "terdaftar sebagai pelajar/mahasiswa"
+      ],
+      "englishMeaning": "being enrolled in school; attending school",
+      "tms": [
+        14
+      ],
+      "roots": [
+        "在"
+      ]
+    },
+    {
+      "id": "558bad8a542d0678",
+      "word": "所在",
+      "reading": "しょざい",
+      "readings": [
+        "しょざい"
+      ],
+      "acceptedReadings": [
+        "しょざい"
+      ],
+      "furigana": [
+        {
+          "text": "所在",
+          "reading": "しょざい"
+        }
+      ],
+      "meanings": [
+        "keberadaan",
+        "lokasi",
+        "alamat"
+      ],
+      "englishMeaning": "whereabouts; location",
       "tms": [
         14
       ],
@@ -15071,6 +15882,61 @@
       ]
     },
     {
+      "id": "3f340a17b9605737",
+      "word": "優",
+      "reading": "ゆう",
+      "readings": [
+        "ゆう"
+      ],
+      "acceptedReadings": [
+        "ゆう"
+      ],
+      "furigana": [
+        {
+          "text": "優",
+          "reading": "ゆう"
+        }
+      ],
+      "meanings": [
+        "unggul",
+        "nilai A (sangat baik)"
+      ],
+      "englishMeaning": "superiority; excellence; grade A",
+      "tms": [
+        14
+      ],
+      "roots": [
+        "優"
+      ]
+    },
+    {
+      "id": "21f61887fbfa3e85",
+      "word": "男優",
+      "reading": "だんゆう",
+      "readings": [
+        "だんゆう"
+      ],
+      "acceptedReadings": [
+        "だんゆう"
+      ],
+      "furigana": [
+        {
+          "text": "男優",
+          "reading": "だんゆう"
+        }
+      ],
+      "meanings": [
+        "aktor"
+      ],
+      "englishMeaning": "actor",
+      "tms": [
+        14
+      ],
+      "roots": [
+        "優"
+      ]
+    },
+    {
       "id": "e40b7fecf36c8462",
       "word": "郵便局",
       "reading": "ゆうびんきょく",
@@ -15487,6 +16353,38 @@
         "lokalisasi"
       ],
       "englishMeaning": "limitation; localization",
+      "tms": [
+        14
+      ],
+      "roots": [
+        "局"
+      ]
+    },
+    {
+      "id": "4128e5f153a2530a",
+      "word": "〜局",
+      "reading": "〜きょく",
+      "readings": [
+        "〜きょく"
+      ],
+      "acceptedReadings": [
+        "〜きょく"
+      ],
+      "furigana": [
+        {
+          "text": "〜"
+        },
+        {
+          "text": "局",
+          "reading": "きょく"
+        }
+      ],
+      "meanings": [
+        "biro ~",
+        "stasiun ~",
+        "kantor ~ (akhiran)"
+      ],
+      "englishMeaning": "bureau of ~; office of ~; station (suffix)",
       "tms": [
         14
       ],
@@ -15932,6 +16830,35 @@
         "penguraian"
       ],
       "englishMeaning": "decomposition",
+      "tms": [
+        14
+      ],
+      "roots": [
+        "解"
+      ]
+    },
+    {
+      "id": "7b5bb31b89861d7d",
+      "word": "解明",
+      "reading": "かいめい",
+      "readings": [
+        "かいめい"
+      ],
+      "acceptedReadings": [
+        "かいめい"
+      ],
+      "furigana": [
+        {
+          "text": "解明",
+          "reading": "かいめい"
+        }
+      ],
+      "meanings": [
+        "pengungkapan",
+        "klarifikasi",
+        "penjelasan tuntas"
+      ],
+      "englishMeaning": "elucidation; clarification",
       "tms": [
         14
       ],
@@ -17261,6 +18188,45 @@
       ]
     },
     {
+      "id": "135b9b5586abf8cd",
+      "word": "打ち消し",
+      "reading": "うちけし",
+      "readings": [
+        "うちけし"
+      ],
+      "acceptedReadings": [
+        "うちけし"
+      ],
+      "furigana": [
+        {
+          "text": "打",
+          "reading": "う"
+        },
+        {
+          "text": "ち"
+        },
+        {
+          "text": "消",
+          "reading": "け"
+        },
+        {
+          "text": "し"
+        }
+      ],
+      "meanings": [
+        "penyangkal",
+        "negasi",
+        "penyangkalan"
+      ],
+      "englishMeaning": "denial; negation",
+      "tms": [
+        14
+      ],
+      "roots": [
+        "打"
+      ]
+    },
+    {
       "id": "51127a0a33e3eeec",
       "word": "税金",
       "reading": "ぜいきん",
@@ -17556,6 +18522,34 @@
         "pajak penghasilan"
       ],
       "englishMeaning": "income tax",
+      "tms": [
+        14
+      ],
+      "roots": [
+        "税"
+      ]
+    },
+    {
+      "id": "27c450330333416f",
+      "word": "税",
+      "reading": "ぜい",
+      "readings": [
+        "ぜい"
+      ],
+      "acceptedReadings": [
+        "ぜい"
+      ],
+      "furigana": [
+        {
+          "text": "税",
+          "reading": "ぜい"
+        }
+      ],
+      "meanings": [
+        "pajak",
+        "bea"
+      ],
+      "englishMeaning": "tax; duty",
       "tms": [
         14
       ],
@@ -18109,6 +19103,35 @@
       ]
     },
     {
+      "id": "3a0f64635b2e95fb",
+      "word": "基",
+      "reading": "もと",
+      "readings": [
+        "もと"
+      ],
+      "acceptedReadings": [
+        "もと"
+      ],
+      "furigana": [
+        {
+          "text": "基",
+          "reading": "もと"
+        }
+      ],
+      "meanings": [
+        "dasar",
+        "asal mula",
+        "pangkal"
+      ],
+      "englishMeaning": "basis; origin; foundation",
+      "tms": [
+        14
+      ],
+      "roots": [
+        "基"
+      ]
+    },
+    {
       "id": "82f9789c6b3eea9d",
       "word": "警告",
       "reading": "けいこく",
@@ -18320,6 +19343,33 @@
         "pelaporan tindak pidana"
       ],
       "englishMeaning": "prosecution; criminal complaint",
+      "tms": [
+        14
+      ],
+      "roots": [
+        "告"
+      ]
+    },
+    {
+      "id": "dc0d4b5f6697b43a",
+      "word": "被告人",
+      "reading": "ひこくにん",
+      "readings": [
+        "ひこくにん"
+      ],
+      "acceptedReadings": [
+        "ひこくにん"
+      ],
+      "furigana": [
+        {
+          "text": "被告人",
+          "reading": "ひこくにん"
+        }
+      ],
+      "meanings": [
+        "terdakwa (perkara pidana)"
+      ],
+      "englishMeaning": "criminal defendant; the accused",
       "tms": [
         14
       ],
@@ -18672,5 +19722,5 @@
       ]
     }
   ],
-  "sourceCount": 659
+  "sourceCount": 694
 }

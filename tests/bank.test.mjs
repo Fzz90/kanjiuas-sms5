@@ -28,7 +28,7 @@ const EXPECTED_KANJI = [
   '可面期団愛府再位改求協得省件',
   '在報優局解示参価打税支基告算',
 ];
-const EXPECTED_SOURCE_COUNTS = [117, 102, 135, 140, 165];
+const EXPECTED_SOURCE_COUNTS = [117, 102, 149, 151, 175];
 const PII_PATTERNS = [
   'ppt_notes',
   'files_inspected',
@@ -37,12 +37,12 @@ const PII_PATTERNS = [
   'nim',
 ];
 
-test('bank enforces exact 5 meetings (9, 10, 12, 13, 14), 65 kanji, 659 occurrences, 646 entries, and zero TM 11 or PII', () => {
+test('bank enforces exact 5 meetings (9, 10, 12, 13, 14), 65 kanji, 694 occurrences, 681 entries, and zero TM 11 or PII', () => {
   assert.equal(source.length, 65);
-  assert.equal(source.reduce((sum, group) => sum + group.w.length, 0), 659);
-  assert.equal(bank.sourceCount, 659);
-  assert.equal(bank.entries.length, 646);
-  assert.equal(entries.length, 646);
+  assert.equal(source.reduce((sum, group) => sum + group.w.length, 0), 694);
+  assert.equal(bank.sourceCount, 694);
+  assert.equal(bank.entries.length, 681);
+  assert.equal(entries.length, 681);
 
   assert.deepEqual(bank.meetings.map(m => m.id), EXPECTED_TMS);
   assert.deepEqual(meetings.map(m => m.id), EXPECTED_TMS);
@@ -72,7 +72,7 @@ test('bank enforces exact 5 meetings (9, 10, 12, 13, 14), 65 kanji, 659 occurren
   }
 
   // Every entry comes from source-vocabulary.json, has unique 16-hex ID, non-empty Indonesian & English meanings, and valid furigana
-  assert.equal(new Set(bank.entries.map(e => e.id)).size, 646);
+  assert.equal(new Set(bank.entries.map(e => e.id)).size, 681);
   const sourcePairs = new Set(source.flatMap(g => g.w.map(item => `${item.word}\0${item.reading}`)));
   for (const item of bank.entries) {
     assert.match(item.id, /^[0-9a-f]{16}$/);
@@ -130,6 +130,14 @@ test('normalizeReading and checkReading handle spaces, wave dashes, tilde, katak
   assert.equal(checkReading('える', eru), true);
   assert.equal(checkReading('うる', eru), true);
   assert.equal(checkReading('とる', eru), false);
+
+  const kumi = entries.find(e => e.word === '〜組');
+  assert.ok(kumi);
+  assert.equal(checkReading('くみ', kumi), true);
+  assert.equal(checkReading('ぐみ', kumi), true);
+  assert.equal(checkReading('〜くみ', kumi), true);
+  assert.equal(checkReading('〜ぐみ', kumi), true);
+  assert.equal(checkReading('そ', kumi), false);
 });
 
 test('selectPracticeEntries covers reading, writing, and meaning across single TM, single kanji, and ALL_TM', () => {
@@ -152,8 +160,8 @@ test('selectPracticeEntries covers reading, writing, and meaning across single T
     }
 
     const combined = selectPracticeEntries(bank, ALL_TM, mode);
-    assert.equal(combined.length, 646, `${mode}: ALL_TM returns 646 unique entries`);
-    assert.equal(new Set(combined.map(e => e.id)).size, 646);
+    assert.equal(combined.length, 681, `${mode}: ALL_TM returns 681 unique entries`);
+    assert.equal(new Set(combined.map(e => e.id)).size, 681);
     assert.deepEqual(new Set(combined.flatMap(e => e.tms)), new Set(EXPECTED_TMS));
   }
 
@@ -177,10 +185,10 @@ test('selectPracticeEntries covers reading, writing, and meaning across single T
   }
 });
 
-test('all 437 writing characters have valid stroke JSONs, manifest entries, license, and 6 SFX MP3s exist', () => {
+test('all 443 writing characters have valid stroke JSONs, manifest entries, license, and 6 SFX MP3s exist', () => {
   const chars = new Set(bank.entries.flatMap(item => [...item.word].filter(isKanji)));
-  assert.equal(chars.size, 437);
-  assert.equal(Object.keys(manifest.characters).length, 437);
+  assert.equal(chars.size, 443);
+  assert.equal(Object.keys(manifest.characters).length, 443);
   assert.equal(manifest.license, 'CC BY-SA 3.0');
   assert.ok(existsSync(new URL('public/KANJIVG-LICENSE.txt', root)));
 
@@ -197,5 +205,81 @@ test('all 437 writing characters have valid stroke JSONs, manifest entries, lice
 
   for (const sfx of ['right.mp3', 'wrong.mp3', 'reveal.mp3', 'replay.mp3', 'skip.mp3', 'finish.mp3']) {
     assert.ok(existsSync(new URL(`public/sfx/${sfx}`, root)), `Missing SFX file ${sfx}`);
+  }
+});
+
+test('book additions from Buku Kanji Menengah Atas exist in exact (tm, root) groups, exclude non-target 良, and deduplicate per group', () => {
+  const EXPECTED_NEW_BOOK_ENTRIES = [
+    [12, '組', '労働組合', 'ろうどうくみあい'],
+    [12, '組', '〜組', '〜くみ・〜ぐみ'],
+    [12, '組', '組み立て', 'くみたて'],
+    [12, '指', '指す', 'さす'],
+    [12, '指', '指数', 'しすう'],
+    [12, '美', '美しい', 'うつくしい'],
+    [12, '美', '美', 'び'],
+    [12, '向', '向く', 'むく'],
+    [12, '向', '向かい', 'むかい'],
+    [12, '向', '向き', 'むき'],
+    [12, '向', '後ろ向き', 'うしろむき'],
+    [12, '第', '第二次世界大戦', 'だいにじせかいたいせん'],
+    [12, '各', '各〜', 'かく〜'],
+    [12, '各', '各団体', 'かくだんたい'],
+    [13, '可', '可', 'か'],
+    [13, '愛', '愛す', 'あいす'],
+    [13, '府', '京都府', 'きょうとふ'],
+    [13, '位', '位', 'くらい'],
+    [13, '位', '〜位', '〜い'],
+    [13, '協', '生活協同組合', 'せいかつきょうどうくみあい'],
+    [13, '省', '省', 'しょう'],
+    [13, '省', '〜省', '〜しょう'],
+    [13, '件', '件', 'けん'],
+    [13, '件', '必要条件', 'ひつようじょうけん'],
+    [13, '件', '別件', 'べっけん'],
+    [14, '在', '在学', 'ざいがく'],
+    [14, '在', '所在', 'しょざい'],
+    [14, '優', '優', 'ゆう'],
+    [14, '優', '男優', 'だんゆう'],
+    [14, '局', '〜局', '〜きょく'],
+    [14, '解', '解明', 'かいめい'],
+    [14, '打', '打ち消し', 'うちけし'],
+    [14, '税', '税', 'ぜい'],
+    [14, '基', '基', 'もと'],
+    [14, '告', '被告人', 'ひこくにん'],
+  ];
+  assert.equal(EXPECTED_NEW_BOOK_ENTRIES.length, 35);
+
+  for (const [tm, k, word, reading] of EXPECTED_NEW_BOOK_ENTRIES) {
+    const group = source.find(g => g.tm === tm && g.k === k);
+    assert.ok(group, `Missing source group TM ${tm} ${k}`);
+    assert.ok(
+      group.w.some(item => item.word === word && item.reading === reading),
+      `Missing book entry ${word} (${reading}) in source-vocabulary.json TM ${tm} ${k}`,
+    );
+
+    const entry = bank.entries.find(e => e.word === word && e.reading === reading);
+    assert.ok(entry, `Missing book entry ${word} (${reading}) in bank.json`);
+    assert.ok(entry.tms.includes(tm), `${word}: expected TM ${tm}`);
+    assert.ok(entry.roots.includes(k), `${word}: expected root ${k}`);
+    assert.ok(
+      selectPracticeEntries(bank, tm, 'reading', k).some(e => e.id === entry.id),
+      `${word}: not selectable under TM ${tm} ${k}`,
+    );
+  }
+
+  // Strict non-target exclusion: 良 must not appear as a word
+  assert.ok(!bank.entries.some(e => e.word === '良'), 'Non-target word 良 must not appear in bank.entries');
+  assert.ok(
+    !source.some(g => g.w.some(item => item.word === '良')),
+    'Non-target word 良 must not appear in source-vocabulary.json',
+  );
+
+  // Deduplication invariant: no duplicate (word, reading) pairs within any single (tm, k) group
+  for (const group of source) {
+    const seen = new Set();
+    for (const item of group.w) {
+      const key = `${item.word}\0${item.reading}`;
+      assert.ok(!seen.has(key), `Duplicate (word, reading) in TM ${group.tm} ${group.k}: ${item.word} (${item.reading})`);
+      seen.add(key);
+    }
   }
 });

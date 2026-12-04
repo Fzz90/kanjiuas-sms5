@@ -80,7 +80,7 @@ test('hasMeaningCollision detects identical words, identical labels, and overlap
   assert.equal(hasMeaningCollision(kami, island), false);
 });
 
-test('buildMeaningQuestion generates 4 unique collision-free options across all 646 entries', () => {
+test('buildMeaningQuestion generates 4 unique collision-free options across all 681 entries', () => {
   const entryById = new Map(bank.entries.map(e => [e.id, e]));
 
   for (const target of bank.entries) {

@@ -3311,6 +3311,45 @@
           "association",
           "union"
         ]
+      },
+      {
+        "word": "労働組合",
+        "reading": "ろうどうくみあい",
+        "meanings_id": [
+          "serikat pekerja",
+          "serikat buruh"
+        ],
+        "meanings_en": [
+          "labor union",
+          "trade union"
+        ]
+      },
+      {
+        "word": "〜組",
+        "reading": "〜くみ・〜ぐみ",
+        "meanings_id": [
+          "rombongan (akhiran)",
+          "kelas (akhiran)",
+          "set (akhiran)"
+        ],
+        "meanings_en": [
+          "group of (suffix)",
+          "class (suffix)",
+          "set (suffix)"
+        ]
+      },
+      {
+        "word": "組み立て",
+        "reading": "くみたて",
+        "meanings_id": [
+          "perakitan",
+          "rangkaian",
+          "struktur"
+        ],
+        "meanings_en": [
+          "assembly",
+          "construction"
+        ]
       }
     ]
   },
@@ -3408,6 +3447,31 @@
         "meanings_en": [
           "designation",
           "designated"
+        ]
+      },
+      {
+        "word": "指す",
+        "reading": "さす",
+        "meanings_id": [
+          "menunjuk",
+          "mengacu pada",
+          "mengarah ke"
+        ],
+        "meanings_en": [
+          "to point",
+          "to indicate"
+        ]
+      },
+      {
+        "word": "指数",
+        "reading": "しすう",
+        "meanings_id": [
+          "indeks",
+          "eksponen (pangkat)"
+        ],
+        "meanings_en": [
+          "index",
+          "exponent"
         ]
       }
     ]
@@ -3521,6 +3585,28 @@
         ],
         "meanings_en": [
           "People Pleaser"
+        ]
+      },
+      {
+        "word": "美しい",
+        "reading": "うつくしい",
+        "meanings_id": [
+          "indah",
+          "cantik"
+        ],
+        "meanings_en": [
+          "beautiful"
+        ]
+      },
+      {
+        "word": "美",
+        "reading": "び",
+        "meanings_id": [
+          "keindahan",
+          "kecantikan"
+        ],
+        "meanings_en": [
+          "beauty"
         ]
       }
     ]
@@ -3655,6 +3741,59 @@
         "meanings_en": [
           "facing the sun"
         ]
+      },
+      {
+        "word": "向く",
+        "reading": "むく",
+        "meanings_id": [
+          "menghadap ke",
+          "cocok untuk"
+        ],
+        "meanings_en": [
+          "to face",
+          "to turn toward",
+          "to be suited for"
+        ]
+      },
+      {
+        "word": "向かい",
+        "reading": "むかい",
+        "meanings_id": [
+          "seberang",
+          "berhadapan"
+        ],
+        "meanings_en": [
+          "facing",
+          "opposite",
+          "across the street"
+        ]
+      },
+      {
+        "word": "向き",
+        "reading": "むき",
+        "meanings_id": [
+          "arah hadap",
+          "kecocokan"
+        ],
+        "meanings_en": [
+          "direction",
+          "orientation",
+          "suitability"
+        ]
+      },
+      {
+        "word": "後ろ向き",
+        "reading": "うしろむき",
+        "meanings_id": [
+          "menghadap ke belakang",
+          "pesimis",
+          "pasif (sikap)"
+        ],
+        "meanings_en": [
+          "facing backward",
+          "negative",
+          "passive"
+        ]
       }
     ]
   },
@@ -3767,6 +3906,16 @@
         "meanings_en": [
           "front line",
           "forefront"
+        ]
+      },
+      {
+        "word": "第二次世界大戦",
+        "reading": "だいにじせかいたいせん",
+        "meanings_id": [
+          "Perang Dunia II"
+        ],
+        "meanings_en": [
+          "World War II"
         ]
       }
     ]
@@ -3913,6 +4062,30 @@
         ],
         "meanings_en": [
           "each floor"
+        ]
+      },
+      {
+        "word": "各〜",
+        "reading": "かく〜",
+        "meanings_id": [
+          "setiap ~",
+          "masing-masing ~ (awalan)"
+        ],
+        "meanings_en": [
+          "each ~",
+          "every ~ (prefix)"
+        ]
+      },
+      {
+        "word": "各団体",
+        "reading": "かくだんたい",
+        "meanings_id": [
+          "setiap organisasi",
+          "berbagai organisasi"
+        ],
+        "meanings_en": [
+          "each organization",
+          "various organizations"
         ]
       }
     ]
@@ -4308,6 +4481,20 @@
         "meanings_en": [
           "plastic",
           "malleable"
+        ]
+      },
+      {
+        "word": "可",
+        "reading": "か",
+        "meanings_id": [
+          "boleh",
+          "dapat diterima",
+          "nilai C (cukup)"
+        ],
+        "meanings_en": [
+          "passable",
+          "acceptable",
+          "grade C"
         ]
       }
     ]
@@ -4808,6 +4995,17 @@
         "meanings_en": [
           "to cherish"
         ]
+      },
+      {
+        "word": "愛す",
+        "reading": "あいす",
+        "meanings_id": [
+          "mencintai (bentuk sastra)",
+          "mengasihi"
+        ],
+        "meanings_en": [
+          "to love"
+        ]
       }
     ]
   },
@@ -4885,6 +5083,16 @@
         ],
         "meanings_en": [
           "Osaka Prefecture"
+        ]
+      },
+      {
+        "word": "京都府",
+        "reading": "きょうとふ",
+        "meanings_id": [
+          "Prefektur Kyoto"
+        ],
+        "meanings_en": [
+          "Kyoto Prefecture"
         ]
       }
     ]
@@ -5105,6 +5313,32 @@
         ],
         "meanings_en": [
           "academic degree"
+        ]
+      },
+      {
+        "word": "位",
+        "reading": "くらい",
+        "meanings_id": [
+          "tingkatan",
+          "derajat",
+          "kira-kira"
+        ],
+        "meanings_en": [
+          "rank",
+          "grade",
+          "approximately"
+        ]
+      },
+      {
+        "word": "〜位",
+        "reading": "〜い",
+        "meanings_id": [
+          "peringkat ke-~",
+          "posisi ke-~"
+        ],
+        "meanings_en": [
+          "-th place",
+          "rank (suffix)"
         ]
       }
     ]
@@ -5489,6 +5723,16 @@
           "dissonance",
           "discord"
         ]
+      },
+      {
+        "word": "生活協同組合",
+        "reading": "せいかつきょうどうくみあい",
+        "meanings_id": [
+          "koperasi konsumen (nama lengkap)"
+        ],
+        "meanings_en": [
+          "consumers' cooperative"
+        ]
       }
     ]
   },
@@ -5722,6 +5966,27 @@
         "meanings_en": [
           "Ministry of Foreign Affairs"
         ]
+      },
+      {
+        "word": "省",
+        "reading": "しょう",
+        "meanings_id": [
+          "kementerian"
+        ],
+        "meanings_en": [
+          "ministry",
+          "government department"
+        ]
+      },
+      {
+        "word": "〜省",
+        "reading": "〜しょう",
+        "meanings_id": [
+          "Kementerian ~ (akhiran)"
+        ],
+        "meanings_en": [
+          "Ministry of ~ (suffix)"
+        ]
       }
     ]
   },
@@ -5853,6 +6118,44 @@
         "meanings_en": [
           "one case"
         ]
+      },
+      {
+        "word": "件",
+        "reading": "けん",
+        "meanings_id": [
+          "perkara",
+          "hal",
+          "masalah"
+        ],
+        "meanings_en": [
+          "matter",
+          "affair",
+          "case"
+        ]
+      },
+      {
+        "word": "必要条件",
+        "reading": "ひつようじょうけん",
+        "meanings_id": [
+          "syarat mutlak",
+          "syarat perlu"
+        ],
+        "meanings_en": [
+          "necessary condition",
+          "prerequisite"
+        ]
+      },
+      {
+        "word": "別件",
+        "reading": "べっけん",
+        "meanings_id": [
+          "kasus lain",
+          "urusan terpisah"
+        ],
+        "meanings_en": [
+          "separate matter",
+          "another case"
+        ]
       }
     ]
   },
@@ -5963,6 +6266,31 @@
         ],
         "meanings_en": [
           "residing in"
+        ]
+      },
+      {
+        "word": "在学",
+        "reading": "ざいがく",
+        "meanings_id": [
+          "sedang menempuh pendidikan",
+          "terdaftar sebagai pelajar/mahasiswa"
+        ],
+        "meanings_en": [
+          "being enrolled in school",
+          "attending school"
+        ]
+      },
+      {
+        "word": "所在",
+        "reading": "しょざい",
+        "meanings_id": [
+          "keberadaan",
+          "lokasi",
+          "alamat"
+        ],
+        "meanings_en": [
+          "whereabouts",
+          "location"
         ]
       }
     ]
@@ -6280,6 +6608,29 @@
         "meanings_en": [
           "honor student"
         ]
+      },
+      {
+        "word": "優",
+        "reading": "ゆう",
+        "meanings_id": [
+          "unggul",
+          "nilai A (sangat baik)"
+        ],
+        "meanings_en": [
+          "superiority",
+          "excellence",
+          "grade A"
+        ]
+      },
+      {
+        "word": "男優",
+        "reading": "だんゆう",
+        "meanings_id": [
+          "aktor"
+        ],
+        "meanings_en": [
+          "actor"
+        ]
       }
     ]
   },
@@ -6464,6 +6815,20 @@
         "meanings_en": [
           "limitation",
           "localization"
+        ]
+      },
+      {
+        "word": "〜局",
+        "reading": "〜きょく",
+        "meanings_id": [
+          "biro ~",
+          "stasiun ~",
+          "kantor ~ (akhiran)"
+        ],
+        "meanings_en": [
+          "bureau of ~",
+          "office of ~",
+          "station (suffix)"
         ]
       }
     ]
@@ -6650,6 +7015,19 @@
         ],
         "meanings_en": [
           "decomposition"
+        ]
+      },
+      {
+        "word": "解明",
+        "reading": "かいめい",
+        "meanings_id": [
+          "pengungkapan",
+          "klarifikasi",
+          "penjelasan tuntas"
+        ],
+        "meanings_en": [
+          "elucidation",
+          "clarification"
         ]
       }
     ]
@@ -7198,6 +7576,19 @@
         "meanings_en": [
           "meeting"
         ]
+      },
+      {
+        "word": "打ち消し",
+        "reading": "うちけし",
+        "meanings_id": [
+          "penyangkal",
+          "negasi",
+          "penyangkalan"
+        ],
+        "meanings_en": [
+          "denial",
+          "negation"
+        ]
       }
     ]
   },
@@ -7317,6 +7708,18 @@
         ],
         "meanings_en": [
           "income tax"
+        ]
+      },
+      {
+        "word": "税",
+        "reading": "ぜい",
+        "meanings_id": [
+          "pajak",
+          "bea"
+        ],
+        "meanings_en": [
+          "tax",
+          "duty"
         ]
       }
     ]
@@ -7548,6 +7951,20 @@
         "meanings_en": [
           "fundamental human rights"
         ]
+      },
+      {
+        "word": "基",
+        "reading": "もと",
+        "meanings_id": [
+          "dasar",
+          "asal mula",
+          "pangkal"
+        ],
+        "meanings_en": [
+          "basis",
+          "origin",
+          "foundation"
+        ]
       }
     ]
   },
@@ -7657,6 +8074,17 @@
         "meanings_en": [
           "prosecution",
           "criminal complaint"
+        ]
+      },
+      {
+        "word": "被告人",
+        "reading": "ひこくにん",
+        "meanings_id": [
+          "terdakwa (perkara pidana)"
+        ],
+        "meanings_en": [
+          "criminal defendant",
+          "the accused"
         ]
       }
     ]
