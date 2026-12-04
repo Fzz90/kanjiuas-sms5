@@ -1,11 +1,9 @@
-import '@fontsource/dm-sans/500.css';
-import '@fontsource/dm-sans/600.css';
-import '@fontsource/dm-sans/700.css';
-import '@fontsource/dm-sans/700-italic.css';
-import '@fontsource/oxanium/400.css';
-import '@fontsource/oxanium/500.css';
-import '@fontsource/oxanium/600.css';
-import '@fontsource/oxanium/700.css';
+import '@fontsource/sour-gummy/400.css';
+import '@fontsource/sour-gummy/400-italic.css';
+import '@fontsource/sour-gummy/500.css';
+import '@fontsource/sour-gummy/600.css';
+import '@fontsource/sour-gummy/600-italic.css';
+import '@fontsource/sour-gummy/700.css';
 import React from 'react';
 import { createRoot } from 'react-dom/client';
 import App from './App.jsx';
