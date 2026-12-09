@@ -7,6 +7,7 @@ import SpaceBackground from './components/SpaceBackground.jsx';
 import { themeStyle, meetingStyle } from './lib/study-themes.js';
 import { assetUrl } from './lib/assets.js';
 import { ALL_TM, entries, meetingOptions, meetingLabel, meetingEntries, shuffle, checkReading, normalizeReading, isKanji, loadCharacter } from './lib/bank.js';
+import { KANJI_READINGS } from './lib/kanji-readings.js';
 import { buildMeaningQuestion, formatMeaningLabel } from './lib/meaning-quiz.js';
 import { gradeDrawing } from './lib/grading.js';
 import { areSoundsEnabled, setSoundsEnabled, prepareSounds, playSound, stopSounds } from './lib/sounds.js';
@@ -855,6 +856,7 @@ export default function App() {
                   const list = meetingEntries(tm, mode, character);
                   const studied = list.filter(item => progress[`${mode}:${item.id}`]?.correct > 0).length;
                   const pct = list.length ? (studied / list.length) * 100 : 0;
+                  const readings = KANJI_READINGS[character];
                   return (
                     <button
                       type="button"
@@ -865,6 +867,16 @@ export default function App() {
                       aria-label={`Latih kanji ${character}, ${list.length} soal`}
                     >
                       <span className="kanji-card-character japanese" lang="ja">{character}</span>
+                      {readings && (readings.on.length > 0 || readings.kun.length > 0) && (
+                        <span className="kanji-card-readings japanese" lang="ja">
+                          {readings.on.length > 0 && (
+                            <span className="kanji-reading-on">{readings.on.join('、')}</span>
+                          )}
+                          {readings.kun.length > 0 && (
+                            <span className="kanji-reading-kun">{readings.kun.join('、')}</span>
+                          )}
+                        </span>
+                      )}
                       <span className="kanji-card-count">{list.length} soal <ArrowRight size={17} /></span>
                       <span className="meeting-progress"><span style={{ width: `${pct}%` }} /></span>
                       <small>{studied ? `${studied}/${list.length} pernah benar` : 'Mulai latihan'}</small>

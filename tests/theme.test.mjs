@@ -110,6 +110,7 @@ test('CSS and JS sources stay free of legacy Chrome/Safari breaking features', (
     'src/lib/background-budget.js',
     'src/lib/bank.js',
     'src/lib/grading.js',
+    'src/lib/kanji-readings.js',
     'src/lib/meaning-quiz.js',
     'src/lib/sounds.js',
     'src/lib/space-shader.js',

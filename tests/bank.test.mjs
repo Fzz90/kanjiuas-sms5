@@ -2,6 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 import { ALL_TM, selectPracticeEntries } from '../src/lib/practice-selection.js';
+import { KANJI_READINGS } from '../src/lib/kanji-readings.js';
 import {
   meetings,
   allMeetings,
@@ -280,6 +281,28 @@ test('book additions from Buku Kanji Menengah Atas exist in exact (tm, root) gro
       const key = `${item.word}\0${item.reading}`;
       assert.ok(!seen.has(key), `Duplicate (word, reading) in TM ${group.tm} ${group.k}: ${item.word} (${item.reading})`);
       seen.add(key);
+    }
+  }
+});
+
+test('all 65 target kanji have valid Katakana on-yomi and Hiragana kun-yomi readings', () => {
+  const allKanji = bank.meetings.flatMap(m => m.kanji);
+  assert.equal(allKanji.length, 65);
+  assert.equal(Object.keys(KANJI_READINGS).length, 65);
+
+  const katakanaOnly = /^[\u30A1-\u30FA\u30FC]+$/;
+  const hiraganaOkurigana = /^[\u3041-\u3096\u30FC・]+$/;
+
+  for (const ch of allKanji) {
+    const reading = KANJI_READINGS[ch];
+    assert.ok(reading, `Missing KANJI_READINGS entry for ${ch}`);
+    assert.ok(Array.isArray(reading.on) && reading.on.length >= 1, `${ch}: expected at least 1 on-yomi`);
+    assert.ok(Array.isArray(reading.kun), `${ch}: expected kun-yomi array`);
+    for (const on of reading.on) {
+      assert.match(on, katakanaOnly, `${ch}: on-yomi "${on}" must be pure Katakana`);
+    }
+    for (const kun of reading.kun) {
+      assert.match(kun, hiraganaOkurigana, `${ch}: kun-yomi "${kun}" must be Hiragana (with optional ・)`);
     }
   }
 });
