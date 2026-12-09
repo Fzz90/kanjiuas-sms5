@@ -870,10 +870,22 @@ export default function App() {
                       {readings && (readings.on.length > 0 || readings.kun.length > 0) && (
                         <span className="kanji-card-readings japanese" lang="ja">
                           {readings.on.length > 0 && (
-                            <span className="kanji-reading-on">{readings.on.join('、')}</span>
+                            <span className="kanji-reading-on">
+                              {readings.on.map((item, idx) => (
+                                <span className="kanji-reading-token" key={item}>
+                                  {item}{idx < readings.on.length - 1 ? '、' : ''}
+                                </span>
+                              ))}
+                            </span>
                           )}
                           {readings.kun.length > 0 && (
-                            <span className="kanji-reading-kun">{readings.kun.join('、')}</span>
+                            <span className="kanji-reading-kun">
+                              {readings.kun.map((item, idx) => (
+                                <span className="kanji-reading-token" key={item}>
+                                  {item}{idx < readings.kun.length - 1 ? '、' : ''}
+                                </span>
+                              ))}
+                            </span>
                           )}
                         </span>
                       )}
